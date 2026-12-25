@@ -1,10 +1,10 @@
 {{ define "main" }}
   {{ partial "sections/me.html" }}
-  {{ with index .Site.Data.home.brands }}{{ partial "sections/brands.html" . }}{{ end }}
+  {{ with index hugo.Data.home.brands }}{{ partial "sections/brands.html" . }}{{ end }}
 
-  {{ $localizedHome := index .Site.Data.home .Site.Language.Lang }}
+  {{ $localizedHome := index hugo.Data.home .Site.Language.Lang }}
   {{ partial "sections/services.html" (dict
     "services" $localizedHome.services
-    "testimonials" .Site.Data.home.testimonials
+    "testimonials" hugo.Data.home.testimonials
   ) }}
 {{ end }}

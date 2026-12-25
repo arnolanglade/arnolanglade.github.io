@@ -18,7 +18,7 @@
 <section class="section testimonials py-5">
   <div class="container p-2">
     <div class="row">
-      {{ range $i, $e := .Site.Data.home.testimonials.content.list }}
+      {{ range $i, $e := hugo.Data.home.testimonials.content.list }}
       <div class="col-12 col-xl-12 d-flex flex-column justify-content-center mb-3 px-3">
         <div class="pb-2">
           {{ partial "asset-image" (dict "src" "testimonial/left-quote.png" "alt" "" "size" "64x") }}

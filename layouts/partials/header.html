@@ -26,8 +26,8 @@
         {{ end }}
         <li class="nav-item text-center">
           {{ range $.Translations }}
-          <a title="{{ .Language.LanguageName }}" href="{{ .Permalink }}" class="fs-3 text-decoration-none mx-auto mx-xl-4">
-            {{ .Language.LanguageName }}
+          <a title="{{ .Language.Label }}" href="{{ .Permalink }}" class="fs-3 text-decoration-none mx-auto mx-xl-4">
+            {{ .Language.Label }}
           </a>
           {{ end }}
         </li>

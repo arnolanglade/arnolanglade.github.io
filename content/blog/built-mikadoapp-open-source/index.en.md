@@ -64,7 +64,7 @@ I’ve written a blog post about how to organize a React application to facilita
 
 Finally, I had a working application, great! As you can see in the following video, the first version of the application was ugly, toast messages were displayed in the console, the mikado graph data was stored in memory but that was fine. I checked that the functional choices were good and now I just needed to focus on the next steps which are design and storage.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/yoD9XWcJ-RA?si=c1MFgwKl7Ae3WUak" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{{< youtube yoD9XWcJ-RA >}}
 
 ## Step 3: Finalize the MVP
 

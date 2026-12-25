@@ -11,8 +11,8 @@
           <span class="text-dark badge bg-primary">{{ . }}</span>
           {{ end }}
         </p>
-        <p class="card-text text-light">{{ .Params.description | plainify }}</p>
-        {{ with .Params.date }}
+        <p class="card-text text-light">{{ .Description | plainify }}</p>
+        {{ with .Date }}
         <p class="text-light mb-0">{{ . | time.Format ":date_medium" }}</p>
         {{ end }}
       </div>
