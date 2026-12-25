@@ -26,7 +26,7 @@ languages:
           pre: "btn btn-primary text-light"
     params:
       title: "Arnaud Langlade — Software Engineer & Speaker"
-      description: "Software engineer, speaker and Ocean Tech organizer. I share my thoughts and experiences about software design and engineering."
+      description: "Software engineer with over 15 years of experience, speaker and Ocean Tech organizer. Specialized in software design and Domain-Driven Design."
       keywords: "arnaud langlade,langlade,freelancer,software engineer,software architect,technical coach,software craftsmanship,oop,blog,talk,tdd,bdd,ddd,event storming,example mapping,arnolanglade"
     weight: 1
   fr:
@@ -44,7 +44,7 @@ languages:
           pre: "btn btn-primary text-light"
     params:
       title: "Arnaud Langlade — Ingénieur logiciel et conférencier"
-      description: "Ingénieur logiciel, conférencier et organisateur d'Ocean Tech, je partage mes réflexions et mes retours d'expérience sur la conception et le développement de logiciels."
+      description: "Ingénieur logiciel depuis plus de 15 ans, conférencier et organisateur d’Ocean Tech. Spécialisé en conception logicielle et Domain-Driven Design."
       keywords: "arnaud langlade,langlade,freelance,indépendant,ingénieur logiciel,architecte logiciel,coach technique,artisan logiciel,oop,blog,conférence,tdd,bdd,ddd,event storming,example mapping,arnolanglade"
     weight: 2
 
