@@ -64,9 +64,7 @@ params:
     faviconColor: "#000000"
 
   social:
-    twitter: arnolanglade
     linkedin: "https://www.linkedin.com/in/arnolanglade"
-    x: "https://twitter.com/arnolanglade"
     bluesky: "https://bsky.app/profile/arnolanglade.bsky.social"
     github: "https://github.com/arnolanglade"
     mastodon: "https://mastodon.social/@arnolanglade"

@@ -7,17 +7,7 @@
         <p class="pb-3">{{ i18n "home.experience" }}</p>
         <div class="d-flex flex-column flex-xl-row align-items-center gap-4">
           <a class="btn btn-primary px-4" href="{{ (.Site.GetPage "/blog").RelPermalink }}">{{ i18n "home.read" }}</a>
-          <ul class="d-flex list-unstyled gap-2 mb-0">
-            {{ range slice "github" "linkedin" "bluesky" "rss" }}
-              {{ $url := index $.Site.Params.social . }}
-              {{ if eq . "rss" }}{{ $url = relLangURL $url }}{{ end }}
-              <li>
-                <a class="d-flex rounded-circle hero-social p-2" href="{{ $url }}" aria-label="{{ . }}">
-                  {{ partial (printf "icons/%s.html" .) }}
-                </a>
-              </li>
-            {{ end }}
-          </ul>
+          {{ partial "social-media-link" (dict "social" .Site.Params.social "hero" true) }}
         </div>
       </div>
       {{ partial "hero-portrait.html" . }}
