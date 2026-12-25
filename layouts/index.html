@@ -14,8 +14,9 @@
     </section>
   {{ end }}
 
-  <section class="section py-5 bg-dark text-light">
-    <div class="container">
+  {{ $panelClass := "bg-dark text-light rounded-5 px-3 px-md-5 py-5" }}
+  <section class="container">
+    <div class="{{ $panelClass }}">
       <div class="row gy-4 align-items-center">
         <div class="col-xl-6 me-image text-center">
           {{ partial "asset-image" (dict "src" "ocean-tech.webp" "alt" (i18n "home.photo") "size" "960x") }}
@@ -24,7 +25,7 @@
           <h2 class="display-5 fw-bold text-primary mb-4">Ocean Tech</h2>
           <p>{{ i18n "home.community" }}</p>
           <p>{{ i18n "home.events" }}</p>
-          <a class="btn btn-primary px-4 mt-2" href="{{ .Site.Params.oceanTech }}">{{ i18n "home.discover" }}</a>
+          <a class="btn btn-primary px-4 mt-2" href="{{ .Site.Params.oceanTech }}" target="_blank" rel="noopener noreferrer">{{ i18n "home.discover" }}</a>
         </div>
       </div>
     </div>
@@ -39,6 +40,25 @@
         {{ end }}
       </div>
       <a class="btn btn-outline-dark px-4 mt-4" href="{{ .RelPermalink }}">{{ i18n "home.talks" }}</a>
+    </section>
+  {{ end }}
+
+  {{ with .Site.GetPage "/testimonials" }}
+    {{ $pageURL := .RelPermalink }}
+    <section class="recommendation-preview container mb-5">
+      <div class="{{ $panelClass }}">
+        <h2 class="display-5 fw-bold text-center text-primary mb-5">{{ .Title }}</h2>
+        <div class="row gy-5">
+          {{ range first 3 (where hugo.Data.home.testimonials.content.list "featured" true) }}
+            <div class="col-lg-4">
+              {{ partial "testimonial.html" (dict "review" . "preview" true "pageURL" $pageURL) }}
+            </div>
+          {{ end }}
+        </div>
+        <div class="text-center mt-5">
+          <a class="btn btn-primary px-4" href="{{ .RelPermalink }}">{{ i18n "home.testimonials" }}</a>
+        </div>
+      </div>
     </section>
   {{ end }}
 {{ end }}

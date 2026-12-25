@@ -3,20 +3,22 @@
     <div class="row gy-4 align-items-center text-center text-xl-start">
       <div class="col-xl-6 text-light">
         <h1 class="me-title fw-bold display-1 text-primary pb-4">{{ i18n "home.title" }}</h1>
-        <p>{{ i18n "home.intro" .Site.Params.oceanTech | markdownify }}</p>
+        <p>{{ i18n "home.intro" }}</p>
         <p class="pb-3">{{ i18n "home.experience" }}</p>
-        <a class="btn btn-primary px-4" href="{{ (.Site.GetPage "/blog").RelPermalink }}">{{ i18n "home.read" }}</a>
-        <ul class="d-flex list-unstyled gap-2 mt-4 mb-0 justify-content-center justify-content-xl-start">
-          {{ range slice "github" "linkedin" "bluesky" "rss" }}
-            {{ $url := index $.Site.Params.social . }}
-            {{ if eq . "rss" }}{{ $url = relLangURL $url }}{{ end }}
-            <li>
-              <a class="d-flex rounded-circle bg-primary p-2 text-dark" href="{{ $url }}" aria-label="{{ . }}">
-                {{ partial (printf "icons/%s.html" .) }}
-              </a>
-            </li>
-          {{ end }}
-        </ul>
+        <div class="d-flex flex-column flex-xl-row align-items-center gap-4">
+          <a class="btn btn-primary px-4" href="{{ (.Site.GetPage "/blog").RelPermalink }}">{{ i18n "home.read" }}</a>
+          <ul class="d-flex list-unstyled gap-2 mb-0">
+            {{ range slice "github" "linkedin" "bluesky" "rss" }}
+              {{ $url := index $.Site.Params.social . }}
+              {{ if eq . "rss" }}{{ $url = relLangURL $url }}{{ end }}
+              <li>
+                <a class="d-flex rounded-circle hero-social p-2" href="{{ $url }}" aria-label="{{ . }}">
+                  {{ partial (printf "icons/%s.html" .) }}
+                </a>
+              </li>
+            {{ end }}
+          </ul>
+        </div>
       </div>
       <div class="col-xl-6 me-image text-center">
         {{ partial "asset-image" (dict "src" "me/alpes-craft.jpg" "alt" "Arnaud Langlade" "size" "500x") }}

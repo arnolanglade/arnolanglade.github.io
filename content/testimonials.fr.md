@@ -1,7 +1,7 @@
 ---
-title: "Ils ont aimé travaillé avec moi"
+title: "Ils ont travaillé avec moi"
 slug: "testimonials"
-description: "Découvrez les témoignages des personnes avec lesquelles j'ai travaillé et qui ont bénéficié de mon expertise et de mon engagement envers la réussite de leurs projets"
+description: "Des collègues et des personnes que j’ai accompagnées racontent notre travail ensemble. Retrouvez leurs témoignages dans leur langue d’origine."
 layout: "testimonials"
 menus:
   footer:

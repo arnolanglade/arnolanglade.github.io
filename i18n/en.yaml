@@ -1,6 +1,8 @@
 home:
+  fullReview: "Read full testimonial"
+  testimonials: "Read all testimonials"
   title: "Hi, I’m Arnaud!"
-  intro: "I’m a software engineer, speaker and organizer of [Ocean Tech]({{ . }}), a tech and product community on the Basque and Landes coast in France."
+  intro: "I’m a software engineer, speaker and organizer of Ocean Tech, a tech and product community on the Basque and Landes coast in France."
   experience: "I’ve been building software for over 15 years. I enjoy understanding business problems, designing simple solutions and improving the way we build software."
   read: "Read my articles"
   articles: "All articles"

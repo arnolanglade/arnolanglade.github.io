@@ -1,6 +1,8 @@
 home:
+  fullReview: "Lire le témoignage complet"
+  testimonials: "Voir tous les témoignages"
   title: "Bonjour, je suis Arnaud !"
-  intro: "Je suis ingénieur logiciel, conférencier et organisateur d’[Ocean Tech]({{ . }}), une communauté tech et produit sur la côte basco-landaise."
+  intro: "Je suis ingénieur logiciel, conférencier et organisateur d’Ocean Tech, une communauté tech et produit sur la côte basco-landaise."
   experience: "Depuis plus de 15 ans, je construis des logiciels. J’aime comprendre les problèmes métier, concevoir des solutions simples et faire évoluer les pratiques d’ingénierie logicielle."
   read: "Lire mes articles"
   articles: "Tous les articles"
