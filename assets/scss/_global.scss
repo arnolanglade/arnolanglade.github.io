@@ -318,3 +318,11 @@
     font-size: 1.125rem;
   }
 }
+
+.hero-portrait {
+  width: 15rem;
+
+  @include media-breakpoint-up(xl) {
+    width: 21rem;
+  }
+}
