@@ -1,10 +1,44 @@
 {{ define "main" }}
-  {{ partial "sections/me.html" }}
-  {{ with index hugo.Data.home.brands }}{{ partial "sections/brands.html" . }}{{ end }}
+  {{ partial "sections/me.html" . }}
+  {{ with .Site.GetPage "/blog" }}
+    <section class="section container py-5">
+      <h2 class="display-5 fw-bold mb-4 text-center">{{ i18n "post.last-posts" }}</h2>
+      <div class="row g-4">
+        {{ range first 3 .RegularPages.ByDate.Reverse }}
+          {{ partial "blog-post-card.html" . }}
+        {{ end }}
+      </div>
+      <div class="text-center mt-4">
+        <a class="btn btn-outline-dark px-4" href="{{ .RelPermalink }}">{{ i18n "home.articles" }}</a>
+      </div>
+    </section>
+  {{ end }}
 
-  {{ $localizedHome := index hugo.Data.home .Site.Language.Lang }}
-  {{ partial "sections/services.html" (dict
-    "services" $localizedHome.services
-    "testimonials" hugo.Data.home.testimonials
-  ) }}
+  <section class="section py-5 bg-dark text-light">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-xl-6 me-image text-center">
+          {{ partial "asset-image" (dict "src" "ocean-tech.webp" "alt" (i18n "home.photo") "size" "960x") }}
+        </div>
+        <div class="col-xl-6 text-center text-xl-start ps-xl-5">
+          <h2 class="display-5 fw-bold text-primary mb-4">Ocean Tech</h2>
+          <p>{{ i18n "home.community" }}</p>
+          <p>{{ i18n "home.events" }}</p>
+          <a class="btn btn-primary px-4 mt-2" href="{{ .Site.Params.oceanTech }}">{{ i18n "home.discover" }}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{ with .Site.GetPage "/talks" }}
+    <section class="section container py-5 text-center">
+      <h2 class="display-5 fw-bold mb-4">{{ i18n "home.featured" }}</h2>
+      <div class="row g-4">
+        {{ range first 3 (where .RegularPages.ByDate.Reverse "Params.featured" true) }}
+          {{ partial "talk-card.html" . }}
+        {{ end }}
+      </div>
+      <a class="btn btn-outline-dark px-4 mt-4" href="{{ .RelPermalink }}">{{ i18n "home.talks" }}</a>
+    </section>
+  {{ end }}
 {{ end }}

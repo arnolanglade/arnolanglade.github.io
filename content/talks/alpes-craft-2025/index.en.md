@@ -11,5 +11,6 @@ As Alberto Brandolini says, “it’s the misunderstanding of developers that go
 In this presentation, I’ll share how we replaced these meetings with a much more productive workshop: Example Mapping. Thanks to this simple and effective tool, we managed to clarify requirements and build our backlog collaboratively."
 slides: "agile-tour-example-mapping"
 date: 2025-06-05
+featured: true
 video: 0Qlx7q1-GZA
 ---

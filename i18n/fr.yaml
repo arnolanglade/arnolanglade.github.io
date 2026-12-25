@@ -1,13 +1,16 @@
 home:
+  title: "Bonjour, je suis Arnaud !"
+  intro: "Je suis ingénieur logiciel, conférencier et organisateur d’[Ocean Tech]({{ . }}), une communauté tech et produit sur la côte basco-landaise."
+  experience: "Depuis plus de 15 ans, je construis des logiciels. J’aime comprendre les problèmes métier, concevoir des solutions simples et faire évoluer les pratiques d’ingénierie logicielle."
+  read: "Lire mes articles"
+  articles: "Tous les articles"
+  community: "Chaque mois, j’organise avec l’équipe d’Ocean Tech un apéro pour réunir celles et ceux qui travaillent dans la tech et le produit sur la côte basco-landaise. On y parle de nos projets, de nos difficultés et de ce qu’on a appris."
+  events: "Lors de nos soirées conférences, on prend le temps de creuser un sujet avec les intervenants et de poursuivre la discussion autour d’un verre."
+  photo: "Le public d’une soirée Ocean Tech chez Docorga"
+  discover: "Découvrir Ocean Tech"
+  featured: "Conférences à la une"
+  talks: "Toutes les conférences"
   section:
-    me:
-      title: "Bonjour, je suis **Arnaud !**"
-      text: |
-        Quand la  complexité technique, fonctionnelle et organisationnelle s’accumule freine la capacité à livrer, c’est la croissance qui ralentit.
-
-        Mises en production bloquées, incidents à répétition, projets qui s’enlisent : j’interviens pour restaurer durablement la capacité à livrer sans arrêter le produit.
-      buttonPrimary: "Échangeons 30 minutes"
-      buttonSecondary: "À propos de moi"
     testimonials:
       title: "Ce que les gens disent de moi"
       button: "Voir plus de témoignages"

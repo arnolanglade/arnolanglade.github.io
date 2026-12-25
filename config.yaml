@@ -54,6 +54,7 @@ languages:
     weight: 2
 
 params:
+  oceanTech: "https://www.oceantech.community/"
   header:
     showButtons: false
 

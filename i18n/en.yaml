@@ -1,13 +1,16 @@
 home:
+  title: "Hi, I’m Arnaud!"
+  intro: "I’m a software engineer, speaker and organizer of [Ocean Tech]({{ . }}), a tech and product community on the Basque and Landes coast in France."
+  experience: "I’ve been building software for over 15 years. I enjoy understanding business problems, designing simple solutions and improving the way we build software."
+  read: "Read my articles"
+  articles: "All articles"
+  community: "Every month, the Ocean Tech team and I bring people working in tech and product along the Basque and Landes coast together for drinks. We talk about our projects, the challenges we face and what we’ve learned."
+  events: "We also host evenings of talks where we explore a topic with our speakers and continue the conversation over a drink."
+  photo: "Audience at an Ocean Tech evening at Docorga"
+  discover: "Discover Ocean Tech"
+  featured: "Featured talks"
+  talks: "All talks"
   section:
-    me:
-      title: "Hi there, I am **Arnaud!**"
-      text: |
-        When technical, functional, and organizational complexity builds up, it slows down the ability to deliver and growth slows down.
-
-        Blocked deployments, recurring incidents, projects that get stuck: I step in to restore the ability to deliver in a sustainable way, without stopping the product.
-      buttonPrimary: "Book a 30-minute call"
-      buttonSecondary: "About me"
     testimonials:
       title: "What people say about me"
       button: "See more testimonials"
