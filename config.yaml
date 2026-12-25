@@ -7,15 +7,20 @@ summaryLength: 20
 pagination:
   pagerSize: 12
 imaging:
-  quality: 100
+  jpeg:
+    quality: 100
+  webp:
+    quality: 100
+  avif:
+    quality: 100
 
 defaultContentLanguage: en
 languages:
   en:
     disabled: false
-    languageCode: en
-    languageDirection: ltr
-    languageName: "🇺🇸"
+    locale: en
+    direction: ltr
+    label: "🇺🇸"
     permalinks:
       blog: "/:title"
     menus:
@@ -31,9 +36,9 @@ languages:
     weight: 1
   fr:
     disabled: false
-    languageCode: fr
-    languageDirection: ltr
-    languageName: "🇨🇵"
+    locale: fr
+    direction: ltr
+    label: "🇨🇵"
     permalinks:
       blog: "/:title"
     menus:
@@ -88,3 +93,7 @@ markup:
   goldmark:
     renderer:
       hardWraps: true
+
+# Conference decks in content/slides are standalone HTML documents.
+security:
+  allowContent: ["! ^text/org$"]

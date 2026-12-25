@@ -16,7 +16,7 @@
     </div>
   </a>
 {{ else }}
-  {{ with where .Site.Sites "Language.Lang" "eq" "en" }}
+  {{ with where hugo.Sites "Language.Lang" "eq" "en" }}
     {{ with index . 0 }}
       {{ with .GetPage $page }}
         <a class="btn btn-primary text-dark fw-bold p-3 my-3" href="{{ .Permalink }}">
