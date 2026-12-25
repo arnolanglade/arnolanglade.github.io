@@ -24,7 +24,7 @@ home:
 
 blog:
   button:
-    subscribe: "Subscribe my newsletter"
+    subscribe: "Subscribe to my newsletter"
     feed: "RSS feed"
 
 post:

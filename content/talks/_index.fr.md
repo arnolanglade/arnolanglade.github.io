@@ -1,6 +1,7 @@
 ---
 title: "Mes conférences"
-description: "Salut, je suis Arnaud, artisan logiciel. J'adore partager mes connaissances en ingénierie logicielle, allant des design patterns architecturaux aux tests logiciels en passant par diverses méthodologies. Mon objectif est de simplifier ces sujets compliqués pour les rendre plus compréhensibles et intéressants pour tous."
+description: "En conférence, je partage ce que j’apprends en construisant des logiciels en équipe. J’aime partir d’un problème concret, expliquer nos choix et raconter ce que je ferais différemment aujourd’hui."
+resourcesIntro: "Je parle notamment de modélisation métier, d’architecture logicielle et de tests. Je rassemble ici mes supports de présentation et les vidéos disponibles."
 slug: "conferences"
 author: "Arnaud Langlade"
 menus:

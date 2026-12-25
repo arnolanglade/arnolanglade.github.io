@@ -1,8 +1,9 @@
 ---
 aliases: ["posts", "articles"]
-title: "Welcome to my blog"
-description: "Hi, I'm Arnaud, software craftsman. I love sharing my knowledge on software engineering from architectural design patterns to software testing and various methodologies. I aim to simplify these complicated subjects, making them more understandable and interesting for everyone."
-keywords: "arnaud langlade,langlade,software engineer,architect,technical coach,software,oop,blog,tdd,bdd,ddd,event storming,example mapping,arnolanglade,hexagonal architecture,event sourcing,unit test"
+title: "Let’s talk software engineering"
+intro: "How can we build better software? That’s a question I’ve been asking myself for over 15 years."
+description: "Here I share my thoughts, experiments and experiences as a software engineer, and how our profession is evolving."
+keywords: "arnaud langlade,langlade,software engineer,architect,software,oop,blog,tdd,bdd,ddd,event storming,example mapping,arnolanglade,hexagonal architecture,event sourcing,unit test"
 menus:
   main:
     name: "Blog"

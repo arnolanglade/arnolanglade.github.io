@@ -1,31 +1,23 @@
 {{ define "main" }}
 <section class="section py-5 bg-dark">
   <div class="container">
-    <div class="row justify-content-center pb-5">
-      <div class="container">
-        <div class="row flex-column flex-xl-row-reverse">
-          <div class="col-12 col-xl-6  d-flex flex-column justify-content-center me-image align-items-center">
-            {{ partial "asset-image" (dict "src" "me/alpes-craft.jpg" "alt" "Arnaud Langlade" "size" "500x") }}
-          </div>
-          <div class="col-12 col-xl-6 d-flex flex-column justify-content-center">
-            {{ with .Title }}
-            <h2 class="me-title fw-bold display-1 text-primary text-center text-xl-start pb-4">{{ . }}</h2>
-            {{ end }}
-            {{ with .Description }}
-            <p class="text-center text-light text-xl-start pb-4">{{ . }}</p>
-            {{ end }}
-            <div class="d-flex flex-column flex-xl-row">
-              <a class="btn btn-primary px-4 my-1" href="{{ "/newsletter" | relLangURL }}">
-              {{ i18n "blog.button.subscribe" | markdownify }}
-              </a>
-              <a class="btn btn-outline-primary px-4 my-1 ms-xl-4" href="{{ "/blog/index.xml" | relLangURL }}">
-              {{ i18n "blog.button.feed" | markdownify }}
-              <span class="ms-2">{{ partial "icons/arrow-right.html" }}</span>
-              </a>
-            </div>
-          </div>
+    <div class="row gy-4 align-items-center text-center text-xl-start">
+      <div class="col-xl-7 text-light">
+        <h1 class="blog-title fw-bold display-4 text-primary pb-4">{{ .Title }}</h1>
+        <p>{{ .Params.intro }}</p>
+        <p class="pb-3">{{ .Description }}</p>
+        <div class="d-flex flex-column flex-xl-row align-items-center gap-4">
+          <a class="btn btn-primary px-4" href="{{ (.Site.GetPage "/newsletter").RelPermalink }}">
+            {{ i18n "blog.button.subscribe" }}
+          </a>
+          {{ with .OutputFormats.Get "RSS" }}
+            <a class="d-inline-flex align-items-center gap-2 link-primary link-offset-2" href="{{ .RelPermalink }}">
+              {{ partial "icons/rss.html" }} {{ i18n "blog.button.feed" }}
+            </a>
+          {{ end }}
         </div>
       </div>
+      {{ partial "hero-portrait.html" . }}
     </div>
   </div>
 </section>

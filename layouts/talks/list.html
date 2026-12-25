@@ -1,19 +1,16 @@
 {{ define "main" }}
-<section class="section blog-single py-5 bg-dark">
+<section class="section py-5 bg-dark">
   <div class="container">
-    <div class="row">
-      <div class="col-xl-6 col-12">
-        <div class="post-image">
-          {{ partial "asset-image" (dict "src" "me/sunny-tech.jpg" "alt" "Arnaud Langlade" "size" "600x") }}
-        </div>
+    <div class="row gy-4 align-items-center text-center text-xl-start">
+      <div class="col-xl-7 text-light">
+        <h1 class="display-1 fw-bold text-primary pb-4">{{ .Title }}</h1>
+        <p>{{ .Description }}</p>
+        <p class="mb-0">{{ .Params.resourcesIntro }}</p>
       </div>
-      <div class="col-12 col-xl-6 d-flex flex-column justify-content-center">
-        {{ with .Title }}
-        <h1 class="page-title display-1 fw-bold text-primary pb-4 mb-xl-0 w-100">{{ . }}</h1>
-        {{ end }}
-        {{ with .Description }}
-        <p class="text-light">{{ . }}</p>
-        {{ end }}
+      <div class="col-xl-5">
+        <div class="talk-portrait position-relative overflow-hidden">
+          {{ partial "asset-image" (dict "src" "me/sunny-tech.jpg" "alt" "Arnaud Langlade — Sunny Tech" "class" "position-absolute") }}
+        </div>
       </div>
     </div>
   </div>

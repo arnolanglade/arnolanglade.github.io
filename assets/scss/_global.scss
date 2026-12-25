@@ -343,3 +343,35 @@
     border-radius: 0;
   }
 }
+
+.blog-title {
+  text-wrap: balance;
+
+  @include media-breakpoint-up(xl) {
+    font-size: 3.25rem;
+  }
+
+  @include media-breakpoint-up(xxl) {
+    font-size: 3.75rem;
+  }
+}
+
+.talk-portrait {
+  width: min(100%, 15rem);
+  aspect-ratio: 25 / 28;
+  margin: auto;
+  border-radius: 30px;
+
+  @include media-breakpoint-up(xl) {
+    width: 25rem;
+    margin-right: 5%;
+  }
+
+  // Center the speaker, who stands left of the podium in the original.
+  img {
+    width: 235%;
+    max-width: none;
+    left: -35%;
+    top: -32%;
+  }
+}
