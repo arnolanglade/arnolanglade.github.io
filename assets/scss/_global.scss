@@ -321,8 +321,25 @@
 
 .hero-portrait {
   width: 15rem;
+}
 
-  @include media-breakpoint-up(xl) {
-    width: 21rem;
+@include media-breakpoint-up(xl) {
+  .hero-frame {
+    width: 25rem;
+    height: 32rem;
+    margin-left: auto;
+    margin-right: 5%;
+    overflow: hidden;
+    border-radius: 30px;
+  }
+
+  // Keep the speaker on the right of the original photo and crop the slide.
+  .hero-frame .hero-portrait {
+    position: absolute;
+    top: -1.5rem;
+    right: 0;
+    width: 115%;
+    max-width: none;
+    border-radius: 0;
   }
 }
