@@ -25,8 +25,8 @@ languages:
           weight: 5
           pre: "btn btn-primary text-light"
     params:
-      title: "Arnaud Langlade - Technical coach and software architect"
-      description: "Arnaud Langlade - With 15 years in software engineering, I’m here to help your teams grow and to build long-lasting applications as a Technical Coach and Software Architect. I have the know-how and experience to boost team efficiency and address difficult issues, ensuring your projects are both sustainable and successful."
+      title: "Arnaud Langlade — Software Engineer & Speaker"
+      description: "Software engineer with over 15 years of experience, speaker and Ocean Tech organizer. Specialized in software design and Domain-Driven Design."
       keywords: "arnaud langlade,langlade,freelancer,software engineer,software architect,technical coach,software craftsmanship,oop,blog,talk,tdd,bdd,ddd,event storming,example mapping,arnolanglade"
     weight: 1
   fr:
@@ -43,8 +43,8 @@ languages:
           weight: 5
           pre: "btn btn-primary text-light"
     params:
-      title: "Arnaud Langlade - coach technique et architecte logiciel"
-      description: "Arnaud Langlade - Avec 15 ans d’expérience en ingénierie logicielle, je suis là pour aider vos équipes à se développer et construire des applications durables en tant que Coach Technique et Architecte Logiciel. J’ai le savoir-faire et l’expérience nécessaires pour améliorer l’efficacité des équipes et résoudre les problèmes difficiles, assurant ainsi que vos projets soient à la fois pérennes et réussis."
+      title: "Arnaud Langlade — Ingénieur logiciel et conférencier"
+      description: "Ingénieur logiciel depuis plus de 15 ans, conférencier et organisateur d’Ocean Tech. Spécialisé en conception logicielle et Domain-Driven Design."
       keywords: "arnaud langlade,langlade,freelance,indépendant,ingénieur logiciel,architecte logiciel,coach technique,artisan logiciel,oop,blog,conférence,tdd,bdd,ddd,event storming,example mapping,arnolanglade"
     weight: 2
 
