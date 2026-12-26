@@ -1,14 +1,14 @@
 {{ define "main" }}
   {{ $info := partial "links/topic-info.html" . }}
-  <section class="section blog-single py-5 bg-dark">
+  <section class="section py-5 bg-dark">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-xl-6 col-12">
-          <div class="post-image">{{ partial "asset-image" (dict "src" "blog/tags.webp" "alt" "" "size" "600x") }}</div>
+      <div class="row gy-4 align-items-center text-center text-xl-start">
+        <div class="col-xl-7 text-light">
+          <h1 class="blog-title fw-bold display-4 text-primary pb-4">{{ $info.title }}</h1>
+          {{ with $info.intro }}<p class="mb-0">{{ . }}</p>{{ end }}
         </div>
-        <div class="post-header-left col-xl-6 col-12">
-          <h1 class="page-title display-1 fw-bold text-primary mt-5 mb-xl-0 w-100">{{ $info.title }}</h1>
-          {{ with $info.intro }}<p class="text-light mt-3">{{ . }}</p>{{ end }}
+        <div class="col-xl-5 order-xl-first">
+          {{ partial "asset-image" (dict "src" "blog/tags.webp" "alt" "" "size" "800x" "class" "talk-portrait d-block object-fit-cover") }}
         </div>
       </div>
     </div>
