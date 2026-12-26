@@ -1,5 +1,8 @@
 ---
 title: "Abonnement confirmé"
+robots: "noindex,follow"
+sitemap:
+  disable: true
 slug: "subscription-confirmed"
 ---
 

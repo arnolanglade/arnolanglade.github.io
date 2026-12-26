@@ -1,0 +1,14 @@
+{{- $image := false -}}
+{{- if and .IsPage (eq .Section "blog") -}}
+  {{- $image = .Resources.GetMatch "post-header.*" -}}
+{{- else if and .IsPage (eq .Section "talks") -}}
+  {{- $image = .Resources.GetMatch "talk-header.*" -}}
+{{- end -}}
+{{- if not $image -}}
+  {{- if or .IsHome (eq .Section "talks") -}}
+    {{- $image = resources.Get "images/me/alpes-craft.jpg" -}}
+  {{- else -}}
+    {{- $image = resources.Get "images/blog.png" -}}
+  {{- end -}}
+{{- end -}}
+{{- return ($image.Fill "1200x630 jpg q85") -}}

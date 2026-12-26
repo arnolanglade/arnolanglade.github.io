@@ -1,0 +1,32 @@
+{{- $page := .page -}}
+{{- $person := partial "head/person.html" $page -}}
+{{- $schema := false -}}
+{{- if $page.IsHome -}}
+  {{- $schema = dict "@context" "https://schema.org" "@type" "ProfilePage"
+      "@id" (printf "%s#profile" $page.Permalink) "url" $page.Permalink
+      "inLanguage" $page.Lang "mainEntity" $person -}}
+{{- else if and $page.IsPage (eq $page.Section "blog") -}}
+  {{- $schema = dict "@context" "https://schema.org" "@type" "BlogPosting"
+      "@id" (printf "%s#article" $page.Permalink) "url" $page.Permalink
+      "mainEntityOfPage" $page.Permalink "headline" $page.Title
+      "description" ($page.Description | default $page.Site.Params.description)
+      "inLanguage" $page.Lang "datePublished" ($page.Date.Format "2006-01-02T15:04:05Z07:00")
+      "author" $person "image" .image.Permalink -}}
+  {{- if ne $page.Lastmod $page.Date -}}
+    {{- $schema = merge $schema (dict "dateModified" ($page.Lastmod.Format "2006-01-02T15:04:05Z07:00")) -}}
+  {{- end -}}
+{{- else if and $page.IsPage (eq $page.Section "talks") $page.Params.video $page.Description -}}
+  {{- $id := $page.Params.video -}}
+  {{- $video := index hugo.Data.seo.videos $id -}}
+  {{- if and $video (findRE `^[A-Za-z0-9_-]{11}$` $id) -}}
+    {{- $schema = dict "@context" "https://schema.org" "@type" "VideoObject"
+        "@id" (printf "%s#video" $page.Permalink) "name" $video.title
+        "description" $page.Description
+        "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" $id)
+        "embedUrl" (printf "https://www.youtube.com/embed/%s" $id)
+        "uploadDate" $video.upload_date -}}
+  {{- end -}}
+{{- end -}}
+{{- with $schema }}
+<script type="application/ld+json">{{ . | jsonify | safeJS }}</script>
+{{- end }}

@@ -1,0 +1,8 @@
+{{- $home := .Site.Home.Permalink -}}
+{{- $social := .Site.Params.social -}}
+{{- $person := dict "@type" "Person" "@id" (printf "%s#person" $home)
+    "name" .Site.Params.author.name "url" $home
+    "jobTitle" (cond (eq .Lang "fr") "Ingénieur logiciel et conférencier" "Software Engineer & Speaker")
+    "description" .Site.Params.description
+    "sameAs" (slice $social.linkedin $social.bluesky $social.github $social.mastodon $social.youtube) -}}
+{{- return $person -}}
