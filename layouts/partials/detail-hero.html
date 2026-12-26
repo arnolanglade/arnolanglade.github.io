@@ -6,7 +6,7 @@
     <div class="row gy-4 align-items-center">
       <div class="col-xl-5 col-12">
         <div class="detail-cover{{ if $talk }} talk-cover{{ end }} mx-auto">
-          {{ partial "content-image" (dict "context" . "src" (cond $talk "talk-header" "post-header") "alt" $alt "size" (cond $talk "842x" "1052x")) }}
+          {{ partial "content-image" (dict "context" . "src" (cond $talk "talk-header" "post-header") "alt" $alt "size" (cond $talk "416x" "528x") "sizes" (cond $talk "(min-width: 1200px) 416px, 224px" "(min-width: 1200px) 528px, calc(100vw - 48px)") "photo" (not $talk) "loading" "eager" "priority" (cond $talk "" "high")) }}
         </div>
       </div>
       <div class="post-header-left col-xl-7 col-12 text-center text-xl-start">

@@ -1,17 +1,22 @@
-@font-face {
-  font-family: 'Inter';
-  src: url('{{ site.BaseURL }}/fonts/Inter-Regular.ttf') format('truetype');
-  font-weight: normal;
+// The full fonts cover characters outside the common French and English subset.
+@mixin inter-font($name, $weight) {
+  @font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-#{$name}.woff2') format('woff2'), url('../fonts/Inter-#{$name}.ttf') format('truetype');
+    font-weight: $weight;
+    font-display: swap;
+    unicode-range: U+0250-036F, U+0400-1DFF, U+2070-209F, U+20D0-20FF, U+2150-218F, U+2300-24FF, U+2700-2FFF, U+A000-FDFF, U+FE20-FE2F, U+1F12F-1F149, U+1F16A-1F16B, U+1F800-1F8FF;
+  }
+
+  @font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-#{$name}-latin.woff2') format('woff2');
+    font-weight: $weight;
+    font-display: swap;
+    unicode-range: U+0000-024F, U+0370-03FF, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-214F, U+2190-21FF, U+2200-22FF, U+25A0-26FF, U+FEFF, U+FFFD;
+  }
 }
 
-@font-face {
-  font-family: 'Inter';
-  src: url('{{ site.BaseURL }}/fonts/Inter-SemiBold.ttf') format('truetype');
-  font-weight: 600;
-}
-
-@font-face {
-  font-family: 'Inter';
-  src: url('{{ site.BaseURL }}/fonts/Inter-Bold.ttf') format('truetype');
-  font-weight: bold;
-}
+@include inter-font('Regular', normal);
+@include inter-font('SemiBold', 600);
+@include inter-font('Bold', bold);

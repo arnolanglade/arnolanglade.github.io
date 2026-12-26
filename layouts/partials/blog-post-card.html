@@ -2,7 +2,7 @@
   <div class="border-radius-30 h-100">
     <a class="card text-decoration-none h-100" href="{{ .Permalink }}">
       <div class="aspect-ratio-62-5">
-        {{ partial "content-image" (dict "context" . "src" "post-header" "alt" .Title "size" "382x") }}
+        {{ partial "content-image" (dict "context" . "src" "post-header" "alt" .Title "size" "416x" "sizes" "(min-width: 1200px) 416px, (min-width: 992px) 296px, (min-width: 768px) 336px, calc(100vw - 48px)" "photo" true) }}
       </div>
       <div class="card-body bg-dark">
         <h3 class="card-title text-primary fs-3">{{ .Title }}</h3>

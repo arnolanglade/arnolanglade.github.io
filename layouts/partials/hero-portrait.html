@@ -1,6 +1,6 @@
 <div class="col-xl-5 me-image text-center">
   <figure class="hero-frame position-relative mb-0">
-    {{ partial "asset-image" (dict "src" "me/alpes-craft.jpg" "alt" "Arnaud Langlade" "size" "1052x" "class" "hero-portrait") }}
+    {{ partial "asset-image" (dict "src" "me/alpes-craft.jpg" "alt" "Arnaud Langlade" "size" "460x" "sizes" "(min-width: 1200px) 460px, 240px" "class" "hero-portrait" "photo" true "loading" "eager" "priority" (cond .IsHome "high" "")) }}
     <figcaption class="d-none d-xl-block position-absolute bottom-0 end-0 me-4 mb-2 px-2 rounded bg-dark bg-opacity-75 text-light">
       <small>AlpesCraft 2023 © Ludovic Poitou</small>
     </figcaption>
