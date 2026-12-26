@@ -1,0 +1,9 @@
+{{ with .Site.GetPage "/newsletter" }}
+  {{ $formID := .Params.newsletter_form_id }}
+  {{ with $formID }}
+    <div class="newsletter-form-wrapper" data-submit-label="{{ i18n "newsletter.submit" }}">
+      <script async src="{{ printf "https://eomail5.com/form/%s.js" . }}" data-form="{{ . }}" data-newsletter-form></script>
+    </div>
+  {{ end }}
+{{ end }}
+<p class="privacy">{{ i18n "newsletter.privacy" }}</p>

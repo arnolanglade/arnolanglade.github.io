@@ -158,30 +158,50 @@
 
 // Newsletter
 .newsletter {
-  .newsletter-form-wrapper {
-    display: flex;
-    justify-content: center;
+  .newsletter-intro {
+    width: 100%;
+    max-width: 720px;
   }
 
-  .newsletter-form-wrapper > * {
-    margin-left: auto;
-    margin-right: auto;
+  .newsletter-form-wrapper {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
   }
 
   form {
-    margin-left: auto;
-    margin-right: auto;
-
-    @media only screen and (min-width: 1200px) {
-      width: 550px;
-    }
+    width: 100%;
   }
   .title {
-    font-size: 58px;
+    font-size: clamp(2rem, 5vw, 58px);
   }
   .privacy {
     font-size: 12px;
+    line-height: 1.5;
+    margin: 1rem 0;
   }
+}
+
+.article-newsletter {
+  margin: 2rem 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid #dededb;
+  border-radius: 12px;
+  background: #f5f5f3;
+
+  h2 {
+    font-size: 1.5rem;
+    margin-bottom: .5rem;
+  }
+
+  > p:not(.privacy) {
+    margin-bottom: .5rem;
+  }
+}
+
+.newsletter-rss {
+  color: $dark;
+  font-size: .9rem;
 }
 
 .subscription-confirmed {
