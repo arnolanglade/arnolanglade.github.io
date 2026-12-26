@@ -20,7 +20,7 @@ Ola Ellnestam et Daniel Brolund ont développé la méthode Mikado en s'appuyant
 
 Cette méthode simplifie le refactoring. Vous pouvez améliorer continuellement votre base de code au lieu d'empiler beaucoup de changements qui ne peuvent pas être mergés parce que les suites de tests sont cassées. Il vaut mieux merger régulièrement de petits changements qui améliorent la qualité de votre base de code. Cette méthode est idéale pour le développement brownfield. Elle vous permet d'ajouter de nouvelles fonctionnalités ou de modifier les existantes sans casser le reste de l'application. De plus, elle facilite l'amélioration de l'architecture de l'application tout en permettant la livraison de nouvelles fonctionnalités en parallèle.
 
-Pour plus d'informations, jetez un œil à mon article de blog sur la [Méthode Mikado](/mikado-method.html)
+Pour plus d'informations, jetez un œil à mon article de blog sur la {{< local-link page="/blog/mikado-method" label="méthode Mikado" >}}.
 
 ## Essayez la MikadoApp
 

@@ -1,6 +1,6 @@
 ---
 author: "Arnaud Langlade"
-title: "Le design pattern Command and command handler"
+title: "Les commandes et leurs gestionnaires (Command et Command Handler)"
 url: "command-handler-patterns"
 date: "2024-04-02"
 image_credit: redaquamedia
@@ -27,7 +27,7 @@ Un command handler est simplement un callable qui réalise toutes les actions n�
 
 ## Comment cela fonctionne-t-il ?
 
-{{< image src="explain-command-handler.png" alt="Le design pattern Command and command handler" >}}
+{{< image src="explain-command-handler.png" alt="Les commandes et leurs gestionnaires (Command et Command Handler)" >}}
 
 Ce pattern suit quelques règles essentielles. La première stipule qu'une commande doit être traitée par un unique command handler car il existe une seule façon pour traiter un cas d'utilisation spécifique. La seconde règle précise que le command handler doit recevoir une commande valide. La validation de la commande garantit que les données fournies par l'utilisateur sont correctes, évitant ainsi l'échec de l’exécution de la commande. Cela permet également de fournir rapidement un retour à l'utilisateur concernant les données qu'il a soumises.
 

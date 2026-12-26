@@ -4,7 +4,7 @@ conference:
   title: Bordeaux PHP Meetup
   link: https://bordeaux.afup.org/
 date: 2014-11-20
-description: "Meetup PHP : je présente les principes SOLID et comment les appliquer en PHP. Je présente également les principes STUPID pour montrer la différence entre un bon et un mauvais code."
+description: "Comment appliquer les principes SOLID en PHP et reconnaître les pièges de conception résumés par STUPID."
 slideshare: opPNheMWKeZEwJ
 topics: ["SOLID", "OOP"]
 ---

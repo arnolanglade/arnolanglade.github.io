@@ -21,7 +21,7 @@
   {{- if and $video (findRE `^[A-Za-z0-9_-]{11}$` $id) -}}
     {{- $schema = dict "@context" "https://schema.org" "@type" "VideoObject"
         "@id" (printf "%s#video" $page.Permalink) "name" $video.title
-        "description" $page.Description
+        "description" (partial "head/description.html" $page)
         "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" $id)
         "embedUrl" (printf "https://www.youtube.com/embed/%s" $id)
         "uploadDate" $video.upload_date -}}

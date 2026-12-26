@@ -1,0 +1,9 @@
+{{- $event := .Params.conference.title -}}
+{{- if or (not $event) .Date.IsZero (not .Description) -}}
+  {{- errorf "Missing conference title, date or description in %s" .File.Path -}}
+{{- end -}}
+{{- $year := .Date.Format "2006" -}}
+{{- if not (hasSuffix $event $year) -}}
+  {{- $event = printf "%s %s" $event $year -}}
+{{- end -}}
+{{- return $event -}}

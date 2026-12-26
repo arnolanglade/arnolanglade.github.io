@@ -3,7 +3,7 @@ title: "Transformer vos modèles anémiques en modèles riches grâce au DDD tac
 conference: 
   title: Touraine Tech
   link: https://touraine.tech/
-description: "Conférence à l'Agile Touraine tech 2025 : lors de cette présentation, j'explique les les limitation des modèle anémique et comment concevoir des modèles riches et orientés métier grâce aux patterns tactiques du Domain-Driven Design (DDD)."
+description: "Comment utiliser les patrons tactiques du Domain-Driven Design pour intégrer les règles métier dans un modèle anémique."
 abstract: "Un CRUD, c’est simple et rapide. Mais est-ce suffisant pour créer n'importe quelle application ? Spoiler alert : non.
 
 Il y a quelques années, j’ai rejoint l’équipe core de Sylius, un projet open source où j'ai principalement contribué au développement d’un outil simplifiant la gestion des CRUD. À l’époque, je travaillais en web agency et cet outil m’a permis d’aller très vite. Mais quand j’ai rejoint Akeneo, un éditeur logiciel, j'ai vite compris que les CRUD ne suffisaient pas.

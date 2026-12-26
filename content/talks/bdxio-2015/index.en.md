@@ -1,9 +1,9 @@
 ---
-title: Php trollons, mais trollons bien!
+title: PHP, trollons, mais trollons bien !
 conference: 
-  title: Bdx.io 2015
+  title: BDX.io 2015
   link: https://www.bdxio.fr
-description: "Talk ad BDX.io"
+description: "Slides from my French talk “PHP, trollons, mais trollons bien !”."
 date: 2015-11-06
 slideshare: T47ywQ5x10qhC
 ---

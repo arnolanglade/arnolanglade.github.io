@@ -20,7 +20,7 @@ Ola Ellnestam and Daniel Brolund developed the Mikado Method based on their expe
 
 This method simplifies refactoring. You can continuously improve your codebase instead of stacking a lot of changes which can’t be merged because the test suites are broken. It’s better to regularly merge small changes that improve your codebase quality. This method is ideal for brownfield development. It enables you to add new features or alter existing ones without breaking the rest of the application. Moreover, it facilitates the improvement of the application's architecture while allowing the delivery of new features concurrently.
 
-For more information, have a look at my blog post on the [Mikado Method](/mikado-method.html)
+For more information, have a look at my blog post on the {{< local-link page="/blog/mikado-method" label="Mikado Method" >}}.
 
 ## Try the MikadoApp
 Try the Mikado App online. For now, I am only using the Vercel free plan, meaning the application may be slow.

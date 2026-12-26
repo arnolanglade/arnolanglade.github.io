@@ -1,5 +1,5 @@
 ---
-title: Symfony, Hexagonal architecture and CQRS
+title: Symfony, architecture hexagonale et CQRS
 date: 2025-01-20
 image_credit: alexkixa
 url: hexgonal-architecture-and-cqrs-with-symfony

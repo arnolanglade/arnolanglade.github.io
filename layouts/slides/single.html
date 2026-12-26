@@ -1,1 +1,3 @@
-{{.Content}}
+{{- /* Older exports have an unterminated class attribute before the head. */ -}}
+{{- $html := replace .Content "ua-phantomjs>" "ua-phantomjs\">" -}}
+{{- replaceRE `(?i)<head>` `<head><meta name="robots" content="noindex,follow">` $html 1 | safeHTML -}}
