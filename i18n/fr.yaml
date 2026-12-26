@@ -45,8 +45,12 @@ talks:
     button: "Voir les slides en plein écran"
 
 newsletter:
-  title: "Recevez chaque mois des conseils tech pratiques"
-  text: "Abonnez-vous pour recevoir une newsletter pleine de retours d’expérience, d’astuces et de bonnes pratiques. Restez en avance dans le jeu du code !"
+  title: "Recevoir mes prochains articles"
+  text: "J’écris sur la conception logicielle et ce que j’apprends en travaillant avec des équipes produit. Si ces sujets t’intéressent, je t’envoie mes prochains articles par email."
+  articleTitle: "Cet article t’a plu ?"
+  articleText: "Reçois les prochains par email."
+  submit: "Je m’abonne"
+  rss: "Suivre les articles par RSS"
   privacy: "Vos données resteront strictement confidentielles et seront exclusivement utilisées pour communiquer avec vous. Soyez assuré(e) qu'elles ne seront jamais vendues à des tiers."
 
 footer:

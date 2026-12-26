@@ -45,8 +45,12 @@ talks:
     button: "View slides in full screen"
 
 newsletter:
-  title: "Get practical tech tips every month"
-  text: "Subscribe to receive a newsletter (in French, for now) packed with insights, tips, and best practices. Stay ahead in the coding game!"
+  title: "Get my next articles"
+  text: "I write about software design and what I learn working with product teams. If those topics interest you, I’ll send my next articles to your inbox."
+  articleTitle: "Enjoyed this article?"
+  articleText: "Get the next ones by email."
+  submit: "Subscribe"
+  rss: "Follow the articles via RSS"
   privacy: "Your data will remain strictly confidential and will be used exclusively to communicate with you. Be assured that it will never be sold to third parties."
 
 footer:

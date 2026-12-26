@@ -1,0 +1,7 @@
+{{ with .Site.GetPage "/blog" }}
+  {{ with .OutputFormats.Get "RSS" }}
+    <a class="newsletter-rss d-inline-flex align-items-center gap-2 link-offset-2" href="{{ .RelPermalink }}">
+      {{ partial "icons/rss.html" }} {{ i18n "newsletter.rss" }}
+    </a>
+  {{ end }}
+{{ end }}
