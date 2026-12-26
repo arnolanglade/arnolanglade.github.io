@@ -4,7 +4,7 @@
     <div class="container">
       <div class="row pb-5">
         {{ with .Params.abstract }}
-        {{ . | markdownify }}
+          <div class="col-12">{{ . | markdownify }}</div>
         {{ end }}
 
         {{ with .Params.video }}

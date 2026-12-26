@@ -10,7 +10,9 @@ home:
   events: "We also host evenings of talks where we explore a topic with our speakers and continue the conversation over a drink."
   photo: "Audience at an Ocean Tech evening at Docorga"
   discover: "Discover Ocean Tech"
-  featured: "Featured talks"
+  talksTitle: "My Talks"
+  latest: "Latest Articles"
+  viewAll: "View all"
   talks: "All talks"
   section:
     testimonials:

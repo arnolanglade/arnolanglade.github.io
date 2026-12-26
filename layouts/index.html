@@ -2,14 +2,11 @@
   {{ partial "sections/me.html" . }}
   {{ with .Site.GetPage "/blog" }}
     <section class="section container py-5">
-      <h2 class="display-5 fw-bold mb-4 text-center">{{ i18n "post.last-posts" }}</h2>
+      {{ partial "sections/collection-heading.html" (dict "title" (i18n "home.latest") "label" (i18n "home.articles") "url" .RelPermalink) }}
       <div class="row g-4">
         {{ range first 3 .RegularPages.ByDate.Reverse }}
           {{ partial "blog-post-card.html" . }}
         {{ end }}
-      </div>
-      <div class="text-center mt-4">
-        <a class="btn btn-outline-dark px-4" href="{{ .RelPermalink }}">{{ i18n "home.articles" }}</a>
       </div>
     </section>
   {{ end }}
@@ -33,13 +30,12 @@
 
   {{ with .Site.GetPage "/talks" }}
     <section class="section container py-5 text-center">
-      <h2 class="display-5 fw-bold mb-4">{{ i18n "home.featured" }}</h2>
+      {{ partial "sections/collection-heading.html" (dict "title" (i18n "home.talksTitle") "label" (i18n "home.talks") "url" .RelPermalink) }}
       <div class="row g-4">
         {{ range first 3 (where .RegularPages.ByDate.Reverse "Params.featured" true) }}
           {{ partial "talk-card.html" . }}
         {{ end }}
       </div>
-      <a class="btn btn-outline-dark px-4 mt-4" href="{{ .RelPermalink }}">{{ i18n "home.talks" }}</a>
     </section>
   {{ end }}
 

@@ -10,7 +10,9 @@ home:
   events: "Lors de nos soirées conférences, on prend le temps de creuser un sujet avec les intervenants et de poursuivre la discussion autour d’un verre."
   photo: "Le public d’une soirée Ocean Tech chez Docorga"
   discover: "Découvrir Ocean Tech"
-  featured: "Conférences à la une"
+  talksTitle: "Mes conférences"
+  latest: "Derniers articles"
+  viewAll: "Tout voir"
   talks: "Toutes les conférences"
   section:
     testimonials:

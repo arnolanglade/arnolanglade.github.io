@@ -412,3 +412,10 @@
 .author-avatar {
   width: 11rem;
 }
+
+@include media-breakpoint-down(md) {
+  .collection-heading {
+    h2 { font-size: clamp(1.25rem, 6vw, 1.75rem); }
+    a { font-size: .875rem; }
+  }
+}
