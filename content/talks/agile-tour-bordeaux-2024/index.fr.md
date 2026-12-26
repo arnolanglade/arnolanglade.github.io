@@ -12,4 +12,9 @@ Lors de cette présentation, je partagerai comment nous avons remplacé ces réu
 slides: "agile-tour-example-mapping"
 video: _6X_1PPCj8c
 date: 2024-10-30
+topics: ["example-mapping", "BDD", "methodology"]
+related_posts: ["/blog/understanding-business-before-coding"]
+topic_featured: true
 ---
+
+Pour retrouver le contexte de cet atelier, je parle aussi de {{< local-link page="/blog/understanding-business-before-coding" label="la compréhension du métier avant de coder" >}}.

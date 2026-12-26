@@ -9,4 +9,5 @@ abstract: "Pendant pas mal d'années, j’ai préparé les sujets à venir avec 
 video: 57g1ocHZqt0
 slides: "sunny-tech-example-mapping"
 date: 2023-06-30
+topics: ["example-mapping", "BDD", "methodology"]
 ---

@@ -9,6 +9,7 @@ aliases:
 description: "The dependency inversion principle is a great design pattern, it makes applications more modular and easier to test. A React Context can help to implement this pattern in a React application. Learn how in this new blog article."
 keywords: "react,reactjs,dependency injection,dependency inversion,coupling,software,design pattern,SOLID,react context, react dependency injection, react dependency inversion"
 tags: [react, SOLID, design-patterns]
+topics: ["react", "SOLID", "design-patterns"]
 ---
 
 Today, I would like to cover dependency injection in React. I worked with several frameworks using tools to build and inject dependencies. It is pretty convenient if you apply the dependency inversion principle because you can easily change a dependency with another one.

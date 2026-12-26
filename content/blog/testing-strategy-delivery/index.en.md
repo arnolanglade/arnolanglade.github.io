@@ -5,7 +5,10 @@ url: "testing-strategy-delivery"
 image_credit: "nguyendhn"
 description: "A poor testing strategy can slow down your team. Learn how to improve feedback loops and speed up software delivery."
 keywords: "testing strategy,software testing,software delivery,slow CI,end-to-end tests,unit tests,fast feedback,software quality,feedback loop,continuous integration,automated tests,CI performance,test reliability,integration tests,CI/CD pipeline,software development"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "testing"]
+topics: ["testing", "delivery"]
+series: [software-mindset]
+related_posts: ["/blog/friday-5pm-deployment", "/blog/saas-software-delivery-production"]
 ---
 
 Tests are supposed to help teams deliver more safely.  
@@ -52,7 +55,7 @@ Integration tests, which verify that the application works correctly with extern
 
 And finally, a few end-to-end tests, used carefully to validate critical features where a regression would have a direct impact on the business.
 
-Each type of test has a different role.
+Each type of test has a different role. In my {{< local-link page="/talks/agile-tour-bordeaux-2023" label="unit testing talk" >}}, I share the difficulties I encountered when writing tests.
 
 When this balance is not respected, the test suite becomes slow, fragile, and difficult to maintain.
 

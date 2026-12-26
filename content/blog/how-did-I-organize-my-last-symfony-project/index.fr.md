@@ -9,6 +9,7 @@ aliases:
 description: "Dans cet article de blog, je vais expliquer comment j'ai organisé mes derniers projets Symfony. Ils sont principalement inspirés par l'architecture Hexagonale et CQRS."
 keywords: "software,software architecture,symfony,cqrs,cqrs with symfony,php,hexagonal architecture,hexagonal architecture with symfony,port and adapters"
 tags: [software-architecture, symfony]
+topics: ["software-architecture", "symfony"]
 ---
 
 Dans cet article, je vais expliquer comment j’ai organisé mes derniers projets Symfony. J’utilise principalement l’architecture hexagonale et CQRS. Gardez à l’esprit que je ne vise pas à appliquer ces architectures de manière stricte. Je me contente de reprendre les concepts qui m’aident à créer une base de code simple et bien organisée.
@@ -48,6 +49,8 @@ Les `Sorties` font référence aux outils dont l’application a besoin pour fon
 **Remarque :** Consultez mon article de blog sur l’architecture hexagonale pour approfondir le sujet :  
 
 {{< page-link page="hexagonal-architect-by-example" >}}
+
+Pour voir cette architecture en pratique, j’en parle aussi dans ma {{< local-link page="/talks/afup-day-2024" label="conférence à l’Afup Day" >}}.
 
 Sur cette base, ma première décision a été de diviser le répertoire `src` en trois zones : `Domain`, `Infrastructure` et `UserInterface`.
 
@@ -128,7 +131,7 @@ Comme vous l'avez peut-être remarqué, l'entité `Map` a une relation one-to-ma
 
 Le dossier `UseCase` contient tout le code nécessaire pour orchestrer les cas d'utilisation, tels que les commandes, leurs handlers et les validations métier.
 
-**Astuce :* Je n'ajoute pas le suffixe "Repository" aux dépôts. À la place, j'essaie d'utiliser un concept métier pour le nom, comme `ProductCatalog` pour un agrégat `Product`. Si je ne trouve pas de concept métier adapté, j'utilise la forme plurielle du nom de l'agrégat, car un repository représente une collection d'objets.
+**Astuce :* Je n'ajoute pas le suffixe "Repository" aux dépôts. À la place, j'essaie d'utiliser un concept métier pour le nom, comme `ProductCatalog` pour un agrégat `Product`. Si je ne trouve pas de concept métier adapté, j'utilise la forme plurielle du nom de l'agrégat, car un repository représente une collection d'objets. Je reviens sur cette distinction dans ma {{< local-link page="/talks/forum-php-2018" label="conférence sur les repositories au Forum PHP" >}}.
 
 J'organise les racines des dossiers `Infrastructure` et `UserInterface` de la même manière que pour le `Domain`.
 

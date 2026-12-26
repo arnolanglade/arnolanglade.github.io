@@ -13,4 +13,5 @@ slides: "agile-tour-example-mapping"
 date: 2025-06-05
 featured: true
 video: 0Qlx7q1-GZA
+topics: ["example-mapping", "BDD", "methodology"]
 ---

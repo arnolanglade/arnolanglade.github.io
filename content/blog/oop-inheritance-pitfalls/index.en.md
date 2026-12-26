@@ -8,6 +8,7 @@ aliases:
 description: Discover the complexities of excessive inheritance in object-oriented programming (OOP) and understand why careful consideration is crucial to avoid potential problems and pitfalls.
 keywords: OOP,OOP inheritance,OOP principles,OOP composition,Open-Closed principle,OOP best practices,coding tips,software development
 tags: [OOP]
+topics: ["OOP"]
 ---
 
 In OOP, the simplest way to change the behavior of a class A is to create a class B that extends class A. Extensions allow you to override any public and protected methods of the parent class. That‘s quite simple, right?

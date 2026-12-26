@@ -8,6 +8,7 @@ aliases:
 description: "Explorez le design pattern de bus de commande (command bus) : un guide complet pour comprendre son rôle dans l'architecture logicielle, ses avantages et comment il fonctionne avec le bus d'événements (event bus) pour rendre votre application plus modulaire et évolutive"
 keywords:  "command bus design pattern,event bus design pattern,software architecture,command bus,event bus,middleware design pattern,bus de command, bus d'évènement,middleware en conception logicielle,gestion des commandes et des événements"
 tags: [command-bus, design-patterns, software-architecture]
+topics: ["command-bus", "design-patterns", "software-architecture"]
 ---
 
 ## Qu'est-ce qu'un bus ?
@@ -61,7 +62,7 @@ Maintenant, je vais partager avec vous deux méthodes pour dispatcher des évén
 Comme je l'ai expliqué plus tôt, un événement informe quelque chose qui s’est passé au sein de l'application. Les événements doivent être dispatchés à la fin de la transaction. Vous ne devriez pas les dispatcher tant que la transaction n’est pas fini parce que si quelque chose tourne mal, vous dispatcherez des événements qui n'ont pas de sens. Pour illustrer ce que je viens de dire, prenons le même exemple qu'auparavant : la création de compte. Si vous dispatchez un événement `AccountCreated` avant que la transaction soit validée et qu'une erreur survient après que l'événement a été dispatché, vous enverrez un email aux utilisateurs, mais ils n'auront pas de compte.
 
 
-**Note:** Dans mon précédent [article de blog](https://www.arnaudlanglade.com/fr/command-handler-patterns/) sur le pattern des commandes et des command handlers, j'ai dis qu'un command handler devait retourner void. L'idée ici est que seul le bus de commandes doit retourner void. Seul le “handler finder middleware” doit être conscient du résultat de l'exécution du handler.
+**Note:** Dans mon précédent article de blog sur le pattern des commandes et des command handlers, j'ai dis qu'un command handler devait retourner void. L'idée ici est que seul le bus de commandes doit retourner void. Seul le “handler finder middleware” doit être conscient du résultat de l'exécution du handler.
 
 J'ai écrit plusieurs articles sur comment gérer une commande, valider ses données, gérer les permissions des utilisateurs, etc. Jetez un œil à ces articles :
 

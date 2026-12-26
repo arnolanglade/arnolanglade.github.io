@@ -5,7 +5,10 @@ url: "faire-du-logiciel-pas-juste-ecrire-du-code"
 image_credit: "altumcode"
 description: "Pourquoi écrire du code ne suffit pas pour créer un logiciel utile : feedback utilisateur, simplicité et livraison régulière pour réellement livrer de la valeur."
 keywords: "livrer de la valeur logiciel,développement logiciel,livraison incrémentale logiciel,feedback utilisateur logiciel,dette fonctionnelle,delivery logiciel,développement produit logiciel,feature inutile logiciel"
-tags: [software-mindset-series]
+tags: ["software-mindset-series"]
+topics: ["delivery", "product"]
+series: [software-mindset]
+related_posts: ["/blog/understanding-business-before-coding", "/blog/saas-software-delivery-production"]
 ---
 
 J’ai vu beaucoup d’équipes produire du code, parfois de très bonne qualité, sans jamais vraiment livrer de valeur.
@@ -46,6 +49,8 @@ Cette approche permet deux choses essentielles :
 
 * apprendre plus vite
 * éviter de construire des fonctionnalités complexes qui ne seront jamais utilisées
+
+Le coût des {{< local-link page="/blog/unnecessary-features-software-complexity" label="fonctionnalités peu utilisées" >}} se cumule au fil des évolutions.
 
 Un logiciel devient difficile à faire évoluer non seulement à cause de la dette technique, mais aussi à cause de la dette fonctionnelle.
 

@@ -10,6 +10,7 @@ aliases:
 description: Testing can be really difficult for beginners. The main reason is that your code probably uses IO. This blog post gives you tips about improving your code design to ease testing.
 keywords: "software,testing,unit test,coupling,io,dependency inversion"
 tags: [testing, OOP]
+topics: ["testing", "OOP"]
 ---
 
 > Unit tests are typically automated tests written and run by software developers to ensure that a section of an application (known as the "unit") meets its design and behaves as intended
@@ -322,3 +323,5 @@ class MyClass
 **Caution:** That does not mean you should use interfaces everywhere! Knowing when to introduce new abstractions might be hard at the beginning, there is no magic recipe!
 
 Thanks to my proofreaders [@LaureBrosseau](https://www.linkedin.com/in/laurebrosseau) and [@jjanvier_](https://twitter.com/jjanvier_).
+
+For more on this topic, see {{< local-link page="/talks/agile-tour-bordeaux-2023" label="my talk on unit testing" >}}.

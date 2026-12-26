@@ -11,6 +11,7 @@ tags: [
     "command-bus",
     "design-patterns",
 ]
+topics: ["command-bus", "design-patterns"]
 ---
 
 This pattern is really interesting; it can help you handle use cases. A command represents the user's intent, while the command handler performs the actions needed to achieve the use case. Let’s dig a bit into these two concepts.

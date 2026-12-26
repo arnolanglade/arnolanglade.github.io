@@ -10,6 +10,7 @@ tags: [
     "command-bus",
     "design-patterns",
 ]
+topics: ["command-bus", "design-patterns"]
 ---
 
 Ce modèle est vraiment intéressant et peut vous aider à gérer vos cas d'utilisation (use cases). Une `command` représente l'intention de l'utilisateur, tandis que le `command handler` réalise les actions nécessaires pour accomplir le cas d'utilisation. Approfondissons un peu ces deux concepts.

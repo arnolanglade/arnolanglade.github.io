@@ -5,7 +5,10 @@ url: "deploiement-vendredi-17h"
 image_credit: "sincerelymedia"
 description: "Pourquoi attendre avant de déployer augmente le risque. Retour d’expérience sur un déploiement un vendredi 17h et l’importance de livrer souvent."
 keywords: "déploiement logiciel,mise en production,continuous delivery,livrer souvent,déploiement en production,risque en production,déploiement logiciel équipe,release logiciel,delivery software,"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "testing"]
+topics: ["delivery", "testing"]
+series: [software-mindset]
+related_posts: ["/blog/saas-software-delivery-production"]
 ---
 
 Il y a quelques années, j’ai attendu deux semaines avant de déployer une fonctionnalité.
@@ -62,7 +65,7 @@ C’est pour ça que j’essaie de livrer le plus souvent possible.
 Pas forcément des fonctionnalités complètes.
 Mais des incréments stables.
 
-Des petites évolutions qui peuvent partir en production à tout moment.
+Des petites évolutions qui peuvent partir en production à tout moment. Une {{< local-link page="/blog/testing-strategy-delivery" label="stratégie de tests fiable" >}} aide à garder ce rythme.
 
 ## Une production qui devient un outil de feedback
 

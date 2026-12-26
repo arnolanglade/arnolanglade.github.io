@@ -5,7 +5,10 @@ url: "saas-delivery-logiciel-production"
 image_credit: "simonkadula"
 description: "Passer au SaaS change le delivery : pourquoi merger du code ne suffit plus et comment livrer en production de manière fiable et régulière."
 keywords: "saas delivery logiciel,mise en production logiciel,livraison continue,ci cd logiciel,déploiement logiciel,feedback loop développement,on premise vs saas,livrer en production,cycle de livraison logiciel,engineering delivery"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "testing"]
+topics: ["delivery", "testing", "software-architecture"]
+series: [software-mindset]
+related_posts: ["/blog/testing-strategy-delivery"]
 ---
 
 Au début, on ne se rend pas vraiment compte de ce que le passage au SaaS implique.
@@ -56,6 +59,8 @@ Cela implique plusieurs choses :
 * une CI rapide
 * un système de déploiement automatisé
 * la capacité à revenir en arrière rapidement en cas de problème
+
+Le retour sur {{< local-link page="/blog/friday-5pm-deployment" label="mon déploiement du vendredi à 17h" >}} montre ce qui peut arriver quand les changements s’accumulent.
 
 Sans ces éléments, livrer devient risqué.
 Et si livrer devient risqué, les équipes livrent moins souvent.

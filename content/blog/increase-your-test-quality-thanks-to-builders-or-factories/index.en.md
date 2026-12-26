@@ -9,6 +9,7 @@ aliases:
 description: "Bad tests are hard to maintain and they slow down your productivity. Test code quality is as important as production code. The builder or factory patterns can help you to improve your test code quality. It will ease test refactoring and make tests more readable."
 keywords: "testing,test,software,design pattern,code quality,builder pattern,factory pattern,test code quality,test quality,test readability,test refactoring"
 tags: [testing]
+topics: ["testing"]
 ---
 
 In a previous [blog post](http://arnolanglade.github.io/you-should-not-expose-objects-state-to-test-them.html), I explained why it’s better to compare object instances instead of exposing their state to test them. This avoids breaking encapsulation and it does not have any impact on their design.

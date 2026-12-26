@@ -12,4 +12,5 @@ Lors de cette présentation, je partagerai comment nous avons remplacé ces réu
 slides: "agile-tour-example-mapping"
 video: _6X_1PPCj8c
 date: 2024-10-31
+topics: ["example-mapping", "BDD", "methodology"]
 ---

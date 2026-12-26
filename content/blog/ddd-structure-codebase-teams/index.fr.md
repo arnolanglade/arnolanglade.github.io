@@ -5,7 +5,10 @@ url: "ddd-structurer-codebase-equipes"
 image_credit: "shanerounce"
 description: "Quand la codebase grandit, le delivery ralentit. Découvrez comment structurer vos équipes et votre code avec le DDD pour retrouver de la fluidité."
 keywords: "DDD stratégique,bounded context,context map,structuration codebase,organisation équipes tech,delivery logiciel,dette technique organisationnelle,architecture logicielle,complexité logiciel,pourquoi le delivery ralentit,structurer une équipe technique,organisation codebase monolithe,DDD pour équipes,réduire les dépendances entre équipes,améliorer la vélocité équipe tech"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "DDD", "software-architecture"]
+topics: ["DDD", "software-architecture", "team-organization"]
+series: [software-mindset]
+related_posts: ["/blog/how-did-I-organize-my-last-symfony-project"]
 ---
 
 Au début d’un projet, tout semble simple. L’équipe est petite, la codebase est unique, et les échanges sont rapides. On avance vite, sans trop de contraintes.
@@ -55,6 +58,10 @@ On peut les voir comme des “applications dans l’application”. Chaque conte
 Ils sont découplés les uns des autres, et leurs interactions sont clairement définies.
 On sait qui dépend de qui, quelles informations circulent et comment elles doivent être échangées.
 
+Pour voir le DDD à l’échelle du modèle, je présente aussi les patterns tactiques à Touraine Tech.
+
+{{< page-link page="/talks/touraine-tech-2025" >}}
+
 Cette vision d’ensemble est formalisée dans une Context Map, qui permet de représenter les relations entre les différents contextes et de clarifier les dépendances.
 
 ## Donner des responsabilités claires
@@ -70,6 +77,8 @@ En limitant les dépendances et les zones de conflit, ce fonctionnement a permis
 ## Structurer pour mieux livrer
 
 Après ce découpage, les frictions entre équipes ont diminué et il est devenu plus simple de faire évoluer la codebase sans impacter les autres équipes.
+
+Pour une autre façon de limiter les silos, je partage aussi mes réflexions sur les {{< local-link page="/blog/fullstack-vs-specialization-tech-teams" label="équipes et la spécialisation fullstack" >}}.
 
 Les interactions n’ont pas disparu, mais elles sont devenues plus claires et surtout moins bloquantes.
 

@@ -9,6 +9,7 @@ aliases:
 description: "Adding too many props will make your components complex, hard to understand and maintain. Instead opt for several small components and apply composition. Learn how in this blog article."
 keywords: "react,reactjs,composition,javascript,typescript,react composition,react props drilling,react component props,react component testing"
 tags: [react, testing]
+topics: ["react", "testing"]
 ---
 
 In this blog post, I would like to speak about how composition can improve your React codebase. It’s easy to add a lot of props to your component to make them configurable but it’s not a good idea.

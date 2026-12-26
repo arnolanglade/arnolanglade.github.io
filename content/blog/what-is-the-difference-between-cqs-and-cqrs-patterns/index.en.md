@@ -9,6 +9,7 @@ aliases:
 description: "CQS and CQRS are misunderstood design patterns. They are more simple than people think! CQS is about dividing an object's methods into two categories: commands and queries while CQRS is about separating query and command into two objects."
 keywords: "cqs,cqrs,design pattern,software,software architecture,command query segregation,command query responsibility segregation,cqs pattern,cqrs pattern,cqs vs cqrs,cqs vs cqrs pattern,cqs vs cqrs design pattern,cqs vs cqrs software design pattern,cqs vs cqrs software design pattern difference,cqs vs cqrs difference,cqs vs cqrs design pattern difference,cqs vs cqrs software design pattern difference,"
 tags: [software-architecture, design-patterns]
+topics: ["software-architecture", "design-patterns"]
 ---
 
 I recently found out that I did not grasp those design patterns. There are a lot of resources on the Internet about them but they are not always accurate. That’s a shame because they are pretty simple. I will share my understanding of them with you.
@@ -109,3 +110,5 @@ I've written a blog post to explain what is a commands and we can apply it to qu
 {{< page-link page="command-handler-patterns" >}}
 
 Thanks to my proofreader [@LaureBrosseau](https://www.linkedin.com/in/laurebrosseau).
+
+For more on this topic, see {{< local-link page="/talks/afup-day-2024" label="my Afup Day talk on Symfony and CQRS" >}}.

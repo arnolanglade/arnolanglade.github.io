@@ -1,0 +1,32 @@
+{{- $page := . -}}
+{{- $result := slice -}}
+{{- $seen := slice .RelPermalink -}}
+{{- range .Params.related_posts -}}
+  {{- $link := partial "links/resolve.html" (dict "ref" . "context" $page) -}}
+  {{- with $link.page -}}
+    {{- if and (not $link.fallback) (eq .Section "blog") (not (in $seen .RelPermalink)) (lt (len $result) 3) -}}
+      {{- $result = $result | append . -}}
+      {{- $seen = $seen | append .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $fresh := slice -}}
+{{- $linked := slice -}}
+{{- $content := .Content -}}
+{{- range (site.RegularPages.Related .) -}}
+  {{- if and (eq .Section "blog") (eq .Language.Lang $page.Language.Lang) (not (in $seen .RelPermalink)) -}}
+    {{- if strings.Contains $content .RelPermalink -}}
+      {{- $linked = $linked | append . -}}
+    {{- else -}}
+      {{- $fresh = $fresh | append . -}}
+    {{- end -}}
+    {{- $seen = $seen | append .RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+{{- range $fresh -}}
+  {{- if lt (len $result) 3 }}{{ $result = $result | append . }}{{ end -}}
+{{- end -}}
+{{- range $linked -}}
+  {{- if lt (len $result) 3 }}{{ $result = $result | append . }}{{ end -}}
+{{- end -}}
+{{- return $result -}}

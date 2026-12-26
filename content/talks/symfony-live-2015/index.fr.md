@@ -9,6 +9,7 @@ keyword: "sylius,resource bundle,crud,symfony,rad"
 video: O8jzsNVFQHg
 date: 2015-03-01
 slideshare: p8KjWf2PyoB94R
+topics: ["symfony"]
 ---
 
 ## Resources

@@ -5,7 +5,10 @@ url: "fonctionnalites-inutiles-complexite-logiciel"
 image_credit: "glencarrie"
 description: "Les fonctionnalités inutiles peuvent ralentir toute une équipe. Découvrez comment la complexité produit s’accumule et pourquoi comprendre le besoin est essentiel."
 keywords: "fonctionnalités inutiles,complexité logiciel,dette fonctionnelle,complexité produit,delivery logiciel,architecture logiciel,comprendre le besoin utilisateur,pourquoi trop de fonctionnalités ralentissent un produit,complexité logiciel et fonctionnalités inutiles,comment éviter de développer des fonctionnalités inutiles,comprendre le besoin avant de coder,réduire la complexité d’un logiciel,Event Storming,Example Mapping,complexité technique,dette technique,feature creep,product engineering,delivery software,"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "methodology"]
+topics: ["product", "example-mapping", "methodology"]
+series: [software-mindset]
+related_posts: ["/blog/building-software-not-just-writing-code"]
 ---
 
 
@@ -111,6 +114,8 @@ Avec le temps, j’ai appris qu’il vaut mieux investir du temps avant d’écr
 Comprendre le métier. Comprendre les besoins. Et surtout développer de l’empathie pour les utilisateurs.
 
 Des ateliers comme Event Storming ou Example Mapping sont très utiles pour ça.
+
+Je reviens sur ces ateliers dans {{< local-link page="/blog/understanding-business-before-coding" label="mon article sur la compréhension du métier" >}}.
 
 Ils permettent d’aligner les équipes produit et techniques sur ce que l’on veut réellement construire.
 

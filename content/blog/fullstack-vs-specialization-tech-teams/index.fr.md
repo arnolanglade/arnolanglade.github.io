@@ -5,6 +5,7 @@ url: "fullstack-vs-specialisation-equipes-tech"
 image_credit: pf91_photography
 description: "Pourquoi les équipes trop spécialisées ralentissent avec le temps et comment une vision fullstack aide à mieux collaborer et à livrer des fonctionnalités."
 keywords: "développeur fullstack,spécialisation développeur,silos dans les équipes tech,T-shaped developer,product engineer, ingénieur produit, collaboration équipe tech,organisation équipe développement,delivery logiciel,développeur polyvalent,vision globale logiciel,event storming,"
+topics: ["team-organization"]
 ---
 
 Vous avez sûrement déjà entendu cette phrase :
@@ -46,7 +47,7 @@ Pour mieux accompagner les équipes, j’ai aussi commencé à m’intéresser d
 
 J’ai également passé de plus en plus de temps à échanger avec les équipes produit et les utilisateurs, à analyser les métriques d’usage.
 
-Comprendre le besoin avant de coder est devenu une étape essentielle dans ma démarche.
+Comprendre le besoin avant de coder est devenu une étape essentielle dans ma démarche. Je détaille cette approche dans mon article sur la {{< local-link page="/blog/understanding-business-before-coding" label="compréhension du métier" >}}.
 
 ## Quand la spécialisation crée des silos
 

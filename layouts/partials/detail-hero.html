@@ -13,7 +13,7 @@
         {{ with .GetTerms "tags" }}
           <p class="d-flex flex-wrap gap-2 justify-content-center justify-content-xl-start">
             {{ range . }}
-              <a class="text-dark badge bg-primary text-decoration-none" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+              <a class="text-dark badge bg-primary text-decoration-none" href="{{ .RelPermalink }}">{{ (partial "links/topic-info.html" .).title }}</a>
             {{ end }}
           </p>
         {{ end }}

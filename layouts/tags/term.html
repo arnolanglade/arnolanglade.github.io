@@ -1,24 +1,50 @@
 {{ define "main" }}
-  <section class="section blog-list py-5">
+  {{ $info := partial "links/topic-info.html" . }}
+  <section class="section blog-single py-5 bg-dark">
     <div class="container">
-      <div class="row justify-content-center pb-5">
-        <div class="col-12 col-xl-6">
-          {{ with .Title }}
-            <h2 class="fs-1 fw-bold text-center text-primary pb-3">{{ . }}</h2>
-          {{ end }}
-          {{ with .Description }}
-            <p class="text-dark text-center pb-3">{{ . }}</p>
-          {{ end }}
+      <div class="row align-items-center">
+        <div class="col-xl-6 col-12">
+          <div class="post-image">{{ partial "asset-image" (dict "src" "blog/tags.webp" "alt" "" "size" "600x") }}</div>
         </div>
-      </div>
-      <div class="row g-4 pb-5">
-        {{ range (.Paginate .RegularPages).Pages }}
-          {{ partial "blog-post-card.html" . }}
-        {{ end }}
-      </div>
-      <div class="row pb-5">
-        {{ template "_internal/pagination.html" . }}
+        <div class="post-header-left col-xl-6 col-12">
+          <h1 class="page-title display-1 fw-bold text-primary mt-5 mb-xl-0 w-100">{{ $info.title }}</h1>
+          {{ with $info.intro }}<p class="text-light mt-3">{{ . }}</p>{{ end }}
+        </div>
       </div>
     </div>
   </section>
+  <section class="section blog-list pt-5">
+    <div class="container">
+      {{ partial "tags-list" . }}
+      {{ if eq (lower .Data.Term) "software-mindset-series" }}
+        <h2 class="fw-bold text-center mb-4">{{ i18n "topics.collection" }}</h2>
+        <div class="row g-4 pb-5">
+          {{ range sort .RegularPages "Date" "asc" }}{{ partial "blog-post-card.html" . }}{{ end }}
+        </div>
+      {{ else }}
+        <div class="row g-4 pb-5">
+          {{ range (.Paginate .RegularPages).Pages }}{{ partial "blog-post-card.html" . }}{{ end }}
+        </div>
+        <div class="row">{{ template "_internal/pagination.html" . }}</div>
+      {{ end }}
+      {{ $term := lower .Data.Term }}
+      {{ $talks := slice }}
+      {{ $seriesPaths := slice }}
+      {{ range .RegularPages }}{{ $seriesPaths = $seriesPaths | append .Path }}{{ end }}
+      {{ range where site.RegularPages "Section" "talks" }}
+        {{ $topics := slice }}
+        {{ range .Params.topics }}{{ $topics = $topics | append (lower .) }}{{ end }}
+        {{ $inSeries := false }}
+        {{ range .Params.related_posts }}{{ if in $seriesPaths . }}{{ $inSeries = true }}{{ end }}{{ end }}
+        {{ if and .Params.topic_featured (or (in $topics $term) (and (eq $term "software-mindset-series") $inSeries)) }}
+          {{ $talks = $talks | append . }}
+        {{ end }}
+      {{ end }}
+      {{ with $talks }}
+        <h2 class="fw-bold text-center mt-4 mb-4">{{ i18n "topics.talks" }}</h2>
+        <div class="row g-4 pb-5">{{ range . }}{{ partial "talk-card.html" . }}{{ end }}</div>
+      {{ end }}
+    </div>
+  </section>
+  {{ partial "sections/newsletter" }}
 {{ end }}

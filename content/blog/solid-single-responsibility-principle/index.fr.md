@@ -6,6 +6,7 @@ url: solid-single-responsibility-principle
 description: "Le principe de responsabilité unique (SRP) est une règle d'ingénierie logicielle qui peut aider les développeurs à écrire du code plus maintenable et testable. En suivant ce principe, les développeurs peuvent décomposer des problèmes complexes en unités de code plus petites et plus gérables, ce qui rend le code plus facile à comprendre et à maintenir."
 keywords: "Principe de Responsabilité Unique, Single Responsibility Principle,SRP,SOLID Principles,SOLID,Code modulaire,Software Development logiciel,Object-Oriented Programming, Programmation Orienté Objet,POO,OOP"
 tags: [OOP, SOLID]
+topics: ["OOP", "SOLID"]
 ---
 
 Le principe de responsabilité unique (Single Responsibility Principle) est le premier des cinq principes SOLID. Il peut être le principe SOLID le plus simple à comprendre, mais il n'est pas toujours facile à appliquer, surtout si vous êtes un développeur junior. Que dit ce principe ?
@@ -127,5 +128,7 @@ Le plus grand avantage de travailler avec de petites classes est qu'il facilite 
 J'ai écrit un article sur la manière dont le Principe de Responsabilité Unique (SRP) facilite les tests, surtout lorsque vos classes sont énormes et que vous souhaitez tester leurs méthodes privées :
 
 {{< page-link page="do-not-test-private-methods" >}}
+
+Pour prendre du recul sur la suite de tests, je parle aussi de {{< local-link page="/blog/testing-strategy-delivery" label="stratégie de tests et de delivery" >}}.
 
 Créer du bon code est comme jouer avec des briques Lego. Cela implique de travailler sur des classes petites et facilement testables et de les assembler en utilisant la composition pour construire des fonctionnalités plus complexes.

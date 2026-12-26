@@ -6,6 +6,7 @@ url: repository-design-pattern
 description: Discover the repository design pattern explained thanks to a simple example. Learn how it works and it ensures a clean separation between the domain model and the persistence model, aiming to hide the complexity of the object’s state storing.
 keywords: Repository Pattern,Persistence Model,Aggregate,Domain-Driven Design,DDD,Design Pattern,DDD tactical patterns
 tags: [design-patterns, OOP, repository, DDD]
+topics: ["design-patterns", "OOP", "repository", "DDD"]
 ---
 The repository is a valuable design pattern for managing the persistence and retrieval of domain objects. It ensures a clean separation between the domain model and the persistence model, aiming to hide the complexity of the object’s state storing.
 
@@ -141,3 +142,5 @@ $map->move(
 Be careful when removing an aggregate, as this action can significantly impact your application. For instance, consider a use case where a marker has categories like bar, restaurant, and point of view. What happens if we delete a category associated with a marker? Allowing this could lead to data inconsistency. Before removing an aggregate, it's crucial to analyze the impact with your product manager.
 
 To conclude, the repository pattern is excellent for preventing the coupling of the domain with persistence concerns. It facilitates code evolution by allowing easy switches to different persistence systems and ease testing by isolating the domain from IO usage
+
+For more on this topic, see {{< local-link page="/talks/forum-php-2018" label="my Forum PHP talk on repositories" >}}.

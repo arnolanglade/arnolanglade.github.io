@@ -8,6 +8,7 @@ aliases:
 description: Explore the Dependency Inversion Principle (DIP), a key SOLID principle in object-oriented programming (OOP). Learn how to enhance code modularity, flexibility, and maintainability by decoupling high-level and low-level modules.
 keywords: SOLID principles,Dependency Inversion Principle,DIP,Object-Oriented Programming,OOP,Abstractions,Interfaces,Dependency Injection,OOP,SOLID
 tags: [OOP, SOLID]
+topics: ["OOP", "SOLID"]
 ---
 
 The dependency inversion principle (DIP) is one of the SOLID principles. It is a crucial concept in object-oriented programming (OOP) because it highlights the importance of decoupling high-level modules from low-level modules. It helps to make code more modular, flexible, and maintainable by ensuring that high-level modules depend on abstractions rather than concrete implementations. Let’s have a look at the wikipedia definition and understand its meaning:

@@ -12,4 +12,5 @@ In this presentation, I’ll share how we replaced these meetings with a much mo
 slides: "agile-tour-example-mapping"
 video: _6X_1PPCj8c
 date: 2024-10-31
+topics: ["example-mapping", "BDD", "methodology"]
 ---

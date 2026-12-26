@@ -9,6 +9,7 @@ aliases:
 description: "Object-oriented programming: primary and secondary constructors. The primary constructor is the default way to build an object with all its dependencies. The secondary constructors provide other ways to build objects depending on use cases."
 keywords: "software,oop,primary constructor,secondary constructor,build an object,named constructor,object creation, object construction"
 tags: [OOP]
+topics: ["OOP"]
 ---
 
 In this new blog post, I want to talk about object building more specifically about primary and secondary constructors. The primary constructor is the default way to build an object with all its dependencies. The secondary constructors provide other ways to build objects depending on use cases.

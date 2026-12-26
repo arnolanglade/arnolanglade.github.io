@@ -9,6 +9,7 @@ aliases:
 description: "Sometimes, we depend on libraries that provide components which cannot be well rendered in the test environment. That means we cannot test some parts of an application. Learn how to use a React hook to prevent that problem and increase the application testability in this new blog article."
 keywords: "react,reactjs,react hook,javascript,typescript,coupling,software,testing,react dependency injection,react dependency inversion,dependency injection,dependency inversion,react testing"
 tags: [react, testing]
+topics: ["react", "testing"]
 ---
 
 In my previous blog, I spoke about reducing coupling in a React app to improve testing. Now I will show you how a custom React hook can increase testability.
@@ -141,7 +142,7 @@ describe('Map Page', () => {
 });
 ```
 
-As I said at the beginning of this blog post I wrote a blog post to explain how to reduce coupling in a React application. Please, have a look at this [blog post](/how-to-reduce-coupling-in-your-react-app.html) to understand how to make a dependency injection system.
+As I said at the beginning of this blog post I wrote a blog post to explain how to reduce coupling in a React application. Please, have a look at this {{< local-link page="/blog/how-to-reduce-coupling-in-your-react-app" label="blog post" >}} to understand how to make a dependency injection system.
 
 Now, we need to remove the `getMarkers` function call from the hooks if we want to test the map data loading. We don’t want to trigger side effects like HTTP calls in the unit test suite because we want to have the shortest feedback loop. We will get the `getMarkers` function to `useServiceContainer` which is a hook that provides any services.
 

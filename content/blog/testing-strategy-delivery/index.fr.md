@@ -5,7 +5,10 @@ url: "strategie-tests-delivery"
 image_credit: "nguyendhn"
 description: "Une mauvaise stratégie de tests peut ralentir votre équipe. Découvrez comment améliorer le feedback et accélérer le delivery logiciel."
 keywords: "stratégie de tests,tests logiciels,delivery logiciel,CI lente,tests end-to-end,tests unitaires,feedback rapide,qualité logiciel,boucle de feedback,intégration continue,tests automatisés,performance CI,fiabilité des tests,tests d’intégration,pipeline CI/CD,développement logiciel"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "testing"]
+topics: ["testing", "delivery"]
+series: [software-mindset]
+related_posts: ["/blog/friday-5pm-deployment", "/blog/saas-software-delivery-production"]
 ---
 
 Les tests sont censés aider les équipes à livrer plus sereinement.
@@ -50,7 +53,7 @@ Des tests d’intégration, qui vérifient que l’application fonctionne correc
 
 Et enfin quelques tests end-to-end, utilisés avec parcimonie pour valider les fonctionnalités critiques dont une régression aurait un impact direct sur le business.
 
-Chaque type de test joue un rôle différent.
+Chaque type de test joue un rôle différent. Dans ma {{< local-link page="/talks/agile-tour-bordeaux-2023" label="conférence sur les tests unitaires" >}}, je partage les difficultés que j’ai rencontrées en les écrivant.
 
 Quand cet équilibre n’est pas respecté, la suite de tests peut devenir lente, fragile, et difficile à maintenir.
 ## L’importance de l’alignement dans l’équipe

@@ -9,6 +9,7 @@ aliases:
 description: "Applying user permissions might be very complex and can lead to introducing a lot of accidental complexity to your application. Adding a middleware to your command bus can solve this issue."
 keywords: "software,design patterns,command bus,permissions,security,bus,middleware,command bus middleware, user permissions, user permissions middleware, user permissions command bus"
 tags: [command-bus]
+topics: ["command-bus"]
 ---
 
 Applying user permissions might be very complex and can lead to introducing a lot of accidental complexity to your application. In this blog post, I want to share with you how to do it by simply adding a middleware to your command bus.

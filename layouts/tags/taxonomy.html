@@ -1,32 +1,14 @@
 {{ define "main" }}
   <section class="section blog-single py-5 bg-dark">
     <div class="container">
-      <div class="row">
-        <div class="col-xl-6 col-12">
-          <div class="post-image">
-            {{ partial "asset-image" (dict "src" "blog/tags.webp" "alt" "" "size" "600x") }}
-          </div>
-        </div>
-        <div class="post-header-left col-xl-6 col-12 d-flex align-items-center">
-          {{ with .Title }}
-          <h1 class="page-title display-1 fw-bold text-primary mt-5 mb-xl-0 w-100">{{ replace . "-"  " "}}</h1>
-          {{ end }}
-        </div>
+      <div class="row align-items-center">
+        <div class="col-xl-6 col-12">{{ partial "asset-image" (dict "src" "blog/tags.webp" "alt" "" "size" "600x") }}</div>
+        <div class="col-xl-6 col-12"><h1 class="page-title display-1 fw-bold text-primary">{{ i18n "topics.title" }}</h1></div>
       </div>
     </div>
   </section>
   <section class="section blog-list pt-5">
-    <div class="container">
-      {{ partial "tags-list" . }}
-      <div class="row g-4 pb-5">
-        {{ range (.Paginate .RegularPages).Pages }}
-          {{ partial "blog-post-card.html" . }}
-        {{ end }}
-      </div>
-      <div class="row">
-        {{ template "_internal/pagination.html" . }}
-      </div>
-    </div>
+    <div class="container">{{ partial "tags-list" . }}</div>
   </section>
   {{ partial "sections/newsletter" }}
 {{ end }}

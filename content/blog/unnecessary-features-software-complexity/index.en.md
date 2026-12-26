@@ -5,7 +5,10 @@ url: "unnecessary-features-software-complexity"
 image_credit: "glencarrie"
 description: "Unnecessary features can slow down an entire team. Learn how product complexity grows and why understanding the problem is more important than writing code."
 keywords: "unnecessary features,software complexity,functional debt,product complexity,software delivery,software architecture,understanding user needs,why too many features slow down a product,software complexity and unnecessary features,avoiding useless features,understanding the problem before coding,reducing software complexity,Event Storming,Example Mapping,technical complexity,technical debt,feature creep,product engineering,software delivery"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "methodology"]
+topics: ["product", "example-mapping", "methodology"]
+series: [software-mindset]
+related_posts: ["/blog/building-software-not-just-writing-code"]
 ---
 
 When a product grows, teams often think their problems come from technical complexity.
@@ -115,6 +118,8 @@ Understanding the needs.
 And most importantly, developing empathy for users.
 
 Workshops like Event Storming or Example Mapping are very useful for that.
+
+I explore these workshops in {{< local-link page="/blog/understanding-business-before-coding" label="my article on understanding the business" >}}.
 
 They help product and technical teams align on what they actually want to build.
 

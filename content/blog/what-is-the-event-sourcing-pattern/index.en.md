@@ -9,6 +9,7 @@ aliases:
 description: "Event sourcing consists in storing all changes that happened to the application state as a sequence of events instead of only storing the current state of the application. The sum of all events makes  the current application state."
 keywords: "software,software architecture,es,event sourcing,event sourcing example,event sourcing pattern"
 tags: [software-architecture]
+topics: ["software-architecture"]
 ---
 
 Event sourcing consists in storing all changes that happened to an application as a sequence of events instead of only storing the current state of the application. The sum of all events is the current application state. When I heard about this pattern a few years ago, I was really confused. I used to only persist the current application state in a database and that was fine! So I asked myself do I need that?

@@ -5,7 +5,10 @@ url: "ddd-structure-codebase-teams"
 image_credit: "shanerounce"
 description: "When the codebase grows, delivery slows down. Learn how to structure your teams and code with DDD to regain flow."
 keywords: "strategic DDD,bounded context,context map,codebase structure,team organization tech,software delivery,organizational technical debt,software architecture,software complexity,why delivery slows down,structure a tech team,monolith codebase organization,DDD for teams,reduce team dependencies,improve team velocity"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "DDD", "software-architecture"]
+topics: ["DDD", "software-architecture", "team-organization"]
+series: [software-mindset]
+related_posts: ["/blog/how-did-I-organize-my-last-symfony-project"]
 ---
 
 At the beginning of a project, everything feels simple. The team is small, the codebase is shared, and communication is fast. We move quickly, without too many constraints.
@@ -55,6 +58,10 @@ You can see them as “applications inside the application”. Each context has 
 They are decoupled from each other, and their interactions are clearly defined.
 We know who depends on who, what data is exchanged, and how it should be communicated.
 
+For a look at DDD at the model level, I also cover tactical patterns at Touraine Tech.
+
+{{< page-link page="/talks/touraine-tech-2025" >}}
+
 This global view is described in a Context Map, which helps to visualize relationships between contexts and clarify dependencies.
 
 ## Defining clear responsibilities
@@ -70,6 +77,8 @@ By limiting dependencies and conflict areas, this setup helped teams better unde
 ## Structuring to improve delivery
 
 After this change, frictions between teams decreased and it became easier to evolve the codebase without impacting other teams.
+
+For another way to address silos, see my thoughts on {{< local-link page="/blog/fullstack-vs-specialization-tech-teams" label="team specialization and fullstack development" >}}.
 
 Interactions did not disappear, but they became clearer and less blocking.
 

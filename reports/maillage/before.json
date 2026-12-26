@@ -1,0 +1,2260 @@
+{
+  "summary": {
+    "en": {
+      "articles": 39,
+      "talks": 17,
+      "editorial_edges": 25,
+      "text_edges": 1,
+      "card_edges": 24,
+      "isolated_no_incoming": 38,
+      "isolated_no_outgoing": 43,
+      "isolated_both": 32,
+      "automatic_recommendations": 106,
+      "tags": 16
+    },
+    "fr": {
+      "articles": 12,
+      "talks": 17,
+      "editorial_edges": 10,
+      "text_edges": 1,
+      "card_edges": 9,
+      "isolated_no_incoming": 27,
+      "isolated_no_outgoing": 25,
+      "isolated_both": 25,
+      "automatic_recommendations": 25,
+      "tags": 7
+    }
+  },
+  "tags": {
+    "/fr/tags/command-bus/": {
+      "members": [
+        "/fr/command-bus-design-pattern/",
+        "/fr/command-handler-patterns/"
+      ],
+      "editorial_incoming": [
+        "/fr/command-bus-design-pattern/"
+      ]
+    },
+    "/fr/tags/design-patterns/": {
+      "members": [
+        "/fr/command-bus-design-pattern/",
+        "/fr/command-handler-patterns/"
+      ],
+      "editorial_incoming": []
+    },
+    "/fr/tags/oop/": {
+      "members": [
+        "/fr/solid-single-responsibility-principle/"
+      ],
+      "editorial_incoming": []
+    },
+    "/fr/tags/software-architecture/": {
+      "members": [
+        "/fr/command-bus-design-pattern/",
+        "/fr/hexgonal-architecture-and-cqrs-with-symfony/"
+      ],
+      "editorial_incoming": []
+    },
+    "/fr/tags/software-mindset-series/": {
+      "members": [
+        "/fr/comprendre-metier-avant-coder/",
+        "/fr/ddd-structurer-codebase-equipes/",
+        "/fr/deploiement-vendredi-17h/",
+        "/fr/faire-du-logiciel-pas-juste-ecrire-du-code/",
+        "/fr/fonctionnalites-inutiles-complexite-logiciel/",
+        "/fr/saas-delivery-logiciel-production/",
+        "/fr/strategie-tests-delivery/"
+      ],
+      "editorial_incoming": []
+    },
+    "/fr/tags/solid/": {
+      "members": [
+        "/fr/solid-single-responsibility-principle/"
+      ],
+      "editorial_incoming": []
+    },
+    "/fr/tags/symfony/": {
+      "members": [
+        "/fr/hexgonal-architecture-and-cqrs-with-symfony/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/agile/": {
+      "members": [
+        "/built-mikadoapp-open-source/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/bdd/": {
+      "members": [
+        "/my-feedback-about-example-mapping/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/command-bus/": {
+      "members": [
+        "/command-bus-design-pattern/",
+        "/command-handler-patterns/",
+        "/how-to-validate-a-command/",
+        "/permissions-command-bus-middleware/"
+      ],
+      "editorial_incoming": [
+        "/command-bus-design-pattern/",
+        "/hexagonal-architecture-by-example/"
+      ]
+    },
+    "/tags/ddd/": {
+      "members": [
+        "/repository-design-pattern/",
+        "/repository-persisting-entity-without-orm/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/design-patterns/": {
+      "members": [
+        "/command-bus-design-pattern/",
+        "/command-handler-patterns/",
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/how-to-validate-a-command/",
+        "/react-dependency-injection/",
+        "/repository-design-pattern/",
+        "/repository-persisting-entity-without-orm/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/makefile/": {
+      "members": [
+        "/makefile-setup-your-symfony-projects-more-easily/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/mentoring/": {
+      "members": [
+        "/self-taught-learn-programming-by-myself/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/methodology/": {
+      "members": [
+        "/built-mikadoapp-open-source/",
+        "/mikado-method/",
+        "/my-feedback-about-example-mapping/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/oop/": {
+      "members": [
+        "/oop-breaking-encapsulation-bad-idea/",
+        "/oop-inheritance-pitfalls/",
+        "/oop-primary-and-secondary-constructors/",
+        "/repository-design-pattern/",
+        "/repository-persisting-entity-without-orm/",
+        "/software-testing-dependency-injection/",
+        "/software-testing-do-not-break-encapsulation/",
+        "/software-testing-private-methods/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-open-close-principle/",
+        "/solid-single-responsibility-principle/",
+        "/unit-testing-common-mistakes/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/react/": {
+      "members": [
+        "/built-mikadoapp-open-source/",
+        "/react-composition-instead-of-props-drilling/",
+        "/react-dependency-injection/",
+        "/react-testing-strategy/",
+        "/software-testing-react-hook/",
+        "/test-strategy-i18n-react-application/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/repository/": {
+      "members": [
+        "/repository-design-pattern/",
+        "/repository-persisting-entity-without-orm/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/software-architecture/": {
+      "members": [
+        "/command-bus-design-pattern/",
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/event-sourcing-pattern/",
+        "/hexagonal-architecture-by-example/",
+        "/hexgonal-architecture-and-cqrs-with-symfony/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/software-mindset-series/": {
+      "members": [
+        "/building-software-not-just-writing-code/",
+        "/ddd-structure-codebase-teams/",
+        "/friday-5pm-deployment/",
+        "/saas-software-delivery-production/",
+        "/testing-strategy-delivery/",
+        "/understanding-business-before-coding/",
+        "/unnecessary-features-software-complexity/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/solid/": {
+      "members": [
+        "/react-dependency-injection/",
+        "/software-testing-dependency-injection/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-open-close-principle/",
+        "/solid-single-responsibility-principle/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/symfony/": {
+      "members": [
+        "/hexgonal-architecture-and-cqrs-with-symfony/"
+      ],
+      "editorial_incoming": []
+    },
+    "/tags/testing/": {
+      "members": [
+        "/oop-breaking-encapsulation-bad-idea/",
+        "/react-composition-instead-of-props-drilling/",
+        "/react-testing-strategy/",
+        "/software-testing-builders-factories/",
+        "/software-testing-dependency-injection/",
+        "/software-testing-do-not-break-encapsulation/",
+        "/software-testing-private-methods/",
+        "/software-testing-react-hook/",
+        "/test-strategy-i18n-react-application/",
+        "/unit-testing-common-mistakes/"
+      ],
+      "editorial_incoming": []
+    }
+  },
+  "without_translation": [
+    "/built-mikadoapp-open-source/",
+    "/difference-between-cqs-and-cqrs-patterns/",
+    "/event-sourcing-pattern/",
+    "/hexagonal-architecture-by-example/",
+    "/how-to-validate-a-command/",
+    "/makefile-setup-your-symfony-projects-more-easily/",
+    "/mikado-method/",
+    "/my-feedback-about-example-mapping/",
+    "/oop-breaking-encapsulation-bad-idea/",
+    "/oop-inheritance-pitfalls/",
+    "/oop-primary-and-secondary-constructors/",
+    "/permissions-command-bus-middleware/",
+    "/react-composition-instead-of-props-drilling/",
+    "/react-dependency-injection/",
+    "/react-testing-strategy/",
+    "/repository-design-pattern/",
+    "/repository-persisting-entity-without-orm/",
+    "/self-taught-learn-programming-by-myself/",
+    "/software-testing-builders-factories/",
+    "/software-testing-dependency-injection/",
+    "/software-testing-do-not-break-encapsulation/",
+    "/software-testing-private-methods/",
+    "/software-testing-react-hook/",
+    "/solid-dependency-inversion-principle/",
+    "/solid-open-close-principle/",
+    "/test-strategy-i18n-react-application/",
+    "/unit-testing-common-mistakes/"
+  ],
+  "broken": [
+    {
+      "source": "/my-feedback-about-example-mapping/",
+      "target": "/agile-tour-rennes-example-mapping.html"
+    }
+  ],
+  "fallbacks": [
+    {
+      "source": "/fr/command-handler-patterns/",
+      "target": "/how-to-validate-a-command/"
+    },
+    {
+      "source": "/fr/command-handler-patterns/",
+      "target": "/permissions-command-bus-middleware/"
+    },
+    {
+      "source": "/fr/hexgonal-architecture-and-cqrs-with-symfony/",
+      "target": "/difference-between-cqs-and-cqrs-patterns/"
+    },
+    {
+      "source": "/fr/hexgonal-architecture-and-cqrs-with-symfony/",
+      "target": "/hexagonal-architecture-by-example/"
+    },
+    {
+      "source": "/fr/solid-single-responsibility-principle/",
+      "target": "/software-testing-private-methods/"
+    },
+    {
+      "source": "/fr/solid-single-responsibility-principle/",
+      "target": "/solid-dependency-inversion-principle/"
+    }
+  ],
+  "edges": [
+    [
+      "/built-mikadoapp-open-source/",
+      "/mikado-method/",
+      "card"
+    ],
+    [
+      "/built-mikadoapp-open-source/",
+      "/react-testing-strategy/",
+      "card"
+    ],
+    [
+      "/command-bus-design-pattern/",
+      "/command-handler-patterns/",
+      "card"
+    ],
+    [
+      "/command-bus-design-pattern/",
+      "/command-handler-patterns/",
+      "text"
+    ],
+    [
+      "/command-bus-design-pattern/",
+      "/tags/command-bus/",
+      "card"
+    ],
+    [
+      "/command-handler-patterns/",
+      "/command-bus-design-pattern/",
+      "card"
+    ],
+    [
+      "/command-handler-patterns/",
+      "/how-to-validate-a-command/",
+      "card"
+    ],
+    [
+      "/command-handler-patterns/",
+      "/permissions-command-bus-middleware/",
+      "card"
+    ],
+    [
+      "/difference-between-cqs-and-cqrs-patterns/",
+      "/command-handler-patterns/",
+      "card"
+    ],
+    [
+      "/fr/command-bus-design-pattern/",
+      "/fr/command-handler-patterns/",
+      "card"
+    ],
+    [
+      "/fr/command-bus-design-pattern/",
+      "/fr/command-handler-patterns/",
+      "text"
+    ],
+    [
+      "/fr/command-bus-design-pattern/",
+      "/fr/tags/command-bus/",
+      "card"
+    ],
+    [
+      "/fr/command-handler-patterns/",
+      "/fr/command-bus-design-pattern/",
+      "card"
+    ],
+    [
+      "/fr/command-handler-patterns/",
+      "/how-to-validate-a-command/",
+      "card"
+    ],
+    [
+      "/fr/command-handler-patterns/",
+      "/permissions-command-bus-middleware/",
+      "card"
+    ],
+    [
+      "/fr/hexgonal-architecture-and-cqrs-with-symfony/",
+      "/difference-between-cqs-and-cqrs-patterns/",
+      "card"
+    ],
+    [
+      "/fr/hexgonal-architecture-and-cqrs-with-symfony/",
+      "/hexagonal-architecture-by-example/",
+      "card"
+    ],
+    [
+      "/fr/solid-single-responsibility-principle/",
+      "/software-testing-private-methods/",
+      "card"
+    ],
+    [
+      "/fr/solid-single-responsibility-principle/",
+      "/solid-dependency-inversion-principle/",
+      "card"
+    ],
+    [
+      "/hexagonal-architecture-by-example/",
+      "/command-handler-patterns/",
+      "card"
+    ],
+    [
+      "/hexagonal-architecture-by-example/",
+      "/tags/command-bus/",
+      "card"
+    ],
+    [
+      "/hexagonal-architecture-by-example/",
+      "/unit-testing-common-mistakes/",
+      "card"
+    ],
+    [
+      "/hexgonal-architecture-and-cqrs-with-symfony/",
+      "/difference-between-cqs-and-cqrs-patterns/",
+      "card"
+    ],
+    [
+      "/hexgonal-architecture-and-cqrs-with-symfony/",
+      "/hexagonal-architecture-by-example/",
+      "card"
+    ],
+    [
+      "/oop-breaking-encapsulation-bad-idea/",
+      "/software-testing-do-not-break-encapsulation/",
+      "card"
+    ],
+    [
+      "/oop-inheritance-pitfalls/",
+      "/solid-open-close-principle/",
+      "card"
+    ],
+    [
+      "/react-testing-strategy/",
+      "/react-dependency-injection/",
+      "card"
+    ],
+    [
+      "/react-testing-strategy/",
+      "/software-testing-react-hook/",
+      "card"
+    ],
+    [
+      "/react-testing-strategy/",
+      "/test-strategy-i18n-react-application/",
+      "card"
+    ],
+    [
+      "/repository-design-pattern/",
+      "/hexagonal-architecture-by-example/",
+      "card"
+    ],
+    [
+      "/repository-design-pattern/",
+      "/repository-persisting-entity-without-orm/",
+      "card"
+    ],
+    [
+      "/software-testing-private-methods/",
+      "/software-testing-dependency-injection/",
+      "card"
+    ],
+    [
+      "/solid-dependency-inversion-principle/",
+      "/software-testing-dependency-injection/",
+      "card"
+    ],
+    [
+      "/solid-single-responsibility-principle/",
+      "/software-testing-private-methods/",
+      "card"
+    ],
+    [
+      "/solid-single-responsibility-principle/",
+      "/solid-dependency-inversion-principle/",
+      "card"
+    ]
+  ],
+  "recommendations": [
+    [
+      "/building-software-not-just-writing-code/",
+      "/ddd-structure-codebase-teams/"
+    ],
+    [
+      "/building-software-not-just-writing-code/",
+      "/saas-software-delivery-production/"
+    ],
+    [
+      "/building-software-not-just-writing-code/",
+      "/understanding-business-before-coding/"
+    ],
+    [
+      "/built-mikadoapp-open-source/",
+      "/mikado-method/"
+    ],
+    [
+      "/built-mikadoapp-open-source/",
+      "/react-testing-strategy/"
+    ],
+    [
+      "/built-mikadoapp-open-source/",
+      "/test-strategy-i18n-react-application/"
+    ],
+    [
+      "/command-bus-design-pattern/",
+      "/difference-between-cqs-and-cqrs-patterns/"
+    ],
+    [
+      "/command-bus-design-pattern/",
+      "/react-dependency-injection/"
+    ],
+    [
+      "/command-bus-design-pattern/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/command-handler-patterns/",
+      "/difference-between-cqs-and-cqrs-patterns/"
+    ],
+    [
+      "/command-handler-patterns/",
+      "/react-dependency-injection/"
+    ],
+    [
+      "/command-handler-patterns/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/ddd-structure-codebase-teams/",
+      "/saas-software-delivery-production/"
+    ],
+    [
+      "/ddd-structure-codebase-teams/",
+      "/testing-strategy-delivery/"
+    ],
+    [
+      "/ddd-structure-codebase-teams/",
+      "/understanding-business-before-coding/"
+    ],
+    [
+      "/difference-between-cqs-and-cqrs-patterns/",
+      "/hexagonal-architecture-by-example/"
+    ],
+    [
+      "/difference-between-cqs-and-cqrs-patterns/",
+      "/react-dependency-injection/"
+    ],
+    [
+      "/difference-between-cqs-and-cqrs-patterns/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/event-sourcing-pattern/",
+      "/command-bus-design-pattern/"
+    ],
+    [
+      "/event-sourcing-pattern/",
+      "/difference-between-cqs-and-cqrs-patterns/"
+    ],
+    [
+      "/event-sourcing-pattern/",
+      "/hexagonal-architecture-by-example/"
+    ],
+    [
+      "/fr/command-bus-design-pattern/",
+      "/fr/command-handler-patterns/"
+    ],
+    [
+      "/fr/command-bus-design-pattern/",
+      "/fr/hexgonal-architecture-and-cqrs-with-symfony/"
+    ],
+    [
+      "/fr/command-handler-patterns/",
+      "/fr/command-bus-design-pattern/"
+    ],
+    [
+      "/fr/comprendre-metier-avant-coder/",
+      "/fr/ddd-structurer-codebase-equipes/"
+    ],
+    [
+      "/fr/comprendre-metier-avant-coder/",
+      "/fr/saas-delivery-logiciel-production/"
+    ],
+    [
+      "/fr/comprendre-metier-avant-coder/",
+      "/fr/strategie-tests-delivery/"
+    ],
+    [
+      "/fr/ddd-structurer-codebase-equipes/",
+      "/fr/comprendre-metier-avant-coder/"
+    ],
+    [
+      "/fr/ddd-structurer-codebase-equipes/",
+      "/fr/saas-delivery-logiciel-production/"
+    ],
+    [
+      "/fr/ddd-structurer-codebase-equipes/",
+      "/fr/strategie-tests-delivery/"
+    ],
+    [
+      "/fr/deploiement-vendredi-17h/",
+      "/fr/comprendre-metier-avant-coder/"
+    ],
+    [
+      "/fr/deploiement-vendredi-17h/",
+      "/fr/ddd-structurer-codebase-equipes/"
+    ],
+    [
+      "/fr/deploiement-vendredi-17h/",
+      "/fr/saas-delivery-logiciel-production/"
+    ],
+    [
+      "/fr/faire-du-logiciel-pas-juste-ecrire-du-code/",
+      "/fr/comprendre-metier-avant-coder/"
+    ],
+    [
+      "/fr/faire-du-logiciel-pas-juste-ecrire-du-code/",
+      "/fr/ddd-structurer-codebase-equipes/"
+    ],
+    [
+      "/fr/faire-du-logiciel-pas-juste-ecrire-du-code/",
+      "/fr/saas-delivery-logiciel-production/"
+    ],
+    [
+      "/fr/fonctionnalites-inutiles-complexite-logiciel/",
+      "/fr/comprendre-metier-avant-coder/"
+    ],
+    [
+      "/fr/fonctionnalites-inutiles-complexite-logiciel/",
+      "/fr/ddd-structurer-codebase-equipes/"
+    ],
+    [
+      "/fr/fonctionnalites-inutiles-complexite-logiciel/",
+      "/fr/saas-delivery-logiciel-production/"
+    ],
+    [
+      "/fr/hexgonal-architecture-and-cqrs-with-symfony/",
+      "/fr/command-bus-design-pattern/"
+    ],
+    [
+      "/fr/saas-delivery-logiciel-production/",
+      "/fr/comprendre-metier-avant-coder/"
+    ],
+    [
+      "/fr/saas-delivery-logiciel-production/",
+      "/fr/ddd-structurer-codebase-equipes/"
+    ],
+    [
+      "/fr/saas-delivery-logiciel-production/",
+      "/fr/strategie-tests-delivery/"
+    ],
+    [
+      "/fr/strategie-tests-delivery/",
+      "/fr/comprendre-metier-avant-coder/"
+    ],
+    [
+      "/fr/strategie-tests-delivery/",
+      "/fr/ddd-structurer-codebase-equipes/"
+    ],
+    [
+      "/fr/strategie-tests-delivery/",
+      "/fr/saas-delivery-logiciel-production/"
+    ],
+    [
+      "/friday-5pm-deployment/",
+      "/ddd-structure-codebase-teams/"
+    ],
+    [
+      "/friday-5pm-deployment/",
+      "/saas-software-delivery-production/"
+    ],
+    [
+      "/friday-5pm-deployment/",
+      "/understanding-business-before-coding/"
+    ],
+    [
+      "/hexagonal-architecture-by-example/",
+      "/command-bus-design-pattern/"
+    ],
+    [
+      "/hexagonal-architecture-by-example/",
+      "/difference-between-cqs-and-cqrs-patterns/"
+    ],
+    [
+      "/hexagonal-architecture-by-example/",
+      "/event-sourcing-pattern/"
+    ],
+    [
+      "/hexgonal-architecture-and-cqrs-with-symfony/",
+      "/difference-between-cqs-and-cqrs-patterns/"
+    ],
+    [
+      "/hexgonal-architecture-and-cqrs-with-symfony/",
+      "/event-sourcing-pattern/"
+    ],
+    [
+      "/hexgonal-architecture-and-cqrs-with-symfony/",
+      "/hexagonal-architecture-by-example/"
+    ],
+    [
+      "/how-to-validate-a-command/",
+      "/difference-between-cqs-and-cqrs-patterns/"
+    ],
+    [
+      "/how-to-validate-a-command/",
+      "/react-dependency-injection/"
+    ],
+    [
+      "/how-to-validate-a-command/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/mikado-method/",
+      "/built-mikadoapp-open-source/"
+    ],
+    [
+      "/mikado-method/",
+      "/my-feedback-about-example-mapping/"
+    ],
+    [
+      "/my-feedback-about-example-mapping/",
+      "/built-mikadoapp-open-source/"
+    ],
+    [
+      "/my-feedback-about-example-mapping/",
+      "/mikado-method/"
+    ],
+    [
+      "/oop-breaking-encapsulation-bad-idea/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/oop-breaking-encapsulation-bad-idea/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/oop-breaking-encapsulation-bad-idea/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/oop-inheritance-pitfalls/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/oop-inheritance-pitfalls/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/oop-inheritance-pitfalls/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/oop-primary-and-secondary-constructors/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/oop-primary-and-secondary-constructors/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/oop-primary-and-secondary-constructors/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/permissions-command-bus-middleware/",
+      "/command-bus-design-pattern/"
+    ],
+    [
+      "/permissions-command-bus-middleware/",
+      "/command-handler-patterns/"
+    ],
+    [
+      "/permissions-command-bus-middleware/",
+      "/how-to-validate-a-command/"
+    ],
+    [
+      "/react-composition-instead-of-props-drilling/",
+      "/built-mikadoapp-open-source/"
+    ],
+    [
+      "/react-composition-instead-of-props-drilling/",
+      "/react-testing-strategy/"
+    ],
+    [
+      "/react-composition-instead-of-props-drilling/",
+      "/test-strategy-i18n-react-application/"
+    ],
+    [
+      "/react-dependency-injection/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/react-dependency-injection/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/react-dependency-injection/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/react-testing-strategy/",
+      "/built-mikadoapp-open-source/"
+    ],
+    [
+      "/react-testing-strategy/",
+      "/oop-breaking-encapsulation-bad-idea/"
+    ],
+    [
+      "/react-testing-strategy/",
+      "/test-strategy-i18n-react-application/"
+    ],
+    [
+      "/repository-design-pattern/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/repository-design-pattern/",
+      "/solid-open-close-principle/"
+    ],
+    [
+      "/repository-design-pattern/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/repository-persisting-entity-without-orm/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/repository-persisting-entity-without-orm/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/repository-persisting-entity-without-orm/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/saas-software-delivery-production/",
+      "/ddd-structure-codebase-teams/"
+    ],
+    [
+      "/saas-software-delivery-production/",
+      "/testing-strategy-delivery/"
+    ],
+    [
+      "/saas-software-delivery-production/",
+      "/understanding-business-before-coding/"
+    ],
+    [
+      "/software-testing-builders-factories/",
+      "/oop-breaking-encapsulation-bad-idea/"
+    ],
+    [
+      "/software-testing-builders-factories/",
+      "/react-testing-strategy/"
+    ],
+    [
+      "/software-testing-builders-factories/",
+      "/test-strategy-i18n-react-application/"
+    ],
+    [
+      "/software-testing-dependency-injection/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/software-testing-dependency-injection/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/software-testing-dependency-injection/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/software-testing-do-not-break-encapsulation/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/software-testing-do-not-break-encapsulation/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/software-testing-do-not-break-encapsulation/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/software-testing-private-methods/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/software-testing-private-methods/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/software-testing-private-methods/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/software-testing-react-hook/",
+      "/built-mikadoapp-open-source/"
+    ],
+    [
+      "/software-testing-react-hook/",
+      "/react-testing-strategy/"
+    ],
+    [
+      "/software-testing-react-hook/",
+      "/test-strategy-i18n-react-application/"
+    ],
+    [
+      "/solid-dependency-inversion-principle/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/solid-dependency-inversion-principle/",
+      "/solid-open-close-principle/"
+    ],
+    [
+      "/solid-dependency-inversion-principle/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/solid-open-close-principle/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/solid-open-close-principle/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/solid-open-close-principle/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/solid-single-responsibility-principle/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/solid-single-responsibility-principle/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/solid-single-responsibility-principle/",
+      "/solid-open-close-principle/"
+    ],
+    [
+      "/test-strategy-i18n-react-application/",
+      "/built-mikadoapp-open-source/"
+    ],
+    [
+      "/test-strategy-i18n-react-application/",
+      "/oop-breaking-encapsulation-bad-idea/"
+    ],
+    [
+      "/test-strategy-i18n-react-application/",
+      "/react-testing-strategy/"
+    ],
+    [
+      "/testing-strategy-delivery/",
+      "/ddd-structure-codebase-teams/"
+    ],
+    [
+      "/testing-strategy-delivery/",
+      "/saas-software-delivery-production/"
+    ],
+    [
+      "/testing-strategy-delivery/",
+      "/understanding-business-before-coding/"
+    ],
+    [
+      "/understanding-business-before-coding/",
+      "/ddd-structure-codebase-teams/"
+    ],
+    [
+      "/understanding-business-before-coding/",
+      "/saas-software-delivery-production/"
+    ],
+    [
+      "/understanding-business-before-coding/",
+      "/testing-strategy-delivery/"
+    ],
+    [
+      "/unit-testing-common-mistakes/",
+      "/repository-design-pattern/"
+    ],
+    [
+      "/unit-testing-common-mistakes/",
+      "/solid-dependency-inversion-principle/"
+    ],
+    [
+      "/unit-testing-common-mistakes/",
+      "/solid-single-responsibility-principle/"
+    ],
+    [
+      "/unnecessary-features-software-complexity/",
+      "/ddd-structure-codebase-teams/"
+    ],
+    [
+      "/unnecessary-features-software-complexity/",
+      "/saas-software-delivery-production/"
+    ],
+    [
+      "/unnecessary-features-software-complexity/",
+      "/understanding-business-before-coding/"
+    ]
+  ],
+  "pages": {
+    "/building-software-not-just-writing-code/": {
+      "source": "content/blog/building-software-not-just-writing-code/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/ddd-structure-codebase-teams/",
+        "/saas-software-delivery-production/",
+        "/understanding-business-before-coding/"
+      ]
+    },
+    "/built-mikadoapp-open-source/": {
+      "source": "content/blog/built-mikadoapp-open-source/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "methodology",
+        "agile",
+        "react"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [
+        "/mikado-method/",
+        "/react-testing-strategy/"
+      ],
+      "recommendations": [
+        "/mikado-method/",
+        "/react-testing-strategy/",
+        "/test-strategy-i18n-react-application/"
+      ]
+    },
+    "/command-bus-design-pattern/": {
+      "source": "content/blog/command-bus-design-pattern/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "command-bus",
+        "design-patterns",
+        "software-architecture"
+      ],
+      "series": [],
+      "incoming": [
+        "/command-handler-patterns/"
+      ],
+      "outgoing": [
+        "/command-handler-patterns/",
+        "/tags/command-bus/"
+      ],
+      "recommendations": [
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/react-dependency-injection/",
+        "/repository-design-pattern/"
+      ]
+    },
+    "/command-handler-patterns/": {
+      "source": "content/blog/command-handler-patterns/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "command-bus",
+        "design-patterns"
+      ],
+      "series": [],
+      "incoming": [
+        "/command-bus-design-pattern/",
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/hexagonal-architecture-by-example/"
+      ],
+      "outgoing": [
+        "/command-bus-design-pattern/",
+        "/how-to-validate-a-command/",
+        "/permissions-command-bus-middleware/"
+      ],
+      "recommendations": [
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/react-dependency-injection/",
+        "/repository-design-pattern/"
+      ]
+    },
+    "/ddd-structure-codebase-teams/": {
+      "source": "content/blog/ddd-structure-codebase-teams/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/saas-software-delivery-production/",
+        "/testing-strategy-delivery/",
+        "/understanding-business-before-coding/"
+      ]
+    },
+    "/difference-between-cqs-and-cqrs-patterns/": {
+      "source": "content/blog/what-is-the-difference-between-cqs-and-cqrs-patterns/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-architecture",
+        "design-patterns"
+      ],
+      "series": [],
+      "incoming": [
+        "/fr/hexgonal-architecture-and-cqrs-with-symfony/",
+        "/hexgonal-architecture-and-cqrs-with-symfony/"
+      ],
+      "outgoing": [
+        "/command-handler-patterns/"
+      ],
+      "recommendations": [
+        "/hexagonal-architecture-by-example/",
+        "/react-dependency-injection/",
+        "/repository-design-pattern/"
+      ]
+    },
+    "/event-sourcing-pattern/": {
+      "source": "content/blog/what-is-the-event-sourcing-pattern/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-architecture"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/command-bus-design-pattern/",
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/hexagonal-architecture-by-example/"
+      ]
+    },
+    "/fr/command-bus-design-pattern/": {
+      "source": "content/blog/command-bus-design-pattern/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "command-bus",
+        "design-patterns",
+        "software-architecture"
+      ],
+      "series": [],
+      "incoming": [
+        "/fr/command-handler-patterns/"
+      ],
+      "outgoing": [
+        "/fr/command-handler-patterns/",
+        "/fr/tags/command-bus/"
+      ],
+      "recommendations": [
+        "/fr/command-handler-patterns/",
+        "/fr/hexgonal-architecture-and-cqrs-with-symfony/"
+      ]
+    },
+    "/fr/command-handler-patterns/": {
+      "source": "content/blog/command-handler-patterns/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "command-bus",
+        "design-patterns"
+      ],
+      "series": [],
+      "incoming": [
+        "/fr/command-bus-design-pattern/"
+      ],
+      "outgoing": [
+        "/fr/command-bus-design-pattern/",
+        "/how-to-validate-a-command/",
+        "/permissions-command-bus-middleware/"
+      ],
+      "recommendations": [
+        "/fr/command-bus-design-pattern/"
+      ]
+    },
+    "/fr/comprendre-metier-avant-coder/": {
+      "source": "content/blog/understanding-business-before-coding/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/fr/ddd-structurer-codebase-equipes/",
+        "/fr/saas-delivery-logiciel-production/",
+        "/fr/strategie-tests-delivery/"
+      ]
+    },
+    "/fr/conferences/afup-day-2024/": {
+      "source": "content/talks/afup-day-2024/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/agile-adour-2/": {
+      "source": "content/talks/agile-adour-2/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/agile-niort-2025/": {
+      "source": "content/talks/agile-niort-2025/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/agile-tour-bordeaux-2023/": {
+      "source": "content/talks/agile-tour-bordeaux-2023/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/agile-tour-bordeaux-2024/": {
+      "source": "content/talks/agile-tour-bordeaux-2024/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/agile-tour-nantes-2024/": {
+      "source": "content/talks/agile-tour-nantes-2024/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/agile-tour-rennes-2022/": {
+      "source": "content/talks/agile-tour-rennes-2022/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/alpes-craft-2023/": {
+      "source": "content/talks/alpes-craft-2023/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/alpes-craft-2025/": {
+      "source": "content/talks/alpes-craft-2025/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/bdxio-2015/": {
+      "source": "content/talks/bdxio-2015/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/forum-php-2018/": {
+      "source": "content/talks/forum-php-2018/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/meetup-php-2014/": {
+      "source": "content/talks/meetup-php-2014/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/php-tour-2017/": {
+      "source": "content/talks/php-tour-2017/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/riviara-dev-2025/": {
+      "source": "content/talks/riviara-dev-2025/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/sunny-tech-2023/": {
+      "source": "content/talks/sunny-tech-2023/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/symfony-live-2015/": {
+      "source": "content/talks/symfony-live-2015/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/conferences/touraine-tech-2025/": {
+      "source": "content/talks/touraine-tech-2025/index.fr.md",
+      "language": "fr",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/ddd-structurer-codebase-equipes/": {
+      "source": "content/blog/ddd-structure-codebase-teams/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/fr/comprendre-metier-avant-coder/",
+        "/fr/saas-delivery-logiciel-production/",
+        "/fr/strategie-tests-delivery/"
+      ]
+    },
+    "/fr/deploiement-vendredi-17h/": {
+      "source": "content/blog/friday-5pm-deployment/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/fr/comprendre-metier-avant-coder/",
+        "/fr/ddd-structurer-codebase-equipes/",
+        "/fr/saas-delivery-logiciel-production/"
+      ]
+    },
+    "/fr/faire-du-logiciel-pas-juste-ecrire-du-code/": {
+      "source": "content/blog/building-software-not-just-writing-code/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/fr/comprendre-metier-avant-coder/",
+        "/fr/ddd-structurer-codebase-equipes/",
+        "/fr/saas-delivery-logiciel-production/"
+      ]
+    },
+    "/fr/fonctionnalites-inutiles-complexite-logiciel/": {
+      "source": "content/blog/unnecessary-features-software-complexity/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/fr/comprendre-metier-avant-coder/",
+        "/fr/ddd-structurer-codebase-equipes/",
+        "/fr/saas-delivery-logiciel-production/"
+      ]
+    },
+    "/fr/fullstack-vs-specialisation-equipes-tech/": {
+      "source": "content/blog/fullstack-vs-specialization-tech-teams/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/fr/hexgonal-architecture-and-cqrs-with-symfony/": {
+      "source": "content/blog/how-did-I-organize-my-last-symfony-project/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "software-architecture",
+        "symfony"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/hexagonal-architecture-by-example/"
+      ],
+      "recommendations": [
+        "/fr/command-bus-design-pattern/"
+      ]
+    },
+    "/fr/saas-delivery-logiciel-production/": {
+      "source": "content/blog/saas-software-delivery-production/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/fr/comprendre-metier-avant-coder/",
+        "/fr/ddd-structurer-codebase-equipes/",
+        "/fr/strategie-tests-delivery/"
+      ]
+    },
+    "/fr/solid-single-responsibility-principle/": {
+      "source": "content/blog/solid-single-responsibility-principle/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "OOP",
+        "SOLID"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [
+        "/software-testing-private-methods/",
+        "/solid-dependency-inversion-principle/"
+      ],
+      "recommendations": []
+    },
+    "/fr/strategie-tests-delivery/": {
+      "source": "content/blog/testing-strategy-delivery/index.fr.md",
+      "language": "fr",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/fr/comprendre-metier-avant-coder/",
+        "/fr/ddd-structurer-codebase-equipes/",
+        "/fr/saas-delivery-logiciel-production/"
+      ]
+    },
+    "/friday-5pm-deployment/": {
+      "source": "content/blog/friday-5pm-deployment/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/ddd-structure-codebase-teams/",
+        "/saas-software-delivery-production/",
+        "/understanding-business-before-coding/"
+      ]
+    },
+    "/fullstack-vs-specialization-tech-teams/": {
+      "source": "content/blog/fullstack-vs-specialization-tech-teams/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/hexagonal-architecture-by-example/": {
+      "source": "content/blog/hexagonal-architect-by-example/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-architecture"
+      ],
+      "series": [],
+      "incoming": [
+        "/fr/hexgonal-architecture-and-cqrs-with-symfony/",
+        "/hexgonal-architecture-and-cqrs-with-symfony/",
+        "/repository-design-pattern/"
+      ],
+      "outgoing": [
+        "/command-handler-patterns/",
+        "/tags/command-bus/",
+        "/unit-testing-common-mistakes/"
+      ],
+      "recommendations": [
+        "/command-bus-design-pattern/",
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/event-sourcing-pattern/"
+      ]
+    },
+    "/hexgonal-architecture-and-cqrs-with-symfony/": {
+      "source": "content/blog/how-did-I-organize-my-last-symfony-project/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-architecture",
+        "symfony"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/hexagonal-architecture-by-example/"
+      ],
+      "recommendations": [
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/event-sourcing-pattern/",
+        "/hexagonal-architecture-by-example/"
+      ]
+    },
+    "/how-to-validate-a-command/": {
+      "source": "content/blog/how-to-validate-a-command/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "command-bus",
+        "design-patterns"
+      ],
+      "series": [],
+      "incoming": [
+        "/command-handler-patterns/",
+        "/fr/command-handler-patterns/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/difference-between-cqs-and-cqrs-patterns/",
+        "/react-dependency-injection/",
+        "/repository-design-pattern/"
+      ]
+    },
+    "/makefile-setup-your-symfony-projects-more-easily/": {
+      "source": "content/blog/objective-set-up-your-projects-more-easily/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "makefile"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/mikado-method/": {
+      "source": "content/blog/mikado-method/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "methodology"
+      ],
+      "series": [],
+      "incoming": [
+        "/built-mikadoapp-open-source/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/built-mikadoapp-open-source/",
+        "/my-feedback-about-example-mapping/"
+      ]
+    },
+    "/my-feedback-about-example-mapping/": {
+      "source": "content/blog/my-feedback-about-example-mapping/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "BDD",
+        "methodology"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/built-mikadoapp-open-source/",
+        "/mikado-method/"
+      ]
+    },
+    "/oop-breaking-encapsulation-bad-idea/": {
+      "source": "content/blog/why-breaking-encapsulation-is-not-a-good-idea/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "testing",
+        "OOP"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [
+        "/software-testing-do-not-break-encapsulation/"
+      ],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/oop-inheritance-pitfalls/": {
+      "source": "content/blog/oop-inheritance-pitfalls/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "OOP"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [
+        "/solid-open-close-principle/"
+      ],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/oop-primary-and-secondary-constructors/": {
+      "source": "content/blog/oop-how-to-build-an-object/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "OOP"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/permissions-command-bus-middleware/": {
+      "source": "content/blog/how-to-handle-user-permissions-through-command-bus-middleware/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "command-bus"
+      ],
+      "series": [],
+      "incoming": [
+        "/command-handler-patterns/",
+        "/fr/command-handler-patterns/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/command-bus-design-pattern/",
+        "/command-handler-patterns/",
+        "/how-to-validate-a-command/"
+      ]
+    },
+    "/react-composition-instead-of-props-drilling/": {
+      "source": "content/blog/use-composition-instead-of-props-drilling/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "react",
+        "testing"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/built-mikadoapp-open-source/",
+        "/react-testing-strategy/",
+        "/test-strategy-i18n-react-application/"
+      ]
+    },
+    "/react-dependency-injection/": {
+      "source": "content/blog/how-to-reduce-coupling-in-your-react-app/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "react",
+        "SOLID",
+        "design-patterns"
+      ],
+      "series": [],
+      "incoming": [
+        "/react-testing-strategy/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/react-testing-strategy/": {
+      "source": "content/blog/react-testing-strategy/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "react",
+        "testing"
+      ],
+      "series": [],
+      "incoming": [
+        "/built-mikadoapp-open-source/"
+      ],
+      "outgoing": [
+        "/react-dependency-injection/",
+        "/software-testing-react-hook/",
+        "/test-strategy-i18n-react-application/"
+      ],
+      "recommendations": [
+        "/built-mikadoapp-open-source/",
+        "/oop-breaking-encapsulation-bad-idea/",
+        "/test-strategy-i18n-react-application/"
+      ]
+    },
+    "/repository-design-pattern/": {
+      "source": "content/blog/repository-design-pattern/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "design-patterns",
+        "OOP",
+        "repository",
+        "DDD"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [
+        "/hexagonal-architecture-by-example/",
+        "/repository-persisting-entity-without-orm/"
+      ],
+      "recommendations": [
+        "/solid-dependency-inversion-principle/",
+        "/solid-open-close-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/repository-persisting-entity-without-orm/": {
+      "source": "content/blog/persisting-entities-without-orm/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "design-patterns",
+        "OOP",
+        "repository",
+        "DDD"
+      ],
+      "series": [],
+      "incoming": [
+        "/repository-design-pattern/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/saas-software-delivery-production/": {
+      "source": "content/blog/saas-software-delivery-production/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/ddd-structure-codebase-teams/",
+        "/testing-strategy-delivery/",
+        "/understanding-business-before-coding/"
+      ]
+    },
+    "/self-taught-learn-programming-by-myself/": {
+      "source": "content/blog/how-I-have-learned-programming-by-myself/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "mentoring"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/software-testing-builders-factories/": {
+      "source": "content/blog/increase-your-test-quality-thanks-to-builders-or-factories/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "testing"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/oop-breaking-encapsulation-bad-idea/",
+        "/react-testing-strategy/",
+        "/test-strategy-i18n-react-application/"
+      ]
+    },
+    "/software-testing-dependency-injection/": {
+      "source": "content/blog/ease-testing-thanks-to-the-dependency-inversion-design-pattern/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "testing",
+        "SOLID",
+        "OOP"
+      ],
+      "series": [],
+      "incoming": [
+        "/software-testing-private-methods/",
+        "/solid-dependency-inversion-principle/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/software-testing-do-not-break-encapsulation/": {
+      "source": "content/blog/you-should-not-expose-objects-state-to-test-them/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "testing",
+        "OOP"
+      ],
+      "series": [],
+      "incoming": [
+        "/oop-breaking-encapsulation-bad-idea/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/software-testing-private-methods/": {
+      "source": "content/blog/do-not-test-private-methods/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "testing",
+        "OOP"
+      ],
+      "series": [],
+      "incoming": [
+        "/fr/solid-single-responsibility-principle/",
+        "/solid-single-responsibility-principle/"
+      ],
+      "outgoing": [
+        "/software-testing-dependency-injection/"
+      ],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/software-testing-react-hook/": {
+      "source": "content/blog/how-to-use-custom-react-hook-to-increase-application-testability/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "react",
+        "testing"
+      ],
+      "series": [],
+      "incoming": [
+        "/react-testing-strategy/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/built-mikadoapp-open-source/",
+        "/react-testing-strategy/",
+        "/test-strategy-i18n-react-application/"
+      ]
+    },
+    "/solid-dependency-inversion-principle/": {
+      "source": "content/blog/solid-dependency-inversion-principle/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "OOP",
+        "SOLID"
+      ],
+      "series": [],
+      "incoming": [
+        "/fr/solid-single-responsibility-principle/",
+        "/solid-single-responsibility-principle/"
+      ],
+      "outgoing": [
+        "/software-testing-dependency-injection/"
+      ],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-open-close-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/solid-open-close-principle/": {
+      "source": "content/blog/open-close-principle/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "OOP",
+        "SOLID"
+      ],
+      "series": [],
+      "incoming": [
+        "/oop-inheritance-pitfalls/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/solid-single-responsibility-principle/": {
+      "source": "content/blog/solid-single-responsibility-principle/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "OOP",
+        "SOLID"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [
+        "/software-testing-private-methods/",
+        "/solid-dependency-inversion-principle/"
+      ],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-open-close-principle/"
+      ]
+    },
+    "/talks/afup-day-2024/": {
+      "source": "content/talks/afup-day-2024/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/agile-adour-2/": {
+      "source": "content/talks/agile-adour-2/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/agile-niort-2025/": {
+      "source": "content/talks/agile-niort-2025/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/agile-tour-bordeaux-2023/": {
+      "source": "content/talks/agile-tour-bordeaux-2023/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/agile-tour-bordeaux-2024/": {
+      "source": "content/talks/agile-tour-bordeaux-2024/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/agile-tour-nantes-2024/": {
+      "source": "content/talks/agile-tour-nantes-2024/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/agile-tour-rennes-2022/": {
+      "source": "content/talks/agile-tour-rennes-2022/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/alpes-craft-2023/": {
+      "source": "content/talks/alpes-craft-2023/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/alpes-craft-2025/": {
+      "source": "content/talks/alpes-craft-2025/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/bdxio-2015/": {
+      "source": "content/talks/bdxio-2015/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/forum-php-2018/": {
+      "source": "content/talks/forum-php-2018/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/meetup-php-2014/": {
+      "source": "content/talks/meetup-php-2014/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/php-tour-2017/": {
+      "source": "content/talks/php-tour-2017/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/riviara-dev-2025/": {
+      "source": "content/talks/riviara-dev-2025/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/sunny-tech-2023/": {
+      "source": "content/talks/sunny-tech-2023/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/symfony-live-2015/": {
+      "source": "content/talks/symfony-live-2015/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/talks/touraine-tech-2025/": {
+      "source": "content/talks/touraine-tech-2025/index.en.md",
+      "language": "en",
+      "type": "talks",
+      "tags": [],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": []
+    },
+    "/test-strategy-i18n-react-application/": {
+      "source": "content/blog/test-strategy-i18n-react-application/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "react",
+        "testing"
+      ],
+      "series": [],
+      "incoming": [
+        "/react-testing-strategy/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/built-mikadoapp-open-source/",
+        "/oop-breaking-encapsulation-bad-idea/",
+        "/react-testing-strategy/"
+      ]
+    },
+    "/testing-strategy-delivery/": {
+      "source": "content/blog/testing-strategy-delivery/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/ddd-structure-codebase-teams/",
+        "/saas-software-delivery-production/",
+        "/understanding-business-before-coding/"
+      ]
+    },
+    "/understanding-business-before-coding/": {
+      "source": "content/blog/understanding-business-before-coding/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/ddd-structure-codebase-teams/",
+        "/saas-software-delivery-production/",
+        "/testing-strategy-delivery/"
+      ]
+    },
+    "/unit-testing-common-mistakes/": {
+      "source": "content/blog/why-unit-testing-can-be-hard/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "testing",
+        "OOP"
+      ],
+      "series": [],
+      "incoming": [
+        "/hexagonal-architecture-by-example/"
+      ],
+      "outgoing": [],
+      "recommendations": [
+        "/repository-design-pattern/",
+        "/solid-dependency-inversion-principle/",
+        "/solid-single-responsibility-principle/"
+      ]
+    },
+    "/unnecessary-features-software-complexity/": {
+      "source": "content/blog/unnecessary-features-software-complexity/index.en.md",
+      "language": "en",
+      "type": "blog",
+      "tags": [
+        "software-mindset-series"
+      ],
+      "series": [],
+      "incoming": [],
+      "outgoing": [],
+      "recommendations": [
+        "/ddd-structure-codebase-teams/",
+        "/saas-software-delivery-production/",
+        "/understanding-business-before-coding/"
+      ]
+    }
+  }
+}

@@ -12,4 +12,9 @@ Pendant cette présentation, je vais partager les problèmes que j’ai rencontr
 "
 slides: "touraine-tech-2025-ddd-tactique"
 date: 2025-02-07
+topics: ["DDD", "software-architecture"]
+related_posts: ["/blog/ddd-structure-codebase-teams"]
+topic_featured: true
 ---
+
+À l’échelle de la codebase et des équipes, je parle aussi de {{< local-link page="/blog/ddd-structure-codebase-teams" label="la structuration avec le DDD" >}}.
