@@ -1,9 +1,6 @@
 {{- $image := partial "head/share-image.html" . -}}
 {{- $title := partial "head/seo-title.html" . -}}
-{{- $description := .Description | default .Site.Params.description -}}
-{{- if eq .Kind "term" -}}
-  {{- with (partial "links/topic-info.html" .).intro -}}{{- $description = . -}}{{- end -}}
-{{- end -}}
+{{- $description := partial "head/description.html" . -}}
 {{- $article := and .IsPage (eq .Section "blog") -}}
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $description }}">

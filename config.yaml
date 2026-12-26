@@ -30,7 +30,6 @@ languages:
     params:
       seo_title: "Arnaud Langlade — Software Engineer & Speaker"
       description: "Software engineer with over 15 years of experience, speaker and Ocean Tech organizer. Specialized in software design and Domain-Driven Design."
-      keywords: "arnaud langlade,langlade,software engineer,software craftsmanship,oop,blog,talk,tdd,bdd,ddd,event storming,example mapping,arnolanglade"
     weight: 1
   fr:
     disabled: false
@@ -42,7 +41,6 @@ languages:
     params:
       seo_title: "Arnaud Langlade — Ingénieur logiciel et conférencier"
       description: "Ingénieur logiciel depuis plus de 15 ans, conférencier et organisateur d’Ocean Tech. Spécialisé en conception logicielle et Domain-Driven Design."
-      keywords: "arnaud langlade,langlade,ingénieur logiciel,artisan logiciel,oop,blog,conférence,tdd,bdd,ddd,event storming,example mapping,arnolanglade"
     weight: 2
 
 params:
