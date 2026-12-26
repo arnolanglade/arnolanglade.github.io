@@ -1,7 +1,6 @@
 ---
 title: "Abonnement confirmé"
 slug: "subscription-confirmed"
-hire_me: false
 ---
 
 Votre abonnement à la newsletter a été confirmé.

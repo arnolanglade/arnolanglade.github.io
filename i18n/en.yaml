@@ -1,6 +1,6 @@
 home:
   fullReview: "Read full testimonial"
-  testimonials: "Read all testimonials"
+  recommendations: "People I’ve worked with"
   title: "Hi, I’m Arnaud!"
   intro: "I’m a software engineer, speaker and organizer of Ocean Tech, a tech and product community on the Basque and Landes coast in France."
   experience: "I’ve been building software for over 15 years. I enjoy understanding business problems, designing simple solutions and improving the way we build software."
@@ -15,14 +15,8 @@ home:
   viewAll: "View all"
   talks: "All talks"
   section:
-    testimonials:
-      title: "What people say about me"
-      button: "See more testimonials"
     brands:
       title: "I have worked for these companies and startups"
-    hire-me:
-      title: "Your projects are moving too slowly?"
-      button: "Let's talk"
 
 blog:
   button:
@@ -36,7 +30,6 @@ post:
   last-posts: "Last posts"
   about:
     intro: "I’m a software engineer, speaker and organizer of [Ocean Tech]({{ . }}). I write about what I learn building software with teams."
-    link: "Learn more about me"
   share:
     title: "Share this article"
     bluesky: "Share on Bluesky"
@@ -54,17 +47,8 @@ talks:
 newsletter:
   title: "Get practical tech tips every month"
   text: "Subscribe to receive a newsletter (in French, for now) packed with insights, tips, and best practices. Stay ahead in the coding game!"
-  button: "Subscribe"
-  placeholder: "Your email address"
   privacy: "Your data will remain strictly confidential and will be used exclusively to communicate with you. Be assured that it will never be sold to third parties."
 
 footer:
   links: "Learn more"
-  newsletter: "Subscribe to my newsletter"
   social: "Join me on social media where I share insights on software development and much more."
-
-hire-me:
-  email: "Contact me at contact@arnaudlanglade.com"
-  social-media: "Or on social media:"
-  form: "Or, use the form below"
-  title: "A question, a project, a collaboration? Let's discuss it together!"

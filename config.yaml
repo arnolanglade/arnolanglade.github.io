@@ -23,16 +23,10 @@ languages:
     label: "🇺🇸"
     permalinks:
       blog: "/:title"
-    menus:
-      buttons:
-        - name: "Book a 30-minute call"
-          url: "https://calendly.com/arnaud-langlade/30min"
-          weight: 5
-          pre: "btn btn-primary text-light"
     params:
       title: "Arnaud Langlade — Software Engineer & Speaker"
       description: "Software engineer with over 15 years of experience, speaker and Ocean Tech organizer. Specialized in software design and Domain-Driven Design."
-      keywords: "arnaud langlade,langlade,freelancer,software engineer,software architect,technical coach,software craftsmanship,oop,blog,talk,tdd,bdd,ddd,event storming,example mapping,arnolanglade"
+      keywords: "arnaud langlade,langlade,software engineer,software craftsmanship,oop,blog,talk,tdd,bdd,ddd,event storming,example mapping,arnolanglade"
     weight: 1
   fr:
     disabled: false
@@ -41,16 +35,10 @@ languages:
     label: "🇨🇵"
     permalinks:
       blog: "/:title"
-    menus:
-      buttons:
-        - name: "Échangeons 30 minutes"
-          url: "https://calendly.com/arnaud-langlade/30min"
-          weight: 5
-          pre: "btn btn-primary text-light"
     params:
       title: "Arnaud Langlade — Ingénieur logiciel et conférencier"
       description: "Ingénieur logiciel depuis plus de 15 ans, conférencier et organisateur d’Ocean Tech. Spécialisé en conception logicielle et Domain-Driven Design."
-      keywords: "arnaud langlade,langlade,freelance,indépendant,ingénieur logiciel,architecte logiciel,coach technique,artisan logiciel,oop,blog,conférence,tdd,bdd,ddd,event storming,example mapping,arnolanglade"
+      keywords: "arnaud langlade,langlade,ingénieur logiciel,artisan logiciel,oop,blog,conférence,tdd,bdd,ddd,event storming,example mapping,arnolanglade"
     weight: 2
 
 params:
