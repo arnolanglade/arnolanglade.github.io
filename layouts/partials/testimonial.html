@@ -11,9 +11,10 @@
       {{ $review.text | markdownify }}
     {{ end }}
     {{ if .preview }}
-      <a class="small fw-semibold link-dark text-decoration-underline link-offset-2 mt-auto" lang="{{ site.Language.Lang }}" href="{{ .pageURL }}#{{ $id }}">
-        {{ i18n "home.fullReview" }}<span class="visually-hidden"> — {{ $review.name }}</span>
-      </a>
+      <details class="small mt-auto">
+        <summary lang="{{ site.Language.Lang }}" class="fw-semibold">{{ i18n "home.fullReview" }}</summary>
+        {{ $review.text | markdownify }}
+      </details>
     {{ end }}
   </blockquote>
   <figcaption class="d-flex align-items-center gap-3">

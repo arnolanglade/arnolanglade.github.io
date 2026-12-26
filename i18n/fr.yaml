@@ -1,6 +1,6 @@
 home:
   fullReview: "Lire le témoignage complet"
-  testimonials: "Voir tous les témoignages"
+  recommendations: "Ils ont travaillé avec moi"
   title: "Bonjour, je suis Arnaud !"
   intro: "Je suis ingénieur logiciel, conférencier et organisateur d’Ocean Tech, une communauté tech et produit sur la côte basco-landaise."
   experience: "Depuis plus de 15 ans, je construis des logiciels. J’aime comprendre les problèmes métier, concevoir des solutions simples et faire évoluer les pratiques d’ingénierie logicielle."
@@ -15,16 +15,8 @@ home:
   viewAll: "Tout voir"
   talks: "Toutes les conférences"
   section:
-    testimonials:
-      title: "Ce que les gens disent de moi"
-      button: "Voir plus de témoignages"
     brands:
       title: "J'ai travaillé pour ces entreprises et startups"
-    hire-me:
-      title: "Vos projets avancent trop lentement ?"
-      button: "Discutons-en"
-  footer:
-    social: "Suivez-moi sur les réseaux sociaux, je partage beaucoup de choses sur le développement logiciel, et plus."
 
 blog:
   button:
@@ -38,7 +30,6 @@ post:
   last-posts: "Derniers articles"
   about:
     intro: "Je suis ingénieur logiciel, conférencier et organisateur d’[Ocean Tech]({{ . }}). Ici, je partage ce que j’apprends en construisant des logiciels en équipe."
-    link: "En savoir plus sur moi"
   share:
     title: "Partager cet article"
     bluesky: "Partager sur Bluesky"
@@ -56,17 +47,8 @@ talks:
 newsletter:
   title: "Recevez chaque mois des conseils tech pratiques"
   text: "Abonnez-vous pour recevoir une newsletter pleine de retours d’expérience, d’astuces et de bonnes pratiques. Restez en avance dans le jeu du code !"
-  button: "S'abonner"
-  placeholder: "Votre adresse email"
   privacy: "Vos données resteront strictement confidentielles et seront exclusivement utilisées pour communiquer avec vous. Soyez assuré(e) qu'elles ne seront jamais vendues à des tiers."
 
 footer:
   links: "En savoir plus"
-  newsletter: "Abonnez-vous à ma newsletter"
   social: "Suivez-moi sur les réseaux sociaux, je partage sur le développement logiciel, et plus."
-
-hire-me:
-  email: "Contactez moi sur contact@arnaudlanglade.com"
-  social-media: "ou sur les réseaux sociaux:"
-  form: "ou encore via le formulaire ci-dessous"
-  title: "Une question ? Un projet ? Une collaboration ? Discutons-en ensemble !"

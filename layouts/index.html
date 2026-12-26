@@ -39,20 +39,16 @@
     </section>
   {{ end }}
 
-  {{ with .Site.GetPage "/testimonials" }}
-    {{ $pageURL := .RelPermalink }}
+  {{ with where hugo.Data.home.testimonials.content.list "featured" true }}
     <section class="recommendation-preview container mb-5">
       <div class="{{ $panelClass }}">
-        <h2 class="display-5 fw-bold text-center text-primary mb-5">{{ .Title }}</h2>
+        <h2 class="display-5 fw-bold text-center text-primary mb-5">{{ i18n "home.recommendations" }}</h2>
         <div class="row gy-5">
-          {{ range first 3 (where hugo.Data.home.testimonials.content.list "featured" true) }}
+          {{ range first 3 . }}
             <div class="col-lg-4">
-              {{ partial "testimonial.html" (dict "review" . "preview" true "pageURL" $pageURL) }}
+              {{ partial "testimonial.html" (dict "review" . "preview" true) }}
             </div>
           {{ end }}
-        </div>
-        <div class="text-center mt-5">
-          <a class="btn btn-primary px-4" href="{{ .RelPermalink }}">{{ i18n "home.testimonials" }}</a>
         </div>
       </div>
     </section>

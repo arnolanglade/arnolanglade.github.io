@@ -1,4 +1,5 @@
 ---
+aliases: [/about-me, /hire-me, /contact, /contact-me, /work-with-me, /testimonials]
 menus:
   main:
     name: "Home"
