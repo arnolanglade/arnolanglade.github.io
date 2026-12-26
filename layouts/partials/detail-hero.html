@@ -1,0 +1,43 @@
+{{ $talk := eq .Section "talks" }}
+{{ $alt := .Title }}
+{{ with .Params.conference }}{{ $alt = .title }}{{ end }}
+<section class="section blog-single py-4 py-xl-5 bg-dark">
+  <div class="container">
+    <div class="row gy-4 align-items-center">
+      <div class="col-xl-5 col-12">
+        <div class="detail-cover{{ if $talk }} talk-cover{{ end }} mx-auto">
+          {{ partial "content-image" (dict "context" . "src" (cond $talk "talk-header" "post-header") "alt" $alt "size" (cond $talk "842x" "1052x")) }}
+        </div>
+      </div>
+      <div class="post-header-left col-xl-7 col-12 text-center text-xl-start">
+        {{ with .GetTerms "tags" }}
+          <p class="d-flex flex-wrap gap-2 justify-content-center justify-content-xl-start">
+            {{ range . }}
+              <a class="text-dark badge bg-primary text-decoration-none" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+            {{ end }}
+          </p>
+        {{ end }}
+        {{ with .Title }}
+          <h1 class="detail-title display-5 fw-bold text-primary mb-3">{{ . }}</h1>
+        {{ end }}
+        {{ if $talk }}
+          {{ with .Params.conference }}
+            <p class="mb-0">
+              <a href="{{ .link }}" target="_blank" rel="noopener noreferrer" class="fw-bold link-primary">{{ .title }}</a>
+            </p>
+          {{ end }}
+        {{ else }}
+          {{ with .Date }}
+            <p class="text-light mb-1"> {{ i18n "post.published-at" }} <strong>{{ . | time.Format ":date_medium" }}</strong></p>
+          {{ end }}
+          {{ with .Params.image_credit }}
+            <p class="text-light mb-0">
+              {{ i18n "post.image-credit" }}
+              <a href="https://unsplash.com/@{{ . }}" class="text-decoration-none" target="_blank"><strong>@{{ . }}</strong></a>
+            </p>
+          {{ end }}
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>

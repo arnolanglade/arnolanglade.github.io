@@ -1,10 +1,60 @@
 {{ define "main" }}
-  {{ partial "sections/me.html" }}
-  {{ with index hugo.Data.home.brands }}{{ partial "sections/brands.html" . }}{{ end }}
+  {{ partial "sections/me.html" . }}
+  {{ with .Site.GetPage "/blog" }}
+    <section class="section container py-5">
+      {{ partial "sections/collection-heading.html" (dict "title" (i18n "home.latest") "label" (i18n "home.articles") "url" .RelPermalink) }}
+      <div class="row g-4">
+        {{ range first 3 .RegularPages.ByDate.Reverse }}
+          {{ partial "blog-post-card.html" . }}
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
 
-  {{ $localizedHome := index hugo.Data.home .Site.Language.Lang }}
-  {{ partial "sections/services.html" (dict
-    "services" $localizedHome.services
-    "testimonials" hugo.Data.home.testimonials
-  ) }}
+  {{ $panelClass := "bg-dark text-light rounded-5 px-3 px-md-5 py-5" }}
+  <section class="container">
+    <div class="{{ $panelClass }}">
+      <div class="row gy-4 align-items-center">
+        <div class="col-xl-6 me-image text-center">
+          {{ partial "asset-image" (dict "src" "ocean-tech.webp" "alt" (i18n "home.photo") "size" "960x") }}
+        </div>
+        <div class="col-xl-6 text-center text-xl-start ps-xl-5">
+          <h2 class="display-5 fw-bold text-primary mb-4">Ocean Tech</h2>
+          <p>{{ i18n "home.community" }}</p>
+          <p>{{ i18n "home.events" }}</p>
+          <a class="btn btn-primary px-4 mt-2" href="{{ .Site.Params.oceanTech }}" target="_blank" rel="noopener noreferrer">{{ i18n "home.discover" }}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{ with .Site.GetPage "/talks" }}
+    <section class="section container py-5 text-center">
+      {{ partial "sections/collection-heading.html" (dict "title" (i18n "home.talksTitle") "label" (i18n "home.talks") "url" .RelPermalink) }}
+      <div class="row g-4">
+        {{ range first 3 (where .RegularPages.ByDate.Reverse "Params.featured" true) }}
+          {{ partial "talk-card.html" . }}
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+
+  {{ with .Site.GetPage "/testimonials" }}
+    {{ $pageURL := .RelPermalink }}
+    <section class="recommendation-preview container mb-5">
+      <div class="{{ $panelClass }}">
+        <h2 class="display-5 fw-bold text-center text-primary mb-5">{{ .Title }}</h2>
+        <div class="row gy-5">
+          {{ range first 3 (where hugo.Data.home.testimonials.content.list "featured" true) }}
+            <div class="col-lg-4">
+              {{ partial "testimonial.html" (dict "review" . "preview" true "pageURL" $pageURL) }}
+            </div>
+          {{ end }}
+        </div>
+        <div class="text-center mt-5">
+          <a class="btn btn-primary px-4" href="{{ .RelPermalink }}">{{ i18n "home.testimonials" }}</a>
+        </div>
+      </div>
+    </section>
+  {{ end }}
 {{ end }}

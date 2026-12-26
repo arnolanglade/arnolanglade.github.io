@@ -1,0 +1,34 @@
+{{ $review := .review }}
+{{ $id := $review.name | anchorize }}
+<figure class="recommendation" id="{{ $id }}">
+  <blockquote lang="{{ $review.lang }}">
+    {{ if .preview }}
+      {{ if not (strings.Contains $review.text $review.excerpt) }}
+        {{ errorf "Invalid testimonial excerpt for %s" $review.name }}
+      {{ end }}
+      <p>{{ if not (strings.HasPrefix $review.text $review.excerpt) }}(…) {{ end }}{{ $review.excerpt }}{{ if not (strings.HasSuffix (strings.TrimSpace $review.text) $review.excerpt) }} (…){{ end }}</p>
+    {{ else }}
+      {{ $review.text | markdownify }}
+    {{ end }}
+    {{ if .preview }}
+      <a class="small fw-semibold link-dark text-decoration-underline link-offset-2 mt-auto" lang="{{ site.Language.Lang }}" href="{{ .pageURL }}#{{ $id }}">
+        {{ i18n "home.fullReview" }}<span class="visually-hidden"> — {{ $review.name }}</span>
+      </a>
+    {{ end }}
+  </blockquote>
+  <figcaption class="d-flex align-items-center gap-3">
+    {{ with $review.image }}
+      {{ partial "asset-image" (dict "src" (printf "testimonial/%s" .) "size" "112x" "class" "recommendation-avatar" "alt" "") }}
+    {{ else }}
+      <span class="recommendation-avatar bg-primary text-dark fw-bold" aria-hidden="true">
+        {{- range split $review.name " " }}{{ substr . 0 1 }}{{ end -}}
+      </span>
+    {{ end }}
+    <div>
+      <a href="{{ $review.linkedin }}" target="_blank" rel="noopener noreferrer" class="fw-bold link-offset-2">
+        {{ $review.name }} <span class="ms-1" aria-hidden="true">{{ partial "icons/linkedin.html" }}</span>
+      </a>
+      <small class="d-block mt-1">{{ $review.position }}</small>
+    </div>
+  </figcaption>
+</figure>

@@ -1,13 +1,20 @@
 home:
+  fullReview: "Read full testimonial"
+  testimonials: "Read all testimonials"
+  title: "Hi, I’m Arnaud!"
+  intro: "I’m a software engineer, speaker and organizer of Ocean Tech, a tech and product community on the Basque and Landes coast in France."
+  experience: "I’ve been building software for over 15 years. I enjoy understanding business problems, designing simple solutions and improving the way we build software."
+  read: "Read my articles"
+  articles: "All articles"
+  community: "Every month, the Ocean Tech team and I bring people working in tech and product along the Basque and Landes coast together for drinks. We talk about our projects, the challenges we face and what we’ve learned."
+  events: "We also host evenings of talks where we explore a topic with our speakers and continue the conversation over a drink."
+  photo: "Audience at an Ocean Tech evening at Docorga"
+  discover: "Discover Ocean Tech"
+  talksTitle: "My Talks"
+  latest: "Latest Articles"
+  viewAll: "View all"
+  talks: "All talks"
   section:
-    me:
-      title: "Hi there, I am **Arnaud!**"
-      text: |
-        When technical, functional, and organizational complexity builds up, it slows down the ability to deliver and growth slows down.
-
-        Blocked deployments, recurring incidents, projects that get stuck: I step in to restore the ability to deliver in a sustainable way, without stopping the product.
-      buttonPrimary: "Book a 30-minute call"
-      buttonSecondary: "About me"
     testimonials:
       title: "What people say about me"
       button: "See more testimonials"
@@ -19,7 +26,7 @@ home:
 
 blog:
   button:
-    subscribe: "Subscribe my newsletter"
+    subscribe: "Subscribe to my newsletter"
     feed: "RSS feed"
 
 post:
@@ -28,12 +35,12 @@ post:
   related-posts: "Related posts"
   last-posts: "Last posts"
   about:
-    title: "Hello, I'am Arnaud!"
-    intro: "I'm a software craftsman. I aim to make complex software concepts accessible and interesting for all."
+    intro: "I’m a software engineer, speaker and organizer of [Ocean Tech]({{ . }}). I write about what I learn building software with teams."
     link: "Learn more about me"
-    social-media: "Join me on social media where I share insights on software development and much more."
   share:
-    title: "Share the post it if you like it:"
+    title: "Share this article"
+    bluesky: "Share on Bluesky"
+    mastodon: "Share on Mastodon"
     x: "Share on X"
     facebook: "Share on Facebook"
     linkedin: "Share on LinkedIn"

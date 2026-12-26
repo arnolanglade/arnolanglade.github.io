@@ -1,7 +1,7 @@
 ---
-title: "They liked working with me"
+title: "People I’ve worked with"
 slug: "testimonials"
-description: "Discover the testimonials of individuals I've worked with who have benefited from my expertise and commitment to the success of their projects"
+description: "Colleagues and people I’ve supported share what it was like to work together. Each recommendation appears in its original language."
 layout: "testimonials"
 menus:
   footer:

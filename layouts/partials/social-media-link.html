@@ -1,53 +1,16 @@
-<ul class="d-flex list-unstyled mt-4 {{ .class }}">
-{{ with .social }}
-  {{ with .linkedin }}
-  <li class="rounded-circle bg-primary me-2 p-2">
-    <a class="d-flex align-items-center justify-content-center size-16 text-dark" href="{{ . }}" target="_blank" title="linkedin">
-      {{ partial "icons/linkedin.html" }}
-    </a>
-  </li>
+{{ $style := cond (default false .hero) "hero-social" "bg-primary text-dark" }}
+<ul class="d-flex flex-wrap justify-content-center list-unstyled gap-2 {{ if .hero }}mb-0{{ else }}mt-4 {{ .class }}{{ end }}">
+  {{ range slice "GitHub" "LinkedIn" "Bluesky" "Mastodon" "YouTube" "RSS" }}
+    {{ $label := . }}
+    {{ $key := lower . }}
+    {{ with index $.social $key }}
+      {{ $url := . }}
+      {{ if eq $key "rss" }}{{ $url = relLangURL $url }}{{ end }}
+      <li>
+        <a class="d-flex rounded-circle p-2 {{ $style }}" href="{{ $url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ $label }}" title="{{ $label }}">
+          {{ partial (printf "icons/%s.html" $key) }}
+        </a>
+      </li>
+    {{ end }}
   {{ end }}
-  {{ with .x }}
-  <li class="rounded-circle bg-primary me-2 p-2">
-    <a class="d-flex align-items-center justify-content-center size-16 text-dark" href="{{ . }}" target="_blank" title="x">
-      {{ partial "icons/x.html" }}
-    </a>
-  </li>
-  {{ end }}
-  {{ with .bluesky }}
-  <li class="rounded-circle bg-primary me-2 p-2">
-    <a class="d-flex align-items-center justify-content-center size-16 text-dark" href="{{ . }}" target="_blank" title="bluesky">
-      {{ partial "icons/twitter.html" }}
-    </a>
-  </li>
-  {{ end }}
-  {{ with .github }}
-  <li class="rounded-circle bg-primary me-2 p-2">
-    <a class="d-flex align-items-center justify-content-center size-16 text-dark" href="{{ . }}" target="_blank" title="github">
-      {{ partial "icons/github.html" }}
-    </a>
-  </li>
-  {{ end }}
-  {{ with .mastodon }}
-  <li class="rounded-circle bg-primary me-2 p-2">
-    <a class="d-flex align-items-center justify-content-center size-16 text-dark" href="{{ . }}" target="_blank" title="mastodon">
-      {{ partial "icons/mastodon.html" }}
-    </a>
-  </li>
-  {{ end }}
-  {{ with .youtube }}
-  <li class="rounded-circle bg-primary me-2 p-2">
-    <a class="d-flex align-items-center justify-content-center size-16 text-dark" href="{{ . }}" target="_blank" title="youtube">
-      {{ partial "icons/youtube.html" }}
-    </a>
-  </li>
-  {{ end }}
-  {{ with .rss }}
-  <li class="rounded-circle bg-primary me-2 p-2">
-    <a class="d-flex align-items-center justify-content-center size-16 text-dark" href="{{ . }}" target="_blank" title="rss">
-      {{ partial "icons/rss.html" }}
-    </a>
-  </li>
-  {{ end }}
-{{ end }}
 </ul>

@@ -1,40 +1,5 @@
 {{ define "main" }}
-  <section class="section blog-single py-5 bg-dark">
-    <div class="container">
-      <div class="row pb-5">
-        <div class="col-xl-6 col-12">
-          <div class="post-image">
-            {{ partial "content-image" (dict "context" . "src" "post-header" "alt" .Title "size" "600x webp") }}
-          </div>
-        </div>
-        <div class="post-header-left col-xl-6 col-12 d-flex align-items-center">
-          <div>
-            <p class="py-2">
-              {{ with .GetTerms "tags" }}
-                {{ range . }}
-                  <a class="text-dark badge bg-primary text-decoration-none" href="{{ .RelPermalink }}">
-                    {{ .LinkTitle }}
-                  </a>
-                {{ end }}
-              {{ end }}
-            </p>
-            {{ with .Title }}
-              <h1 class="page-title display-1 fw-bold text-primary pb-3">{{ . }}</h1>
-            {{ end }}
-            {{ with .Date }}
-              <p class="text-light"> {{ i18n "post.published-at" }} <strong>{{ . | time.Format ":date_medium" }}</strong></p>
-            {{ end }}
-            {{ with .Params.image_credit }}
-              <p class="text-light mb-0">
-                {{ i18n "post.image-credit" }}
-                <a href="https://unsplash.com/@{{ . }}" class="text-decoration-none" target="_blank"><strong>@{{ . }}</strong></a>
-              </p>
-            {{ end }}
-        </div>
-      </div>
-      </div>
-    </div>
-  </section>
+  {{ partial "detail-hero.html" . }}
   <section class="section blog-single py-5 px-2">
     <div class="container">
       <div class="row d-flex justify-content-center">
@@ -45,16 +10,15 @@
             </div>
             <div class="sidebar">
               <div class="card mb-3">
-                {{ partial "asset-image" (dict "src" "me/avatar.jpg" "alt" "Arnaud Langlade" "size" "200x" "class" "rounded-circle mx-auto mt-3") }}
+                {{ partial "asset-image" (dict "src" "me/avatar.png" "alt" "Arnaud Langlade" "size" "352x" "class" "rounded-circle mx-auto mt-3 author-avatar") }}
                 <div class="card-body">
-                  <h3 class="card-title text-center">{{ i18n "post.about.title" | markdownify }}</h3>
+                  <h3 class="card-title fs-4 text-center">{{ i18n "home.title" }}</h3>
                   <p class="card-text fs-6">
-                    {{ i18n "post.about.intro" | markdownify }}
+                    {{ i18n "post.about.intro" .Site.Params.oceanTech | markdownify }}
                   </p>
                   <p class="text-center">
                     <a href="{{ "/about-me" | relLangURL }}" class="btn btn-primary text-decoration-none">{{ i18n "post.about.link" }}</a>
                   </p>
-                  <p class="card-text fs-6 mb-3">{{ i18n "post.about.social-media" | markdownify }}</p>
                   {{ partial "social-media-link" (dict "social" .Site.Params.social) }}
                   {{ partial "share-post" . }}
                 </div>

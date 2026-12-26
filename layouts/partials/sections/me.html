@@ -1,26 +1,16 @@
 <section class="section py-5 bg-dark">
   <div class="container">
-    <div class="row flex-column flex-xl-row-reverse">
-      <div class="col-12 col-xl-6 d-flex flex-column justify-content-center me-image align-items-center">
-        {{ partial "asset-image" (dict "src" "me/alpes-craft.jpg" "alt" "Arnaud Langlade" "size" "500x") }}
+    <div class="row gy-4 align-items-center text-center text-xl-start">
+      <div class="col-xl-7 text-light">
+        <h1 class="me-title fw-bold display-1 text-primary pb-4">{{ i18n "home.title" }}</h1>
+        <p>{{ i18n "home.intro" }}</p>
+        <p class="pb-3">{{ i18n "home.experience" }}</p>
+        <div class="d-flex flex-column flex-xl-row align-items-center gap-4">
+          <a class="btn btn-primary px-4" href="{{ (.Site.GetPage "/blog").RelPermalink }}">{{ i18n "home.read" }}</a>
+          {{ partial "social-media-link" (dict "social" .Site.Params.social "hero" true) }}
+        </div>
       </div>
-      <div class="col-12 col-xl-6 d-flex flex-column justify-content-center">
-          <h3 class="me-title fw-bold display-1 text-primary text-center text-xl-start pb-4">
-            {{ i18n "home.section.me.title" | markdownify }}
-          </h3>
-          <span class="text-center text-xl-start pb-4 text-light">
-            {{ i18n "home.section.me.text"  | markdownify }}
-          </span>
-        <div class="d-flex flex-column flex-xl-row">
-          <a class="btn btn-primary px-4 my-1" href="https://calendly.com/arnaud-langlade/30min" target="_blank">
-          {{ i18n "home.section.me.buttonPrimary" | markdownify }}
-          </a>
-          <a class="btn btn-outline-primary px-4 my-1 ms-xl-4" href="{{ "about-me" | relLangURL }}">
-            {{ i18n "home.section.me.buttonSecondary" | markdownify }}
-            <span class="ms-2">{{ partial "icons/arrow-right.html" }}</span>
-          </a>
-      </div>
-      </div>
+      {{ partial "hero-portrait.html" . }}
     </div>
   </div>
 </section>

@@ -1,0 +1,8 @@
+<div class="collection-heading d-flex align-items-center justify-content-between gap-2 mb-4">
+  <h2 class="display-5 fw-bold mb-0">{{ .title }}</h2>
+  <a class="d-inline-flex align-items-center gap-2 flex-shrink-0 py-2 fw-semibold link-dark link-underline-opacity-0 link-underline-opacity-100-hover link-offset-2" href="{{ .url }}" aria-label="{{ .label }}">
+    <span class="d-none d-md-inline">{{ .label }}</span>
+    <span class="d-md-none">{{ i18n "home.viewAll" }}</span>
+    {{ partial "icons/arrow-right.html" }}
+  </a>
+</div>
