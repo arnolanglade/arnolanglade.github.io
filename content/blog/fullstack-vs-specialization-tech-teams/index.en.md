@@ -5,6 +5,7 @@ url: "fullstack-vs-specialization-tech-teams"
 image_credit: pf91_photography
 description: "Why too much specialization can slow down a team and how fullstack developers help keep a global vision of the system."
 keywords: "fullstack developer,software specialization,t-shaped developer,product engineer,tech team collaboration,software delivery,software engineering teams,fullstack vs specialization"
+topics: ["team-organization"]
 ---
 
 You have probably already heard this sentence:
@@ -48,6 +49,8 @@ To better support the team, I also began to learn more about frontend developmen
 I also started to spend more time discussing with product teams and users, and analyzing product metrics.
 
 Understanding the problem before writing code became an essential part of my work.
+
+For the business side of this shift, see {{< local-link page="/blog/understanding-business-before-coding" label="understanding the business before coding" >}}.
 
 ## When specialization creates silos
 

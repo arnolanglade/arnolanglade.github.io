@@ -9,6 +9,7 @@ image_credit: tateisimikito
 description: Enhance your codebase with the Mikado Method – a focused approach for incremental improvements without breaking your codebase. Tailored for brownfield development, ensure code stability and effortless feature integration. Collaborate effectively with MikadoApp and achieve rapid code enhancements through Trunk Based Development.
 keywords: mikado method,refactoring,small steps development,brownfield development,trunk based development,mikado graph,continuous code improvement
 tags: [methodology]
+topics: ["methodology"]
 ---
 
 In this blog post, I will introduce the Mikado Method. This method helps solve complex problems without breaking your codebase, even if you need to introduce significant changes.

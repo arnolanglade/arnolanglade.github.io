@@ -5,7 +5,10 @@ url: "comprendre-metier-avant-coder"
 image_credit: "lingapp"
 description: "Pourquoi mal comprendre le métier ralentit le delivery et comment mieux aligner les équipes pour livrer des fonctionnalités utiles."
 keywords: "comprendre le métier développement logiciel,delivery logiciel,feature inutile développement,event storming exemple,example mapping user story,alignement équipe produit technique,complexité logicielle,développer logiciel valeur métier"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "BDD", "methodology"]
+topics: ["example-mapping", "BDD", "methodology"]
+series: [software-mindset]
+related_posts: ["/blog/unnecessary-features-software-complexity", "/blog/ddd-structure-codebase-teams"]
 ---
 
 Livrer vite et livrer souvent, c’est important.
@@ -58,6 +61,8 @@ Et surtout, cela permet de construire une compréhension partagée.
 ## Clarifier avant de développer
 
 Une fois la vision globale clarifiée, on peut aller plus loin avec un autre atelier : l’Example Mapping. Il permet de partager et affiner la compréhension métier, cette fois à l’échelle d’une user story.
+
+Dans ma {{< local-link page="/talks/agile-tour-bordeaux-2024" label="conférence sur l’Example Mapping" >}}, je partage comment utiliser cet atelier pour préparer le backlog.
 
 Cet atelier aide à détailler une fonctionnalité à travers :
 

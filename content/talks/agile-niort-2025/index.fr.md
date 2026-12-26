@@ -11,4 +11,8 @@ Comme le dit Alberto Brandolini, 'c’est l’incompréhension des développeur�
 Lors de cette présentation, je partagerai comment nous avons remplacé ces réunions par un atelier beaucoup plus productif : l'Example Mapping. Grâce à cet outil simple et efficace, nous avons réussi à clarifier les besoins et à construire notre backlog de manière collaborative."
 slides: "agile-tour-example-mapping"
 date: 2025-03-21
+topics: ["example-mapping", "BDD", "methodology"]
+related_posts: ["/blog/understanding-business-before-coding"]
 ---
+
+Je détaille aussi la place de cet atelier dans {{< local-link page="/blog/understanding-business-before-coding" label="la compréhension du métier" >}}.

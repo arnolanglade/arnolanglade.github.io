@@ -9,6 +9,7 @@ aliases:
 description: Exposing the object's state to test them is not a good idea. Comparing object instances is better because it avoids breaking encapsulation and it does not have any impact on their design.
 keywords: "software,testing,unit test,software testing,oop,encapsulation,ask don't tell,do not break encapsulation,object comparison"
 tags: [testing, OOP]
+topics: ["testing", "OOP"]
 ---
 
 To introduce this topic, let’s have a look at the PHP documentation to understand how object comparison works using the comparison and identity operators.

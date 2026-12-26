@@ -9,6 +9,7 @@ aliases:
 description: "Return of experience: In this blog post, I will explain how I organized my last Symfony projects. They are mainly inspired by Hexagonal and CQRS architecture."
 keywords: "software,software architecture,symfony,cqrs,cqrs with symfony,php,hexagonal architecture,hexagonal architecture with symfony,port and adapters"
 tags: [software-architecture, symfony]
+topics: ["software-architecture", "symfony"]
 ---
 
 In this blog post, I will explain how I organized my last Symfony projects.I mainly use Hexagonal Architecture and CQRS. Keep in mind that I did not aim to implement these architectures strictly by the book. I only took concepts that helped me to create a straightforward and well-organized codebase.
@@ -48,6 +49,8 @@ I call the heart of the application the `Domain`. This is the area of the app wh
 **Note:** Check out my blog post about Hexagonal Architecture to dive deeper into the subject:
 
 {{< page-link page="hexagonal-architect-by-example" >}}
+
+For a practical look at this architecture, see {{< local-link page="/talks/afup-day-2024" label="my Afup Day talk" >}}.
 
 Based on this approach, my first decision was to split the `src` directory into three areas: `Domain`, `Infrastructure`, and `UserInterface`.
 
@@ -128,7 +131,7 @@ As you might have noticed, the `Map` entity has a one-to-many relationship with 
 
 The `UseCase` folder contains all the code needed to orchestrate use cases, such as commands, their handlers, and business validations.
 
-**Tip:** I don’t suffix repositories with "Repository." Instead, I try to use a business concept for the name, such as `ProductCatalog` for a `Product` aggregate. If I can’t find a suitable business concept, I use the plural form of the aggregate name, since a repository represents a collection of objects.
+**Tip:** I don’t suffix repositories with "Repository." Instead, I try to use a business concept for the name, such as `ProductCatalog` for a `Product` aggregate. If I can’t find a suitable business concept, I use the plural form of the aggregate name, since a repository represents a collection of objects. I discuss this distinction in my {{< local-link page="/talks/forum-php-2018" label="Forum PHP talk on repositories" >}}.
 
 I organize the root of the `Infrastructure` and `UserInterface` folder in the same way as the `Domain` one.
 

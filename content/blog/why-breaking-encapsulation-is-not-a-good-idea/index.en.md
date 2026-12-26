@@ -9,6 +9,7 @@ aliases:
 description: "This principle restricts direct access to the state of the object from outside. This means that the internal implementation details of a class are hidden. Accessing the state of the object is only allowed through its public API (public methods). This concept helps to protect the data from outside interference and ensures controlled and secure data manipulation."
 keywords: "oop,encapsulation,tell don’t ask,breaking encapsulation,encapsulation principle,object oriented programming,breaking encapsulation bad idea,object oriented programming"
 tags: [testing, OOP]
+topics: ["testing", "OOP"]
 ---
 
 In this blog post, I would like to speak about an important concept in Oriented Object Programming which is the encapsulation principle.

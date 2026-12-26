@@ -1,0 +1,20 @@
+{{- $ref := .ref -}}
+{{- $page := site.GetPage $ref -}}
+{{- if not $page -}}
+  {{- range hugo.Sites -}}
+    {{- if and (eq .Language.Lang "en") (not $page) -}}
+      {{- $page = .GetPage $ref -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $page -}}
+  {{- errorf "Référence interne absente %q dans %s" $ref .context.File.Path -}}
+{{- end -}}
+{{- $fallback := false -}}
+{{- with $page -}}
+  {{- $fallback = ne .Language.Lang site.Language.Lang -}}
+  {{- if $fallback -}}
+    {{- warnf "Traduction absente pour %q dans %s, lien vers %s" $ref $.context.File.Path .Language.Lang -}}
+  {{- end -}}
+{{- end -}}
+{{- return (dict "page" $page "fallback" $fallback) -}}

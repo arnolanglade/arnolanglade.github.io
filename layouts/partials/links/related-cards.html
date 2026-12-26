@@ -1,0 +1,11 @@
+{{- $related := partial "links/related.html" . -}}
+{{- with $related }}
+<section class="section blog-single py-2" data-recommendations>
+  <div class="container">
+    <div class="row g-4 pb-5">
+      <h2 class="fw-bold display-5 text-center mb-4">{{ i18n "post.related-posts" }}</h2>
+      {{ range . }}{{ partial "blog-post-card.html" . }}{{ end }}
+    </div>
+  </div>
+</section>
+{{- end }}

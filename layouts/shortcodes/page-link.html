@@ -1,40 +1,21 @@
-{{ $page := .Get "page" }}
-<div class="text-center">
-{{ with site.GetPage $page}}
-  <a class="btn btn-primary text-dark fw-bold p-3 my-3" href="{{ .Permalink }}">
+{{- $link := partial "links/resolve.html" (dict "ref" (.Get "page") "context" .Page) -}}
+{{- with $link.page }}
+<div class="text-center" data-editorial-card>
+  <a class="btn btn-primary text-dark fw-bold p-3 my-3" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">
     <div class="row">
       <div class="col-3 text-start d-flex align-items-center">
-        {{ if strings.Contains .RelPermalink "tags/" }}
+        {{ if eq .Kind "term" }}
           {{ partial "asset-image" (dict "src" "blog/tags.webp" "alt" .Title "size" "140x") }}
+        {{ else if eq .Section "talks" }}
+          {{ partial "content-image" (dict "context" . "src" "talk-header" "alt" .Title "size" "140x") }}
         {{ else }}
-          {{ partial "content-image" (dict "context" . "src" "post-header" "alt" .Title "size" "140x webp") }}
+          {{ partial "content-image" (dict "context" . "src" "post-header" "alt" .Title "size" "140x") }}
         {{ end }}
       </div>
       <div class="col-9 fs-4 ps-0 pe-2 text-start d-flex align-items-center">
-        {{ .Title }}
+        <span>{{ .Title }}{{ if $link.fallback }} <small class="d-block fs-6">{{ i18n "links.english" }}</small>{{ end }}</span>
       </div>
     </div>
   </a>
-{{ else }}
-  {{ with where hugo.Sites "Language.Lang" "eq" "en" }}
-    {{ with index . 0 }}
-      {{ with .GetPage $page }}
-        <a class="btn btn-primary text-dark fw-bold p-3 my-3" href="{{ .Permalink }}">
-          <div class="row">
-            <div class="col-3 text-start d-flex align-items-center">
-              {{ if strings.Contains .RelPermalink "tags/" }}
-              {{ partial "asset-image" (dict "src" "blog/tags.webp" "alt" .Title "size" "140x") }}
-              {{ else }}
-              {{ partial "content-image" (dict "context" . "src" "post-header" "alt" .Title "size" "140x webp") }}
-              {{ end }}
-            </div>
-            <div class="col-9 fs-4 ps-0 pe-2 text-start d-flex align-items-center">
-              {{ .Title }}
-            </div>
-          </div>
-        </a>
-      {{ end }}
-    {{ end }}
-  {{ end }}
-{{ end }}
 </div>
+{{- end }}

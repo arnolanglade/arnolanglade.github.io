@@ -1,0 +1,7 @@
+{{- $key := lower .Data.Term -}}
+{{- $info := index hugo.Data.topics $key -}}
+{{- $localized := dict "title" (replace .Title "-" " ") -}}
+{{- with $info -}}
+  {{- with index . site.Language.Lang -}}{{- $localized = . -}}{{- end -}}
+{{- end -}}
+{{- return $localized -}}

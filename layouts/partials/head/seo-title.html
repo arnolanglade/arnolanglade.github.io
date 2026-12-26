@@ -1,5 +1,7 @@
 {{- if .IsHome -}}
   {{- .Site.Params.seo_title -}}
+{{- else if eq .Kind "term" -}}
+  {{- printf "%s — %s" (partial "links/topic-info.html" .).title .Site.Params.author.name -}}
 {{- else -}}
   {{- .Params.seo_title | default (printf "%s — %s" .Title .Site.Params.author.name) -}}
 {{- end -}}

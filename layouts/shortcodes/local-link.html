@@ -1,0 +1,4 @@
+{{- $link := partial "links/resolve.html" (dict "ref" (.Get "page") "context" .Page) -}}
+{{- with $link.page -}}
+  <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ $.Get "label" | default .Title }}</a>{{ if $link.fallback }} <small>({{ i18n "links.english" }})</small>{{ end }}
+{{- end -}}

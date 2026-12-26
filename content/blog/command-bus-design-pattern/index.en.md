@@ -8,6 +8,7 @@ aliases:
 description: "Explore the command bus design pattern: a comprehensive guide to understanding its role in software architecture, benefits, and how it works alongside the event bus for optimal application modularity and scalability."
 keywords:  "command bus design pattern,event bus design pattern,software architecture,command bus,event bus,middleware design pattern,middleware in software design,command bus middleware,command and event handling"
 tags: [command-bus, design-patterns, software-architecture]
+topics: ["command-bus", "design-patterns", "software-architecture"]
 ---
 
 
@@ -60,7 +61,7 @@ As I said previously, events are recorded by aggregates and they should be busin
 
 As I mentioned earlier, an event reports something that happened within the application. Events must be dispatched at the end of the transaction. You should not dispatch them until the transaction is committed, otherwise, you may dispatch events that do not make sense if something goes wrong. To illustrate what I said, let’s take the same example as earlier: account creation. If you dispatch an `AccountCreated` event before the transaction is committed and an error occurs after the event has been dispatched, you will send an email to users, but they won’t have an account."
 
-**Note:** My previous [blog post](https://www.arnaudlanglade.com/command-handler-patterns/) about the command and command handler pattern said that a command handler should return void. Here, the idea is that the command bus should return void only the “handle command” should be aware of the result of the handler execution.
+**Note:** My previous blog post about the command and command handler pattern said that a command handler should return void. Here, the idea is that the command bus should return void only the “handle command” should be aware of the result of the handler execution.
 
 I've written a bunch of articles about how to handle a command, validate its data, handle user permissions, and so on. Take a look at these articles:
 

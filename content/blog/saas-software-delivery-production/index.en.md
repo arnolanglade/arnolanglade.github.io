@@ -5,7 +5,10 @@ url: "saas-software-delivery-production"
 image_credit: "simonkadula"
 description: "Moving to SaaS changes delivery: why merging code is not enough and how to deliver to production in a reliable and frequent way."
 keywords: "saas software delivery,production deployment,continuous delivery,ci cd software,software deployment,feedback loop development,on premise vs saas,deliver to production,software delivery cycle,engineering delivery"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "testing"]
+topics: ["delivery", "testing", "software-architecture"]
+series: [software-mindset]
+related_posts: ["/blog/testing-strategy-delivery"]
 ---
 
 At first, we don’t really realize what moving to SaaS implies.
@@ -52,6 +55,8 @@ This requires several things:
 * a fast CI
 * an automated deployment system
 * the ability to roll back quickly if something goes wrong
+
+My story about {{< local-link page="/blog/friday-5pm-deployment" label="the Friday 5pm deployment" >}} shows what can happen when changes accumulate.
 
 Without these, delivering becomes risky. And when delivering becomes risky, teams deliver less often.
 

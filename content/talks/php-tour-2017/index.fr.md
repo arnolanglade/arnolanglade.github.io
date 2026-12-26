@@ -9,6 +9,7 @@ keywords: "rich model,anemic model,ddd,cqrs,aggregate,command bus,command,comman
 video: h0Upir7bg1o
 date: 2017-06-23
 slideshare: obRjEzRff2NuIv
+topics: ["DDD", "software-architecture", "command-bus", "design-patterns"]
 ---
 
 ## Resources

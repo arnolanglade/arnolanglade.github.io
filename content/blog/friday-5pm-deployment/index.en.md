@@ -5,7 +5,10 @@ url: "friday-5pm-deployment"
 image_credit: "sincerelymedia"
 description: "Why waiting too long before deploying increases risk. A real story about a Friday 5pm deployment and why deploying often makes teams safer."
 keywords: "software deployment,production deployment,continuous delivery,deploy often,production release,deployment risk,software release,software delivery"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "testing"]
+topics: ["delivery", "testing"]
+series: [software-mindset]
+related_posts: ["/blog/saas-software-delivery-production"]
 ---
 
 A few years ago, I waited two weeks before deploying a feature.
@@ -62,7 +65,7 @@ That is why I try to deploy as often as possible.
 Not necessarily complete features.
 But stable increments.
 
-Small improvements that can go to production at any time.
+Small improvements that can go to production at any time. A {{< local-link page="/blog/testing-strategy-delivery" label="reliable testing strategy" >}} helps keep that pace.
 
 ## When production becomes a feedback tool
 

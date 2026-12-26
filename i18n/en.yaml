@@ -56,3 +56,11 @@ newsletter:
 footer:
   links: "Learn more"
   social: "Join me on social media where I share insights on software development and much more."
+
+links:
+  english: "English version"
+
+topics:
+  title: "Topics"
+  collection: "Articles in the collection"
+  talks: "Related talks"

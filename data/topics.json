@@ -1,0 +1,66 @@
+{
+  "software-mindset-series": {
+    "en": {"title": "Software Mindset", "intro": "A collection on building useful software, understanding the business and delivering to production with confidence."},
+    "fr": {"title": "Software Mindset", "intro": "Une collection sur la compréhension du métier, la construction de logiciels utiles et la livraison en production avec confiance."}
+  },
+  "bdd": {
+    "en": {"title": "BDD", "intro": "Explore how examples help teams agree on business rules and acceptance criteria."},
+    "fr": {"title": "BDD", "intro": "Découvrez comment les exemples aident les équipes à partager les règles métier et les critères d’acceptation."}
+  },
+  "ddd": {
+    "en": {"title": "Domain-Driven Design", "intro": "From business boundaries to rich models, explore ways to make the code reflect the domain."},
+    "fr": {"title": "Domain-Driven Design", "intro": "Des frontières métier aux modèles riches, découvrez comment faire refléter le domaine dans le code."}
+  },
+  "testing": {
+    "en": {"title": "Software testing", "intro": "Explore testing strategies and design practices that make feedback faster and more reliable."},
+    "fr": {"title": "Tests logiciels", "intro": "Des stratégies de tests et des pratiques de conception pour obtenir un feedback rapide et fiable."}
+  },
+  "software-architecture": {
+    "en": {"title": "Software architecture", "intro": "Articles on organizing applications, boundaries and the patterns that support change."},
+    "fr": {"title": "Architecture logicielle", "intro": "Des articles sur l’organisation des applications, leurs frontières et les patterns qui facilitent les évolutions."}
+  },
+  "symfony": {
+    "en": {"title": "Symfony", "intro": "See how Symfony components fit into application design and architecture."},
+    "fr": {"title": "Symfony", "intro": "Découvrez comment les composants Symfony s’intègrent à la conception et à l’architecture des applications."}
+  },
+  "repository": {
+    "en": {"title": "Repository", "intro": "Explore repository design and the boundary between the domain and persistence."},
+    "fr": {"title": "Repository", "intro": "Explorez la conception des repositories et la frontière entre le domaine et la persistance."}
+  },
+  "command-bus": {
+    "en": {"title": "Command Bus", "intro": "Articles on commands, handlers and the middleware around their execution."},
+    "fr": {"title": "Command Bus", "intro": "Des articles sur les commandes, les handlers et les middlewares qui entourent leur exécution."}
+  },
+  "design-patterns": {
+    "en": {"title": "Design patterns", "intro": "Practical articles on applying design patterns to software problems."},
+    "fr": {"title": "Design patterns", "intro": "Des articles sur l’application des patterns de conception aux problèmes logiciels."}
+  },
+  "oop": {
+    "en": {"title": "Object-oriented programming", "intro": "Explore object design, composition and the pitfalls of inheritance."},
+    "fr": {"title": "Programmation orientée objet", "intro": "Explorez la conception objet, la composition et les pièges de l’héritage."}
+  },
+  "solid": {
+    "en": {"title": "SOLID", "intro": "Explore the SOLID principles through their effects on design and testing."},
+    "fr": {"title": "SOLID", "intro": "Explorez les principes SOLID à travers leurs effets sur la conception et les tests."}
+  },
+  "methodology": {
+    "en": {"title": "Working methods", "intro": "Explore workshops and practices for sharing knowledge and preparing work."},
+    "fr": {"title": "Méthodes de travail", "intro": "Des ateliers et pratiques pour partager les connaissances et préparer le travail."}
+  },
+  "react": {
+    "en": {"title": "React", "intro": "Articles on React application design, coupling and testing."},
+    "fr": {"title": "React", "intro": "Des articles sur la conception, le couplage et les tests des applications React."}
+  },
+  "agile": {
+    "en": {"title": "Agile", "intro": "Explore practices that help teams collaborate and improve their work."},
+    "fr": {"title": "Agile", "intro": "Explorez les pratiques qui aident les équipes à collaborer et à améliorer leur travail."}
+  },
+  "makefile": {
+    "en": {"title": "Makefile", "intro": "Practical notes on simplifying project setup with Make."},
+    "fr": {"title": "Makefile", "intro": "Des notes pratiques pour simplifier la mise en place d’un projet avec Make."}
+  },
+  "mentoring": {
+    "en": {"title": "Mentoring", "intro": "A personal account of learning programming and developing software skills."},
+    "fr": {"title": "Mentorat", "intro": "Un retour personnel sur l’apprentissage de la programmation et des compétences logicielles."}
+  }
+}

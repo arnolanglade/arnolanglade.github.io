@@ -8,11 +8,12 @@ aliases:
 description: "Example mapping is a good way to align the team's understanding of domain problems and help your team to better collaborate. Last but not least, it eases to refine your stories and improve your backlog prioritization."
 keywords: "example mapping,bdd,behavior driven development,no estimate,team collaboration,sticky note,small story,domain problem,acceptance criteria,backlog prioritization, backlog refinement"
 tags: [BDD, methodology]
+topics: ["BDD", "methodology"]
 ---
 
 Example mapping is a workshop that gathers tech and non-tech people to ensure everyone has the same understanding of the domain problem. It also helps clarify the acceptance criteria for a given story. Because it’s always better to understand what is expected and raise all bottlenecks before developing a story.
 
-Disclaimer! I won’t explain how to run such a workshop, you can easily find a bunch of articles on the web. You can also have a look at [these slides](/agile-tour-rennes-example-mapping.html), they come from one of my talks about example mapping if you’re not familiar with it. In this blog article, I want to share with you my experience on Example Mapping and how it helps me to prepare and organize the team’s work.
+Disclaimer! I won’t explain how to run such a workshop, you can easily find a bunch of articles on the web. You can also have a look at {{< local-link page="/talks/agile-tour-rennes-2022" label="this talk" >}}, they come from one of my talks about example mapping if you’re not familiar with it. In this blog article, I want to share with you my experience on Example Mapping and how it helps me to prepare and organize the team’s work.
 
 **Caution:**  A little while ago, I got feedback from [Bruno Boucard](https://twitter.com/brunoboucard) about using sticky notes. He advised me to use index cards instead of sticky notes. The workshop attendees can put them on a table and easily move them, unlike stick notes. I speak about sticky notes in this blog post because I only practiced this workshop remotely using tools like [Miro](https://www.miro.com).
 
@@ -78,3 +79,5 @@ I am not a big fan of estimates, it’s a waste of time. We should focus on unde
 The first example mapping workshop can be complex but don’t give up. The more you practice, the more comfortable your team will be  with the workshop. Example mapping is a good way to align the team's understanding with the stakeholders expectations. It will help your team to better collaborate and break all silos between all kinds of positions in your team. Last but not least, it will help you refine your stories and improve your backlog prioritization.
 
 Thanks to my proofreader [@LaureBrosseau](https://www.linkedin.com/in/laurebrosseau).
+
+For more on this topic, see {{< local-link page="/blog/understanding-business-before-coding" label="understanding the business before coding" >}}.

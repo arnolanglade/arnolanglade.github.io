@@ -6,6 +6,7 @@ url: solid-single-responsibility-principle
 description: The single responsibility principle (SRP) is a software engineering rule that can help developers write code that is more maintainable and testable. By following this principle, developers can break down complex problems into smaller, more manageable units of code, which makes the code easier to understand and maintain.
 keywords: Single Responsibility Principle,SRP,SOLID Principles,SOLID,Code Modularity,Software Development,Object-Oriented Programming,OOP,software design,code quality
 tags: [OOP, SOLID]
+topics: ["OOP", "SOLID"]
 ---
 
 The single responsibility principle (SRP) is the first of the five SOLID principles. It may be the simplest SOLID principles to understand, but it is not always easy to apply, especially if you’re a junior developer. What does this principle say?
@@ -126,5 +127,7 @@ The biggest benefit  of working with small classes is that it eases testing. The
 I've written an article about how the Single Responsibility Principle (SRP) helps with easy testing, especially when your classes are huge, and you want to test their private methods:
 
 {{< page-link page="do-not-test-private-methods" >}}
+
+For a broader view of the test suite, see {{< local-link page="/blog/testing-strategy-delivery" label="my article on testing strategy and delivery" >}}.
 
 Creating good code is like playing with Lego bricks. It involves working on small, easily testable classes and assembling them using composition to build more complex features.

@@ -5,7 +5,10 @@ url: "building-software-not-just-writing-code"
 image_credit: "altumcode"
 description: "Why writing code is not enough to build useful software: user feedback, simplicity, and regular delivery help teams truly deliver value."
 keywords: "deliver software value,software development,incremental delivery,user feedback software,functional debt,software delivery,product software development,unused software features"
-tags: [software-mindset-series]
+tags: ["software-mindset-series"]
+topics: ["delivery", "product"]
+series: [software-mindset]
+related_posts: ["/blog/understanding-business-before-coding", "/blog/saas-software-delivery-production"]
 ---
 
 I have seen many teams produce code, sometimes of very good quality, without really delivering value.
@@ -46,6 +49,8 @@ This approach allows two essential things:
 
 * learning faster
 * avoiding building complex features that will never be used
+
+The cost of {{< local-link page="/blog/unnecessary-features-software-complexity" label="rarely used features" >}} grows with each change.
 
 Software becomes hard to evolve not only because of technical debt, but also because of functional debt.
 

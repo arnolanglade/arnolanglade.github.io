@@ -11,4 +11,9 @@ A few years ago, I joined the core team of Sylius, an open-source project where 
 In this talk, I’ll share the challenges I faced with CRUD and explain how to design rich, business-oriented models using the tactical patterns of Domain-Driven Design (DDD)."
 slides: "touraine-tech-2025-ddd-tactique"
 date: 2025-02-07
+topics: ["DDD", "software-architecture"]
+related_posts: ["/blog/ddd-structure-codebase-teams"]
+topic_featured: true
 ---
+
+At the codebase and team level, see {{< local-link page="/blog/ddd-structure-codebase-teams" label="how I used DDD to structure the codebase" >}}.

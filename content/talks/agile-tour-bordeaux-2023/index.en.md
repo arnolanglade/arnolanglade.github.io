@@ -9,4 +9,9 @@ featured: true
 video: AOhqbqvVBs0
 slides: "agile-tour-bordeaux-2023"
 date: 2023-10-26
+topics: ["testing"]
+related_posts: ["/blog/testing-strategy-delivery"]
+topic_featured: true
 ---
+
+For the place of unit tests in delivery, see {{< local-link page="/blog/testing-strategy-delivery" label="my article on testing strategy" >}}.

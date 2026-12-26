@@ -8,6 +8,7 @@ aliases:
 description: Discover an effective strategy for testing React components by categorizing them into UI, Business, and Page components. Learn how to organize your codebase to facilitate testing for maintainable code.
 keywords: react,reactjs,software testing,testing strategies,code maintainability,react testing,react architecture
 tags: [react, testing]
+topics: ["react", "testing"]
 ---
 
 Automated tests are crucial for building robust software. They allow you to enhance existing features or add new ones without pressure because they ensure the application works without regression.

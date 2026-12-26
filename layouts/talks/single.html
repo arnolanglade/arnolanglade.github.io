@@ -22,9 +22,10 @@
         {{ end }}
 
         {{ with .Content }}
-        {{ . }}
+          <div class="col-12" data-editorial-content>{{ . }}</div>
         {{ end }}
       </div>
     </div>
   </section>
+  {{ partial "links/related-cards.html" . }}
 {{ end }}

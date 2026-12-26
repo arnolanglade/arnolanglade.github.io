@@ -9,9 +9,10 @@ aliases:
 description: Unlock the potential of the Open-Closed Principle in programming. Discover how to enhance code modularity and simplify maintenance using this SOLID concept. Learn to reduce complexity and write more flexible code.
 keywords: open-closed principle,SOLID principles,software engineering,design patterns,strategy pattern,object-oriented programming,programming principles,development best practices, OOP, SOLID
 tags: [OOP, SOLID]
+topics: ["OOP", "SOLID"]
 ---
 
-Have you missed my last blog post about the [pitfalls of inheritance](/oop-inheritance-pitfalls.html)? I explain how it could be a bad idea to use it too much. Applying composition prevents this problem; it is better to work with small classes to easily assemble. In this blog post, I will talk about the open-closed principle. This principle facilitates composition and helps avoid relying too much on inheritance.
+Have you missed my last blog post about the {{< local-link page="/blog/oop-inheritance-pitfalls" label="pitfalls of inheritance" >}}? I explain how it could be a bad idea to use it too much. Applying composition prevents this problem; it is better to work with small classes to easily assemble. In this blog post, I will talk about the open-closed principle. This principle facilitates composition and helps avoid relying too much on inheritance.
 
 This principle is one of the SOLID principles, and I think it is super important because it allows you to write more flexible code. I wanted to explain it because its definition is quite simple, but it is not necessarily easy to grasp.
 

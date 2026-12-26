@@ -5,7 +5,10 @@ url: "understanding-business-before-coding"
 image_credit: "lingapp"
 description: "Why misunderstanding the business slows down delivery and how to better align teams to build useful features."
 keywords: "understanding business software development,software delivery,useless features development,event storming example,example mapping user story,product tech alignment,software complexity,building software business value"
-tags: [software-mindset-series]
+tags: ["software-mindset-series", "BDD", "methodology"]
+topics: ["example-mapping", "BDD", "methodology"]
+series: [software-mindset]
+related_posts: ["/blog/unnecessary-features-software-complexity", "/blog/ddd-structure-codebase-teams"]
 ---
 
 Shipping fast and shipping often is important.
@@ -58,6 +61,8 @@ And most importantly, it creates a shared understanding.
 ## Clarifying before building
 
 Once the global vision is clear, we can go further with another workshop: Example Mapping. It helps share and refine the business understanding, this time at the level of a user story.
+
+In my {{< local-link page="/talks/agile-tour-bordeaux-2024" label="Example Mapping talk" >}}, I share how we used the workshop to prepare the backlog.
 
 This workshop helps describe a feature through:
 

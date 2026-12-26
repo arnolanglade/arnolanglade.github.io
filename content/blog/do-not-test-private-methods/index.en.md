@@ -9,6 +9,7 @@ aliases:
 description: "One of the first mistakes I made when I started to test my code was to test private methods. Spoiler alert: it was a bad idea! If you need to test a private method, it probably means that your code is not well designed. Private methods are implementation details of objects and we should not care about them. When you test public methods you also test the private ones."
 keywords: "unit test,software,private method,single responsibility principle,software testing,testing private methods,SOLID,OOP,dependency injection principle"
 tags: [testing, OOP]
+topics: ["testing", "OOP"]
 ---
 
 It is pretty easy to make mistakes when you start testing your code. One of the first mistakes I made was to test private methods. Spoiler alert: it was a bad idea because I had to use reflection to make them public to access them. If you need to test a private method, it probably means that your code is not well designed

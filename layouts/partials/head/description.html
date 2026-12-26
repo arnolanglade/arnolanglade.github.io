@@ -1,0 +1,6 @@
+{{- $description := .Description | default .Site.Params.description -}}
+{{- if .IsHome -}}{{- $description = .Site.Params.description -}}{{- end -}}
+{{- if eq .Kind "term" -}}
+  {{- with (partial "links/topic-info.html" .).intro -}}{{- $description = . -}}{{- end -}}
+{{- end -}}
+{{- return $description -}}

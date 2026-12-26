@@ -9,6 +9,7 @@ aliases:
 description: The repository pattern provides a good abstraction to manage object persistence. Even if a lot of projects use an ORM, persisting entities do not necessarily require it.
 keywords: "software,oop,repository,design patterns,orm,persisting entity, persisting entities without orm, persisting entities with pure sql"
 tags: [design-patterns, OOP, repository, DDD]
+topics: ["design-patterns", "OOP", "repository", "DDD"]
 ---
 
 Today, I will talk about persisting entities without ORM. First, I will introduce the repository pattern because it provides a good abstraction to manage object persistence. Then, we will see what are the impacts on the entity design.

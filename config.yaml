@@ -88,3 +88,14 @@ markup:
 # Conference decks in content/slides are standalone HTML documents.
 security:
   allowContent: ["! ^text/org$"]
+
+# Topics describe subject matter. Series are indexed separately.
+related:
+  includeNewer: true
+  threshold: 1
+  toLower: true
+  indices:
+    - name: topics
+      weight: 80
+    - name: series
+      weight: 40

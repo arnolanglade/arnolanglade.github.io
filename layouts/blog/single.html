@@ -5,7 +5,7 @@
       <div class="row d-flex justify-content-center">
         <div class="blog-content">
           <div class="post-container">
-            <div class="content">
+            <div class="content" data-editorial-content>
               {{ .Content }}
               {{ partial "article-newsletter.html" . }}
             </div>
@@ -27,20 +27,5 @@
       </div>
     </div>
   </section>
-  <section class="section blog-single py-2">
-    <div class="container">
-      <div class="row pb-5">
-        {{- range first 1 (where (where .Site.Pages ".Params.tags" "intersect" .Params.tags) "Permalink" "!=" .Permalink) -}}
-        {{- $.Scratch.Set "has_related" true -}}
-        {{- end -}}
-
-        {{ if $.Scratch.Get "has_related" }}
-          <h2 class="fw-bold display-5 text-center mb-4">{{ i18n "post.related-posts"}}</h2>
-          {{ range first 3 (where (where .Site.Pages ".Params.tags" "intersect" .Params.tags) "Permalink" "!=" .Permalink) }}
-            {{ partial "blog-post-card.html" . }}
-          {{ end }}
-        {{ end }}
-      </div>
-    </div>
-  </section>
+  {{ partial "links/related-cards.html" . }}
 {{ end }}

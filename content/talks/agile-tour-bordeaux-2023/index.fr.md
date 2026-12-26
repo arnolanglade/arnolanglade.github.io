@@ -9,4 +9,9 @@ featured: true
 video: AOhqbqvVBs0
 slides: "agile-tour-bordeaux-2023"
 date: 2023-10-26
+topics: ["testing"]
+related_posts: ["/blog/testing-strategy-delivery"]
+topic_featured: true
 ---
+
+Pour la place des tests unitaires dans la livraison, je partage aussi {{< local-link page="/blog/testing-strategy-delivery" label="mes réflexions sur la stratégie de tests" >}}.

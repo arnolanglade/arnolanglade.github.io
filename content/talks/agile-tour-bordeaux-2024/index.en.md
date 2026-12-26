@@ -12,4 +12,9 @@ In this presentation, I’ll share how we replaced these meetings with a much mo
 slides: "agile-tour-example-mapping"
 video: _6X_1PPCj8c
 date: 2024-10-30
+topics: ["example-mapping", "BDD", "methodology"]
+related_posts: ["/blog/understanding-business-before-coding"]
+topic_featured: true
 ---
+
+For the context behind this workshop, see {{< local-link page="/blog/understanding-business-before-coding" label="my article on understanding the business before coding" >}}.

@@ -9,6 +9,7 @@ aliases:
 description: "The inversion design pattern is quite simple and super powerful. It makes your code more modular. It lets you change a class's dependency to another one depending on the context. It is a good way to decouple your code from IO to make it testable."
 keywords: "unit test,software,dependency inversion,dependency injection,test, testing, SOLID, OOP, dependency injection principle"
 tags: [testing, SOLID, OOP]
+topics: ["testing", "SOLID", "OOP"]
 ---
 
 In this new blog post, I would like to speak about the dependency inversion design pattern. This pattern makes your code more modular and helps to improve codebase testability. It’s quite simple and super powerful.

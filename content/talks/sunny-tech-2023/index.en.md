@@ -9,4 +9,5 @@ abstract: "For many years, I've been setting up for topics with these long and b
 video: 57g1ocHZqt0
 slides: "sunny-tech-example-mapping"
 date: 2023-06-30
+topics: ["example-mapping", "BDD", "methodology"]
 ---
