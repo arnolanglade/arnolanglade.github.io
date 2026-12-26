@@ -12,11 +12,11 @@ pagination:
   pagerSize: 12
 imaging:
   jpeg:
-    quality: 100
+    quality: 85
   webp:
-    quality: 100
+    quality: 85
   avif:
-    quality: 100
+    quality: 85
 
 defaultContentLanguage: en
 languages:

@@ -1,0 +1,52 @@
+{{- $image := .image -}}
+{{- $ext := lower (path.Ext $image.Name) -}}
+{{- $class := .class | default "" -}}
+{{- $loading := .loading | default "lazy" -}}
+{{- $alt := .alt | default "" -}}
+{{- /* Keep vectors, animated GIFs and formats outside Hugo's resize pipeline intact. */ -}}
+{{- $raster := in (slice ".jpg" ".jpeg" ".png" ".webp") $ext -}}
+{{- if not $raster -}}
+  <img src="{{ $image.RelPermalink }}" alt="{{ $alt }}" class="{{ $class }} img-fluid" loading="{{ $loading }}" decoding="async">
+{{- else -}}
+  {{- $width := 800 -}}
+  {{- with .size -}}
+    {{- $digits := findRE `^[0-9]+` . -}}
+    {{- if $digits -}}
+      {{- $width = int (index $digits 0) -}}
+    {{- else -}}
+      {{- $heights := findRE `[0-9]+` . -}}
+      {{- if $heights -}}
+        {{- $width = int (math.Round (div (mul (float $image.Width) (float (index $heights 0))) (float $image.Height))) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $format := "webp" -}}
+  {{- $quality := 85 -}}
+  {{- /* Preserve the sharp edges and transparency of raster diagrams and logos. */ -}}
+  {{- if and (eq $ext ".png") (not .photo) -}}
+    {{- $format = "png" -}}
+  {{- else if and (eq $ext ".webp") (not .photo) -}}
+    {{- $quality = 95 -}}
+  {{- end -}}
+  {{- if and (not .size) (not .photo) (in (slice ".png" ".webp") $ext) -}}
+    <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ $alt }}" class="{{ $class }} img-fluid" loading="{{ $loading }}" decoding="async">
+  {{- else -}}
+    {{- $width = math.Min $width $image.Width | int -}}
+    {{- $max := math.Min (mul $width 2) (math.Min 1600 $image.Width) | int -}}
+    {{- $width = math.Min $width $max | int -}}
+    {{- $widths := slice $width $max -}}
+    {{- range slice 240 384 576 768 1056 1440 -}}
+      {{- if lt . $max -}}{{- $widths = $widths | append . -}}{{- end -}}
+    {{- end -}}
+    {{- $widths = sort (uniq $widths) -}}
+    {{- $variants := slice -}}
+    {{- $fallback := $image -}}
+    {{- range $widths -}}
+      {{- $variant := partial "image-variant.html" (dict "image" $image "width" . "format" $format "quality" $quality) -}}
+      {{- $variants = $variants | append (printf "%s %dw" $variant.RelPermalink .) -}}
+      {{- if eq . $width -}}{{- $fallback = $variant -}}{{- end -}}
+    {{- end -}}
+    {{- $sizes := .sizes | default (printf "(max-width: %dpx) 100vw, %dpx" $width $width) -}}
+    <img src="{{ $fallback.RelPermalink }}" srcset="{{ delimit $variants ", " }}" sizes="{{ $sizes }}" width="{{ $fallback.Width }}" height="{{ $fallback.Height }}" alt="{{ $alt }}" class="{{ $class }} img-fluid" loading="{{ $loading }}" decoding="async"{{ with .priority }} fetchpriority="{{ . }}"{{ end }}>
+  {{- end -}}
+{{- end -}}

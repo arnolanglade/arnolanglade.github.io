@@ -1,10 +1,11 @@
 <!-- Load Shared SCSS -->
 {{- $sharedSCSS := resources.Get "scss/blog.scss" -}}
-{{- $sharedSCSS := $sharedSCSS | css.Sass (dict "outputStyle" "compressed" "includePaths" (slice "assets")) -}}
+{{- $css := $sharedSCSS | css.Sass (dict "targetPath" "css/site.css" "outputStyle" "compressed" "includePaths" (slice "assets")) -}}
+{{- $css = $css | minify | fingerprint "sha384" -}}
 
 <!-- Load Shared JS -->
 {{- $sharedJS := resources.Get "js/blog.js" -}}
 {{- $sharedJS := $sharedJS | js.Build (dict "minify" "true") -}}
 
-<style type="text/css" media="all">{{ $sharedSCSS.Content | safeCSS }}</style>
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" crossorigin="anonymous">
 <script>{{- $sharedJS.Content | safeJS -}}</script>

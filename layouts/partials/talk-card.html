@@ -1,7 +1,7 @@
 <div class="col-12 col-md-6 col-lg-4">
   <div class="h-100">
     <a class="card text-decoration-none h-100 border-radius-30" href="{{ .Permalink }}">
-      {{ partial "content-image" (dict "context" . "src" "talk-header" "alt" .Title "size" "416x") }}
+      {{ partial "content-image" (dict "context" . "src" "talk-header" "alt" .Title "size" "416x" "sizes" "(min-width: 1200px) 416px, (min-width: 992px) 296px, (min-width: 768px) 336px, calc(100vw - 48px)") }}
       <div class="card-body bg-dark">
         <h3 class="card-title text-primary text-center pb-4 fs-3">{{ .Title }}</h3>
         {{ with .Params.conference }}

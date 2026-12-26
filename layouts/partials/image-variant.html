@@ -1,0 +1,12 @@
+{{- $image := .image -}}
+{{- $width := .width -}}
+{{- $format := .format -}}
+{{- $ext := lower (path.Ext $image.Name) -}}
+{{- if and (eq $width $image.Width) (eq $ext (printf ".%s" $format)) -}}
+  {{- return $image -}}
+{{- end -}}
+{{- $options := printf "%dx %s" $width $format -}}
+{{- if eq $format "webp" -}}
+  {{- $options = printf "%s q%d" $options .quality -}}
+{{- end -}}
+{{- return ($image.Resize $options) -}}
