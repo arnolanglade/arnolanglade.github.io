@@ -1,6 +1,6 @@
 <head>
   <!-- Title -->
-  <title>{{ .Site.Title }} {{ with .Title }} | {{ . }} {{ end }}</title>
+  <title>{{ partial "head/seo-title.html" . }}</title>
 
   <!-- Meta -->
   <meta charset="UTF-8" />

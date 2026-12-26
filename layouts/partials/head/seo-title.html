@@ -1,0 +1,5 @@
+{{- if .IsHome -}}
+  {{- .Site.Params.seo_title -}}
+{{- else -}}
+  {{- .Params.seo_title | default (printf "%s — %s" .Title .Site.Params.author.name) -}}
+{{- end -}}
