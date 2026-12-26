@@ -33,12 +33,12 @@ post:
   related-posts: "Related posts"
   last-posts: "Last posts"
   about:
-    title: "Hello, I'am Arnaud!"
-    intro: "I'm a software craftsman. I aim to make complex software concepts accessible and interesting for all."
+    intro: "I’m a software engineer, speaker and organizer of [Ocean Tech]({{ . }}). I write about what I learn building software with teams."
     link: "Learn more about me"
-    social-media: "Join me on social media where I share insights on software development and much more."
   share:
-    title: "Share the post it if you like it:"
+    title: "Share this article"
+    bluesky: "Share on Bluesky"
+    mastodon: "Share on Mastodon"
     x: "Share on X"
     facebook: "Share on Facebook"
     linkedin: "Share on LinkedIn"

@@ -1,32 +1,21 @@
-{{ $permalink := urlquery .Permalink }}
-{{ $title := urlquery .Title }}
-{{ $description := urlquery .Description }}
-<p class="card-text fs-6 mb-3">
-   {{ i18n "post.share.title" }}
-</p>
-<ul class="d-flex justify-content-xl-center justify-content-start list-unstyled">
-  <li class="rounded-circle bg-primary me-2 p-2">
-    <a class="d-flex align-items-center justify-content-center size-16 text-dark"
-       href="https://twitter.com/intent/tweet?text={{ printf "%s by @arnolanglade" $title | safeURL  }}&url={{ $permalink | safeURL }}"
-       onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;"
-       title="Share on Twitter" rel="nofollow">
-      {{ partial "icons/x" . }}
-    </a>
-  </li>
-  <li class="rounded-circle bg-primary me-2 p-2">
-    <a class="d-flex align-items-center justify-content-center size-16 text-dark"
-       href="https://www.facebook.com/sharer/sharer.php?u={{ $permalink | safeURL }}"
-       onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;"
-       title="Share on Facebook" rel="nofollow">
-      {{ partial "icons/facebook" .}}
-    </a>
-  </li>
-  <li class="rounded-circle bg-primary me-2 p-2">
-    <a class="d-flex align-items-center justify-content-center size-16 text-dark"
-       href="https://www.linkedin.com/shareArticle?mini=true&url={{ $permalink | safeURL }}&title={{ $title | safeURL }}&summary={{ $description | safeURL }}"
-       onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;"
-       title="Share on LinkedIn" rel="nofollow">
-      {{ partial "icons/linkedin" .}}
-    </a>
-  </li>
+{{ $url := urlquery .Permalink }}
+{{ $text := replace (urlquery (printf "%s\n%s" .Title .Permalink)) "+" "%20" }}
+{{ $links := slice
+  (dict "icon" "bluesky" "url" (printf "https://bsky.app/intent/compose?text=%s" $text))
+  (dict "icon" "mastodon" "url" (printf "https://share.joinmastodon.org/#text=%s" $text))
+  (dict "icon" "x" "url" (printf "https://twitter.com/intent/tweet?text=%s" $text))
+  (dict "icon" "facebook" "url" (printf "https://www.facebook.com/sharer/sharer.php?u=%s" $url))
+  (dict "icon" "linkedin" "url" (printf "https://www.linkedin.com/sharing/share-offsite/?url=%s" $url))
+}}
+<p class="text-center fw-semibold fs-6 border-top pt-3 mb-2">{{ i18n "post.share.title" }}</p>
+<ul class="d-flex flex-wrap gap-2 justify-content-center list-unstyled mb-0">
+  {{ range $links }}
+    {{ $label := i18n (printf "post.share.%s" .icon) }}
+    <li>
+      <a class="d-flex rounded-circle bg-primary p-2 text-dark" href="{{ .url }}"
+         target="_blank" rel="noopener noreferrer nofollow" title="{{ $label }}" aria-label="{{ $label }}">
+        {{ partial (printf "icons/%s.html" .icon) }}
+      </a>
+    </li>
+  {{ end }}
 </ul>
